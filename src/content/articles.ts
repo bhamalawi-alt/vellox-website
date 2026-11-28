@@ -59,9 +59,9 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "What is an ERP system? A plain guide for growing companies",
+    title: "What is an ERP System? A Guide for Companies in Oman & Gulf",
     description:
-      "What an ERP system does, the signs your company needs one, what it replaces, and how to choose and roll one out without stopping the business.",
+      "What an ERP system does, why companies in Oman and the Gulf need one, how to choose ERPNext, and what implementation costs — without stopping your business.",
     intro:
       "An ERP (Enterprise Resource Planning) system is one piece of software, built on one shared database, that runs a company's core operations: accounting, purchasing, stock, sales and often manufacturing, projects and HR. Every department works from the same figures, so an order entered once updates stock, invoices and the accounts without retyping. This guide explains the main modules, how ERP differs from accounting software, the signs your company is ready for one, and how to choose and roll one out.",
     sections: [
@@ -339,9 +339,9 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext in Arabic: is it right for companies in Libya and the Gulf?",
+    title: "ERPNext in Arabic: Open-Source ERP for Libya & Gulf Companies",
     description:
-      "How ERPNext handles Arabic, right-to-left screens, VAT, e-invoicing and multiple currencies, and when it is the right ERP for companies in Libya and the Gulf.",
+      "ERPNext works fully in Arabic with RTL layouts, VAT, e-invoicing and multi-currency — no licence fee. A practical guide for companies in Libya and the Gulf.",
     intro:
       "ERPNext works fully in Arabic: it ships with an Arabic translation and a right-to-left layout, lets each user choose Arabic or English, and prints invoices in either language or both. It has no licence fee, handles VAT and several currencies, and meets Saudi e-invoicing rules through add-on apps, so it fits many growing companies in Libya and the Gulf. This guide covers how the Arabic works in practice, regional settings, e-invoicing, hosting, and when another system suits you better.",
     sections: [
@@ -620,9 +620,9 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext and ZATCA e-invoicing: a guide for companies in Saudi Arabia",
+    title: "ERPNext & ZATCA e-invoicing: Saudi Compliance Guide — Vellox Studio",
     description:
-      "What Saudi e-invoicing (FATOORA) requires in phase one and phase two, how ERPNext meets it, and the steps to get your company ready before your deadline.",
+      "How ERPNext meets Saudi FATOORA phase one and two: XML, QR codes, cryptographic stamps, ZATCA clearance. Step-by-step compliance guide for your company.",
     intro:
       "ERPNext can meet Saudi Arabia's e-invoicing rules, known as FATOORA and set by the Zakat, Tax and Customs Authority (ZATCA). Its core already locks issued invoices and corrects them with credit notes, as phase one requires. For phase two, an add-on app produces the XML invoice, QR code and cryptographic stamp and connects ERPNext to ZATCA's platform. This guide explains both phases, the technical pieces in plain words, the published wave dates, and how to test before go-live.",
     sections: [
@@ -761,9 +761,9 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "How much does ERPNext cost? Licence, hosting and implementation",
+    title: "How much does ERPNext cost? Licence, Hosting & Implementation",
     description:
-      "ERPNext has no licence fee, so what do you pay for? Hosting, implementation, customisation and support explained, plus how to keep the cost under control.",
+      "ERPNext has no licence fee. Hosting starts at $5/mo, implementation from $2,000. See the full cost breakdown for ERPNext in Oman, Libya and Saudi Arabia.",
     intro:
       "ERPNext costs nothing to license: it is open source, with no fee per user. What you pay for is hosting, implementation, any customisation and ongoing support. Published market ranges put a small implementation at roughly USD 2,000 to 12,000 and a large or heavily customised one at USD 25,000 and up, with hosting from about USD 5 a month. This guide explains each part, what makes it bigger or smaller, how year one differs from later years, and how to budget for it.",
     sections: [
@@ -918,9 +918,9 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "ما هو نظام ERP؟ دليل مبسّط للشركات النامية",
+    title: "ما هو نظام ERP؟ دليل الشركات في ليبيا والخليج",
     description:
-      "ما هو نظام ERP، وما الذي يقوم به يوميًا، وما العلامات التي تقول إن شركتك تحتاجه، وكيف تختاره وتطبّقه من دون أن يتوقف العمل.",
+      "ما هو نظام ERP، لماذا تحتاجه الشركات في ليبيا والخليج، كيف تختار ERPNext، وتكاليف التنفيذ — كل شيء بدون إيقاف عملك.",
     intro:
       "نظام ERP، أي تخطيط موارد المؤسسة، برنامج واحد بقاعدة بيانات مشتركة واحدة يدير العمليات الأساسية في الشركة: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية. تعمل كل الأقسام على الأرقام نفسها، فالطلب الذي يُدخَل مرة واحدة يحدّث المخزون والفواتير والحسابات من دون إعادة كتابة. يشرح هذا الدليل الوحدات الرئيسية، والفرق بين ERP وبرنامج المحاسبة، وعلامات جاهزية شركتك، وكيف تختار النظام وتطبّقه.",
     sections: [
@@ -1198,9 +1198,9 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "ERPNext بالعربي: هل يناسب الشركات في ليبيا والخليج؟",
+    title: "ERPNext بالعربي: نظام ERP مفتوح المصدر للشركات في ليبيا والخليج",
     description:
-      "كيف يتعامل ERPNext مع العربية والضريبة والفوترة الإلكترونية والعملات المتعددة، وهل هو مجاني، ومتى يكون نظام ERP المناسب لشركتك في ليبيا والخليج.",
+      "ERPNext يعمل بالعربية بالكامل، بلا رسوم ترخيص، يدعم ضريبة القيمة المضافة والفوترة الإلكترونية والعملات المتعددة — دليل عملي للشركات في ليبيا والخليج.",
     intro:
       "يعمل ERPNext بالعربية بالكامل: يأتي مع ترجمة عربية وواجهة من اليمين إلى اليسار، ويختار كل مستخدم العربية أو الإنجليزية، ويطبع الفواتير بإحدى اللغتين أو بكلتيهما. وهو بلا رسوم ترخيص، ويدعم ضريبة القيمة المضافة والعملات المتعددة، ويلبّي قواعد الفوترة الإلكترونية السعودية عبر تطبيقات إضافية، مما يجعله خيارًا عمليًا لكثير من الشركات النامية في ليبيا والخليج. يتناول هذا الدليل طريقة عمل العربية فعليًا، والإعدادات الإقليمية، والفوترة الإلكترونية، والاستضافة، ومتى يناسبك نظام آخر.",
     sections: [

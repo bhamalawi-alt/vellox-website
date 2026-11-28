@@ -4,8 +4,8 @@
     "date": "2026-11-15",
     "service": "erp-implementation",
     "category": "ERP",
-    "title": "ERPNext and UAE e-invoicing: what companies need to prepare",
-    "description": "The UAE's e-invoicing dates, who must comply, how the Peppol five-corner model works, and how to prepare ERPNext and your Accredited Service Provider.",
+    "title": "ERPNext & UAE E-Invoicing: Compliance Guide — Vellox Studio",
+    "description": "UAE structured e-invoicing starts Jan & July 2027. How ERPNext connects to Accredited Service Providers via Peppol PINT AE, and gets your company compliant.",
     "intro": "The UAE is making structured e-invoicing mandatory in phases. Businesses with revenue of AED 50 million or more must go live by 1 January 2027, and smaller businesses by 1 July 2027. ERPNext has no UAE e-invoicing in its core, so it meets the rules by connecting to an Accredited Service Provider through an app or an integration. This guide explains the system, the official dates, how it differs from Saudi Arabia's, and what to prepare in ERPNext.",
     "sections": [
       {

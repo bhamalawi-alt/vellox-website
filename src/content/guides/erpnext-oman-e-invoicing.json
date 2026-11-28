@@ -4,8 +4,8 @@
     "date": "2026-11-15",
     "service": "erp-implementation",
     "category": "ERP",
-    "title": "ERPNext and Oman e-invoicing (Fawtara): how to get ready",
-    "description": "Oman's Fawtara e-invoicing becomes mandatory on 1 April and 1 October 2027. Who is covered, what the rules require, and how to prepare ERPNext.",
+    "title": "ERPNext & Oman Fawtara E-Invoicing: Compliance Guide — Vellox Studio",
+    "description": "Oman Fawtara e-invoicing starts April & October 2027. How ERPNext connects to accredited providers, meets Peppol PINT OM, and gets your company compliant.",
     "intro": "Oman's e-invoicing programme, Fawtara, is run by the Oman Tax Authority. VAT-registered businesses with annual supplies above OMR 5 million must issue electronic tax invoices from 1 April 2027, and all other taxable persons from 1 October 2027. ERPNext has no built-in Fawtara support, so it has to be connected through an accredited service provider. This guide covers the rules as they stand in November 2026, how they differ from Saudi Arabia and the UAE, and how to prepare ERPNext.",
     "sections": [
       {

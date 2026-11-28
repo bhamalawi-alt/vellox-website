@@ -1,7 +1,7 @@
 import type { PageCopy } from "../../pages/home";
 
 export const COPY: PageCopy = {
-  metaTitle: "استوديو للهوية والمواقع وERPNext في ليبيا والخليج — Vellox Studio",
+  metaTitle: "استوديو تصميم ومواقع وERPNext — Vellox Studio",
   hero: {
     metaLeft: "عمل عن بُعد",
     metaRight: "ليبيا والخليج",

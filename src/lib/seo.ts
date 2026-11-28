@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ARABIC_LIVE, localePath, type Locale } from "./i18n";
 
-export const BASE = "https://www.velloxstudio.com";
+export const BASE = "https://velloxstudio.com";
 
 /**
  * Per-page metadata. `path` is the locale-less path (`/about`); the canonical

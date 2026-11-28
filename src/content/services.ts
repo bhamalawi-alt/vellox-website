@@ -230,9 +230,9 @@ export const SERVICES: ServiceEntry[] = [
     tagline:
       "One system to run your operations: we help you choose the right ERP, then implement it around how you work.",
     metaTitle:
-      "ERP Consulting & Implementation: Oman, Libya — Vellox Studio",
+      "ERPNext Consultants in Oman, Libya & KSA — Vellox Studio",
     metaDescription:
-      "ERP consulting and implementation for companies in Oman, Libya and the Gulf: we map how you work, recommend the right system and implement ERPNext in Arabic.",
+      "ERPNext implementation for companies in Oman, Libya, Saudi Arabia & UAE: process mapping, custom workflows, data migration and Arabic support. Free scoping call.",
     intro: [
       "For companies outgrowing spreadsheets and disconnected SaaS tools, an ERP puts accounting, inventory, CRM and HR in one system. The hard part is choosing the right one and setting it up properly.",
       "We start from your processes, recommend the system that fits, and implement it. Our implementation work is on ERPNext, the open-source ERP; when another system suits you better, we tell you before you spend anything.",

@@ -42,6 +42,8 @@ export function CaseStudyCard({
             alt={study.coverAlt || `${study.title} project`}
             loading="lazy"
             decoding="async"
+            width={1200}
+            height={900}
             className="absolute inset-0 h-full w-full object-cover"
           />
         ) : (

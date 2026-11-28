@@ -120,6 +120,8 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
                 alt={project.coverAlt || project.title}
                 decoding="async"
                 fetchPriority="high"
+                width={1200}
+                height={675}
                 className="absolute inset-0 h-full w-full object-cover"
               />
             ) : (
@@ -195,6 +197,8 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
                     alt={g.alt || ui.galleryImageAlt(project.title, i + 1)}
                     loading="lazy"
                     decoding="async"
+                    width={1200}
+                    height={800}
                     className="h-full w-full object-cover"
                   />
                 </li>
