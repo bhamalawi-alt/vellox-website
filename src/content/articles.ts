@@ -155,7 +155,7 @@ const EN: Article[] = [
         heading: "Cloud or on your own server, open source or licensed",
         paragraphs: [
           "Modern ERPs run either in the cloud or on a server you control. Cloud is faster to start and needs no IT team; your own server gives you full control over your data and where it is stored.",
-          "Licensed systems charge per user, every year. [Open-source systems such as ERPNext](/insights/erpnext-in-arabic) have [no licence fee](https://frappe.io/erpnext) for the software itself, so [the cost goes into setting it up properly](/insights/erpnext-cost) around your processes, hosting and support.",
+          "Licensed systems charge per user, every year. [Open-source systems such as ERPNext](/insights/erpnext-in-arabic) have [no licence fee](https://frappe.io/erpnext) for the software itself, so [the cost goes into setting it up properly](/insights/erpnext-cost) around your processes, hosting and support. If you are choosing between ERPNext and Odoo, [this comparison](/insights/erpnext-vs-odoo) sets out how each is licensed.",
         ],
       },
       {
@@ -234,7 +234,7 @@ const EN: Article[] = [
           "Custom design or a template: custom design takes research, layout and several rounds of review",
           "Languages: a proper Arabic and English site needs right-to-left layouts, not just translated text",
           "Content management: whether your team can update pages, projects and articles without a developer",
-          "Features: [online payments](/services/ecommerce), bookings, member areas or integrations with other systems",
+          "Features: [online payments](/services/ecommerce), bookings, member areas or integrations with other systems; a customer app is a separate project, priced in our [app cost guide for Oman and Libya](/insights/app-development-cost-oman-libya)",
           "Content: who writes the copy and who provides the photos",
         ],
       },
@@ -846,7 +846,7 @@ const EN: Article[] = [
           "An ERPNext budget has two shapes. Year one carries the one-off costs: implementation, data migration, document design, training, any hardware, and the e-invoicing setup if you invoice in Saudi Arabia. Hosting and support start in the same year but are small beside them.",
           "From year two the one-off costs are gone. What remains is hosting, a support plan or support hours, and upgrades. Because ERPNext has [no fee per user](https://frappe.io/erpnext), these do not rise when you add staff. Hosting rises only when the system needs a larger server.",
           "Upgrades are the later-year cost to plan for. Frappe says it plans to support two major versions of ERPNext at a time, which it puts at roughly 2.5 to 3 years of support for each version. Plan for a major upgrade inside that window, and expect it to cost more the more custom code you carry.",
-          "This is the main contrast with systems licensed per user, where the yearly bill grows as the team grows.",
+          "This is the main contrast with systems licensed per user, such as the [Enterprise edition of Odoo](/insights/erpnext-vs-odoo), where the yearly bill grows as the team grows.",
         ],
       },
       {
@@ -1035,7 +1035,7 @@ const AR: Article[] = [
         heading: "سحابي أم على خادمك، مفتوح المصدر أم بترخيص؟",
         paragraphs: [
           "تعمل أنظمة ERP الحديثة إما على السحابة أو على خادم تتحكم فيه. السحابة أسرع في البدء ولا تحتاج فريق تقنية معلومات، والخادم الخاص يمنحك تحكمًا كاملًا في بياناتك ومكان حفظها.",
-          "الأنظمة المرخّصة تفرض رسومًا لكل مستخدم كل سنة. أما [الأنظمة مفتوحة المصدر مثل ERPNext](/insights/erpnext-in-arabic) [فلا رسوم ترخيص](https://frappe.io/erpnext) فيها على البرنامج نفسه، [فتذهب التكلفة إلى إعداده جيدًا](/insights/erpnext-cost) وفق عملياتك، وإلى الاستضافة والدعم.",
+          "الأنظمة المرخّصة تفرض رسومًا لكل مستخدم كل سنة. أما [الأنظمة مفتوحة المصدر مثل ERPNext](/insights/erpnext-in-arabic) [فلا رسوم ترخيص](https://frappe.io/erpnext) فيها على البرنامج نفسه، [فتذهب التكلفة إلى إعداده جيدًا](/insights/erpnext-cost) وفق عملياتك، وإلى الاستضافة والدعم. وإن كنت تفاضل بين ERPNext وOdoo، فإن [هذه المقارنة](/insights/erpnext-vs-odoo) توضح كيف يُرخَّص كل منهما.",
         ],
       },
       {
@@ -1114,7 +1114,7 @@ const AR: Article[] = [
           "تصميم خاص أم قالب جاهز: التصميم الخاص يحتاج بحثًا وتخطيطًا وعدة جولات مراجعة",
           "اللغات: الموقع العربي والإنجليزي الصحيح يحتاج تصميمًا من اليمين إلى اليسار، لا مجرد ترجمة",
           "نظام إدارة المحتوى: هل يستطيع فريقك تحديث الصفحات والمشاريع والمقالات من دون مبرمج",
-          "الخصائص: [الدفع الإلكتروني](/services/ecommerce) أو الحجوزات أو مناطق الأعضاء أو الربط مع أنظمة أخرى",
+          "الخصائص: [الدفع الإلكتروني](/services/ecommerce) أو الحجوزات أو مناطق الأعضاء أو الربط مع أنظمة أخرى؛ أما تطبيق العملاء فمشروع منفصل، تجد أسعاره في [دليل تكلفة التطبيقات في عُمان وليبيا](/insights/app-development-cost-oman-libya)",
           "المحتوى: من يكتب النصوص ومن يوفّر الصور",
         ],
       },
@@ -1672,7 +1672,7 @@ const AR: Article[] = [
         heading: "البرنامج نفسه: بلا رسوم ترخيص",
         paragraphs: [
           "يصدر ERPNext [برخصة GNU GPL](https://www.gnu.org/licenses/gpl-3.0.html) مفتوحة المصدر. يمكنك استخدامه لأي عدد من المستخدمين والشركات دون رسوم ترخيص، وكل الوحدات متاحة.",
-          "وهذا أكبر فرق عن الأنظمة المرخّصة لكل مستخدم، حيث ترتفع التكلفة مع كل موظف تضيفه. أما مع ERPNext فإضافة المستخدمين لا تغيّر ما تدفعه مقابل البرنامج.",
+          "وهذا أكبر فرق عن الأنظمة المرخّصة لكل مستخدم، مثل [نسخة Enterprise من Odoo](/insights/erpnext-vs-odoo)، حيث ترتفع التكلفة مع كل موظف تضيفه. أما مع ERPNext فإضافة المستخدمين لا تغيّر ما تدفعه مقابل البرنامج.",
         ],
       },
       {
@@ -1836,6 +1836,7 @@ const ALSO_FOR: Record<string, string[]> = {
   "how-much-does-a-website-cost": ["ecommerce", "brand-identity"],
   "how-to-choose-a-web-design-company": ["ecommerce", "user-experience-design", "web-mobile-applications"],
   "brand-identity-cost-oman-libya": ["brand-strategy"],
+  "online-store-oman-libya": ["visual-content"],
 };
 
 /** The guides shown on a service page, in its "related guides" block. */
