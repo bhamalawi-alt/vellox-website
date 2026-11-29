@@ -1,0 +1,30 @@
+{
+  "enabledPlugins": {
+    "marketing-skills@marketingskills": true,
+    "aaron-marketing@aaron": true,
+    "claude-seo@agricidaniel-claude-seo": true
+  },
+  "extraKnownMarketplaces": {
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills",
+        "ref": "v2.14.29"
+      }
+    },
+    "aaron": {
+      "source": {
+        "source": "github",
+        "repo": "aaron-he-zhu/aaron-marketing-skills",
+        "ref": "v20.2.0"
+      }
+    },
+    "agricidaniel-claude-seo": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo",
+        "ref": "v2.6.3"
+      }
+    }
+  }
+}
