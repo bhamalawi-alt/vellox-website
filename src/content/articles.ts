@@ -360,7 +360,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext in Arabic: Open-Source ERP for Libya & Gulf Companies",
+    title: "ERPNext in Arabic: Open-Source ERP for Libya & the Gulf",
     description:
       "ERPNext works fully in Arabic with RTL layouts, VAT, e-invoicing and multi-currency — no licence fee. A practical guide for companies in Libya and the Gulf.",
     intro:
@@ -503,7 +503,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "web-development",
     category: "Web",
-    title: "How to choose a web design company: 8 questions to ask before you sign",
+    title: "How to Choose a Web Design Company: 8 Questions to Ask",
     description:
       "Eight questions that separate a reliable web design company from a risky one: portfolio, Arabic, ownership, editing, search, timeline and support.",
     intro:
@@ -782,7 +782,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "How much does ERPNext cost? Licence, Hosting & Implementation",
+    title: "How Much Does ERPNext Cost? Licence, Hosting & Setup",
     description:
       "ERPNext has no licence fee. Hosting starts at $5/mo, implementation from $2,000. See the full cost breakdown for ERPNext in Oman, Libya and Saudi Arabia.",
     intro:
@@ -1240,7 +1240,7 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "ERPNext بالعربي: نظام ERP مفتوح المصدر للشركات في ليبيا والخليج",
+    title: "ERPNext بالعربي: نظام ERP مفتوح المصدر لليبيا والخليج",
     description:
       "ERPNext يعمل بالعربية بالكامل، بلا رسوم ترخيص، يدعم ضريبة القيمة المضافة والفوترة الإلكترونية والعملات المتعددة — دليل عملي للشركات في ليبيا والخليج.",
     intro:
@@ -1521,7 +1521,7 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "الفوترة الإلكترونية مع ERPNext: دليل الربط مع هيئة الزكاة (فاتورة)",
+    title: "الفوترة الإلكترونية مع ERPNext: دليل الربط مع هيئة الزكاة",
     description:
       "ما الذي تتطلبه الفوترة الإلكترونية «فاتورة» في المرحلتين الأولى والثانية، وكيف يلبّيها ERPNext، وخطوات تجهيز شركتك في السعودية قبل موعد الربط.",
     intro:
