@@ -38,9 +38,9 @@ export default function Footer({ locale }: { locale: Locale }) {
               aria-label={column.heading}
               className="lg:col-span-2"
             >
-              <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-white/60">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/60">
                 {column.heading}
-              </h2>
+              </p>
               <ul className="mt-4 flex flex-col">
                 {column.links.map((link) => (
                   <li key={link.label}>
@@ -54,9 +54,9 @@ export default function Footer({ locale }: { locale: Locale }) {
           ))}
 
           <nav aria-label={ui.follow} className="lg:col-span-2">
-            <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-white/60">
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/60">
               {ui.follow}
-            </h2>
+            </p>
             <ul className="mt-4 flex flex-col">
               {site.SOCIAL_LINKS.map((social) => (
                 <li key={social.label}>
@@ -102,12 +102,12 @@ export default function Footer({ locale }: { locale: Locale }) {
           </nav>
         </div>
         <p className="pb-6 text-xs text-white/50">
-          Interface components adapted from{" "}
-          <a href="https://skiper-ui.com" className={`underline underline-offset-2 hover:text-white ${linkBase}`}>
+          {ui.creditPrefix}{" "}
+          <a href="https://skiper-ui.com" rel="nofollow noopener" className={`underline underline-offset-2 hover:text-white ${linkBase}`}>
             Skiper UI
           </a>{" "}
-          and{" "}
-          <a href="https://www.vengenceui.com" className={`underline underline-offset-2 hover:text-white ${linkBase}`}>
+          {ui.creditAnd}{" "}
+          <a href="https://www.vengenceui.com" rel="nofollow noopener" className={`underline underline-offset-2 hover:text-white ${linkBase}`}>
             Vengeance UI
           </a>
           .

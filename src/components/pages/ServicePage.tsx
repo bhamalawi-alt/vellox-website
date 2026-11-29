@@ -87,8 +87,9 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: ui.breadcrumbServices, item: BASE + href("/services") },
-          { "@type": "ListItem", position: 2, name: service.title, item: url },
+          { "@type": "ListItem", position: 1, name: "Vellox Studio", item: locale === "ar" ? `${BASE}/ar` : BASE },
+          { "@type": "ListItem", position: 2, name: ui.breadcrumbServices, item: BASE + href("/services") },
+          { "@type": "ListItem", position: 3, name: service.title, item: url },
         ],
       },
     ],

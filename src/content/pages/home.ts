@@ -1,12 +1,12 @@
 export const COPY = {
-  "metaTitle": "ERPNext, Brand & Web Design — Libya, KSA, UAE, Oman",
+  "metaTitle": "Vellox Studio — Brand, Websites & ERP for Libya & the Gulf",
   "hero": {
     "metaLeft": "Remote-first",
     "metaRight": "Libya & Gulf",
     "eyebrow": "Business Development Studio",
     "headline": "We design brands and build websites and stores for companies in Libya and the Gulf.",
     "support": "One team from the first logo to the store that sells it — and, when you're ready, the system that runs the business.",
-    "metaDescription": "ERPNext consulting & implementation, brand identity, web design and eCommerce for companies in Libya, Saudi Arabia, UAE and Oman. Full-cycle studio.",
+    "metaDescription": "Brand identity, web design, eCommerce and ERP implementation for companies in Libya, Saudi Arabia, the UAE and Oman. One team from strategy to launch.",
     "primaryCta": "Start a Project",
     "emphasis": ["Libya", "Gulf."],
     "secondaryCta": "View Work",

@@ -59,9 +59,9 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "What is an ERP System? A Guide for Companies in Oman & Gulf",
+    title: "What Is an ERP System? A Plain Guide for Gulf Companies",
     description:
-      "What an ERP system does, why companies in Oman and the Gulf need one, how to choose ERPNext, and what implementation costs — without stopping your business.",
+      "What an ERP system does, the signs your company needs one, what it replaces, and how to choose and roll one out without stopping the business.",
     intro:
       "An ERP (Enterprise Resource Planning) system is one piece of software, built on one shared database, that runs a company's core operations: accounting, purchasing, stock, sales and often manufacturing, projects and HR. Every department works from the same figures, so an order entered once updates stock, invoices and the accounts without retyping. This guide explains the main modules, how ERP differs from accounting software, the signs your company is ready for one, and how to choose and roll one out.",
     sections: [
@@ -620,7 +620,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext & ZATCA e-invoicing: Saudi Compliance Guide — Vellox Studio",
+    title: "ERPNext & ZATCA E-Invoicing: Saudi Compliance Guide",
     description:
       "How ERPNext meets Saudi FATOORA phase one and two: XML, QR codes, cryptographic stamps, ZATCA clearance. Step-by-step compliance guide for your company.",
     intro:

@@ -17,6 +17,7 @@ import { StaggerText } from "../ui/stagger-text";
 import { StatsCounter } from "../ui/stats-counter";
 import { StickyStack } from "../ui/sticky-stack";
 import { homeCopy, portfolioCopy } from "../../content/pages";
+import { getArticles } from "../../content/articles";
 import { getServices } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { coverForService, getProjects } from "../../lib/projects";
@@ -44,6 +45,11 @@ export function HomePage({ locale }: { locale: Locale }) {
   // The industries are the emphasised words; the rest stays white.
   const em = new Set(COPY.hero.emphasis);
   const headline = COPY.hero.headline.split(" ").map((w) => ({ w, em: em.has(w) }));
+
+  // The newest guides, so the home page links into the guide library.
+  const guides = [...getArticles(locale)]
+    .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date))
+    .slice(0, 4);
 
   const projects = getProjects(locale);
   const featured = projects.filter((p) => p.featured);
@@ -240,6 +246,36 @@ export function HomePage({ locale }: { locale: Locale }) {
                   </li>
                 );
               })}
+            </ul>
+          </div>
+        </section>
+      ) : null}
+
+      {guides.length ? (
+        <section className="bg-bg py-24 text-ink md:py-32" aria-labelledby="guides-heading">
+          <div className="mx-auto w-full max-w-6xl px-6">
+            <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4">
+              <h2 id="guides-heading" className="display text-3xl leading-[1.05] md:text-5xl">
+                {ui.homeGuidesHeading}
+              </h2>
+              <ArrowLink href={href("/insights")} className="text-sm text-ink">
+                {ui.allGuides}
+              </ArrowLink>
+            </div>
+            <ul className="border-t border-line">
+              {guides.map((guide) => (
+                <li key={guide.slug} className="border-b border-line">
+                  <Link
+                    href={href(`/insights/${guide.slug}`)}
+                    className="group flex flex-col gap-2 py-6 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink md:flex-row md:items-baseline md:justify-between md:gap-8"
+                  >
+                    <span className="display text-lg md:text-2xl">{guide.title}</span>
+                    <span className="shrink-0 font-mono text-[11px] uppercase tracking-[0.14em] text-muted group-hover:text-ink">
+                      {ui.readArticle} <span aria-hidden="true">{glyph}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </section>

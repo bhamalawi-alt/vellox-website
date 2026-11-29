@@ -5,3 +5,11 @@
 # Old trailing-slash legal URLs
 /privacy/ /privacy 301
 /terms/ /terms 301
+
+# Sample portfolio projects that were removed; Search Console still finds them.
+/portfolio/atlas-fintech /portfolio 301
+/portfolio/aurelia-wellness /portfolio 301
+/portfolio/northwind-coffee /portfolio 301
+/ar/portfolio/atlas-fintech /ar/portfolio 301
+/ar/portfolio/aurelia-wellness /ar/portfolio 301
+/ar/portfolio/northwind-coffee /ar/portfolio 301

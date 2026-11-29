@@ -16,6 +16,8 @@ export const UI: UiStrings = {
   privacy: "الخصوصية",
   terms: "الشروط",
   backToTop: "العودة إلى الأعلى",
+  creditPrefix: "مكوّنات الواجهة مقتبسة من",
+  creditAnd: "و",
   legal: "قانوني",
   lastUpdated: (date: string) => `آخر تحديث: ${date}.`,
   englishPrevails:
@@ -58,6 +60,8 @@ export const UI: UiStrings = {
   publishedOn: (date: string) => `نُشر في ${date}`,
   updatedOn: (date: string) => `حُدّث في ${date}`,
   relatedGuides: "أدلة حول هذا الموضوع",
+  homeGuidesHeading: "أدلة لأصحاب الشركات",
+  allGuides: "كل الأدلة",
   moreGuides: "أدلة أخرى",
   timeline: "المدة",
   viewService: "عرض الخدمة",

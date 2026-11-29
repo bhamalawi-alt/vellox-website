@@ -14,6 +14,7 @@ import {
 } from "framer-motion";
 
 import { BrandMark } from "../BrandLogo";
+import { imageSources } from "../../lib/project-images";
 
 // An image without src renders as a branded placeholder tile.
 export type GalleryImage = { src?: string; alt: string };
@@ -43,7 +44,8 @@ function Column({
         >
           {image.src ? (
             <img
-              src={image.src}
+              {...imageSources(image.src)}
+              sizes="(min-width: 768px) 25vw, 50vw"
               alt={image.alt}
               loading="lazy"
               decoding="async"

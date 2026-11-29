@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ARABIC_LIVE, localePath, type Locale } from "./i18n";
 
-export const BASE = "https://velloxstudio.com";
+export const BASE = "https://www.velloxstudio.com";
 
 /**
  * Per-page metadata. `path` is the locale-less path (`/about`); the canonical
@@ -30,7 +30,7 @@ export function pageMeta(o: {
       description: o.description,
       url,
       siteName: "Vellox Studio",
-      locale: o.locale === "ar" ? "ar" : "en_US",
+      locale: o.locale === "ar" ? "ar_AR" : "en_US",
       type: "website",
       images: [{ url: "/og-default.png", width: 1200, height: 630, alt: "Vellox Studio" }],
     },

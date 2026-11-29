@@ -123,8 +123,9 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: ui.articlesHeading, item: BASE + href("/insights") },
-          { "@type": "ListItem", position: 2, name: article.title, item: url },
+          { "@type": "ListItem", position: 1, name: "Vellox Studio", item: locale === "ar" ? `${BASE}/ar` : BASE },
+          { "@type": "ListItem", position: 2, name: ui.articlesHeading, item: BASE + href("/insights") },
+          { "@type": "ListItem", position: 3, name: article.title, item: url },
         ],
       },
     ],
