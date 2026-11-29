@@ -30,6 +30,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [ERPNext & Oman Fawtara E-Invoicing: Compliance Guide](https://www.velloxstudio.com/insights/erpnext-oman-e-invoicing)
 - [Starting an Online Store in Oman & Libya: What You Need](https://www.velloxstudio.com/insights/online-store-oman-libya)
 - [ERPNext in Oman: Implementation, Customisation & Support](https://www.velloxstudio.com/insights/erpnext-oman)
+- [ERPNext in Saudi Arabia: Implementation, Cost & Support](https://www.velloxstudio.com/insights/erpnext-saudi-arabia)
 - [How much does a brand identity cost in Oman and Libya?](https://www.velloxstudio.com/insights/brand-identity-cost-oman-libya)
 - [How much does a mobile app cost in Oman and Libya?](https://www.velloxstudio.com/insights/app-development-cost-oman-libya)
 
@@ -68,6 +69,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [مقارنة ERPNext و Odoo: أيهما أنسب للسعودية والخليج؟](https://www.velloxstudio.com/ar/insights/erpnext-vs-odoo)
 - [ERPNext والفوترة الإلكترونية في الإمارات: ما يلزم تجهيزه؟](https://www.velloxstudio.com/ar/insights/erpnext-uae-e-invoicing)
 - [ERPNext في عُمان: التنفيذ والتخصيص والدعم](https://www.velloxstudio.com/ar/insights/erpnext-oman)
+- [ERPNext في السعودية: التنفيذ والتكلفة والدعم](https://www.velloxstudio.com/ar/insights/erpnext-saudi-arabia)
 - [ERPNext والفوترة الإلكترونية في عُمان «فوترة»: كيف تستعد؟](https://www.velloxstudio.com/ar/insights/erpnext-oman-e-invoicing)
 - [فتح متجر إلكتروني في عُمان وليبيا: الدفع والترخيص والتوصيل](https://www.velloxstudio.com/ar/insights/online-store-oman-libya)
 - [كم تكلفة تصميم هوية بصرية في عُمان وليبيا؟](https://www.velloxstudio.com/ar/insights/brand-identity-cost-oman-libya)

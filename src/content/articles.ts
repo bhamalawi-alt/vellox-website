@@ -11,6 +11,7 @@ import type { Locale } from "../lib/i18n";
 import erpnextVsOdoo from "./guides/erpnext-vs-odoo.json";
 import omanEInvoicing from "./guides/erpnext-oman-e-invoicing.json";
 import erpnextOman from "./guides/erpnext-oman.json";
+import erpnextSaudiArabia from "./guides/erpnext-saudi-arabia.json";
 import onlineStoreOmanLibya from "./guides/online-store-oman-libya.json";
 import brandIdentityCost from "./guides/brand-identity-cost-oman-libya.json";
 import appDevelopmentCost from "./guides/app-development-cost-oman-libya.json";
@@ -768,6 +769,7 @@ const EN: Article[] = [
         heading: "What about the rest of the Gulf?",
         paragraphs: [
           "[The UAE has announced its own e-invoicing system](/insights/erpnext-uae-e-invoicing), introduced in phases starting with larger businesses, and [Oman has announced a programme of its own](/insights/erpnext-oman-e-invoicing). The details differ from Saudi Arabia's, so check the rules in each country where you invoice. Rules and dates change, so confirm what applies to you with your tax adviser.",
+          "For the wider picture of an ERPNext project in the Kingdom, see our guide to [ERPNext in Saudi Arabia](/insights/erpnext-saudi-arabia): implementation, cost and how to choose a provider.",
         ],
       },
     ],
@@ -1648,6 +1650,7 @@ const AR: Article[] = [
         heading: "وماذا عن بقية دول الخليج؟",
         paragraphs: [
           "[أعلنت الإمارات نظامها الخاص للفوترة الإلكترونية](/insights/erpnext-uae-e-invoicing)، ويُطبَّق على مراحل تبدأ بالشركات الأكبر، كما [أعلنت عُمان برنامجها الخاص](/insights/erpnext-oman-e-invoicing). وتختلف التفاصيل عن السعودية، لذا راجع القواعد في كل بلد تصدر فيه فواتير. ولأن القواعد والمواعيد تتغير، تأكد مما ينطبق عليك مع مستشارك الضريبي.",
+          "وللصورة الأوسع لمشروع ERPNext في المملكة، راجع دليلنا عن [ERPNext في السعودية](/insights/erpnext-saudi-arabia): التنفيذ والتكلفة وكيف تختار المزوّد.",
         ],
       },
     ],
@@ -1813,7 +1816,7 @@ const AR: Article[] = [
 
 // Longer guides are kept one per file in ./guides, each with its English and
 // Arabic versions, and join the lists here.
-const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, erpnextOman, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
+const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, erpnextOman, erpnextSaudiArabia, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
 for (const guide of GUIDES) {
   EN.push(guide.en);
   AR.push(guide.ar);

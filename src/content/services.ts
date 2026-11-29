@@ -246,7 +246,7 @@ export const SERVICES: ServiceEntry[] = [
     intro: [
       "For companies outgrowing spreadsheets and disconnected SaaS tools, an ERP puts accounting, inventory, CRM and HR in one system. The hard part is choosing the right one and setting it up properly.",
       "We start from your processes, recommend the system that fits, and implement it. Our implementation work is on ERPNext, the open-source ERP; when another system suits you better, we tell you before you spend anything.",
-      "Working with a company in Oman? Read our guide to [ERPNext in Oman](/insights/erpnext-oman): implementation, customisation, integrations and support.",
+      "Working with a company in Oman or Saudi Arabia? Read our guides to [ERPNext in Oman](/insights/erpnext-oman) and [ERPNext in Saudi Arabia](/insights/erpnext-saudi-arabia): implementation, customisation, cost and support.",
     ],
     included: [
       "Discovery, process mapping & system selection",

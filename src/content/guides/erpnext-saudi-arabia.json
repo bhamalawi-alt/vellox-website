@@ -1,0 +1,296 @@
+{
+  "en": {
+    "slug": "erpnext-saudi-arabia",
+    "date": "2026-11-29",
+    "service": "erp-implementation",
+    "category": "ERP",
+    "title": "ERPNext in Saudi Arabia: Implementation, Cost & Support",
+    "description": "What an ERPNext project in Saudi Arabia involves, what drives its cost, and how to choose an ERPNext service provider: phases, customisation, hosting, support.",
+    "intro": "We implement, customise and support ERPNext for companies in Saudi Arabia, working remotely across Libya and the Gulf. You get one system for accounting, stock, sales and purchasing, set up around how your company already works, in Arabic, English or both, and supported after go-live. A typical project takes 6 to 16 weeks depending on the modules. If you are comparing ERPNext service providers in the Kingdom, price alone will not tell them apart. This guide covers what an implementation involves, what the Saudi setting adds, what drives the cost and how to choose a provider by comparing scopes.",
+    "sections": [
+      {
+        "heading": "Why ERPNext suits companies in Saudi Arabia",
+        "paragraphs": [
+          "ERPNext is an [open-source ERP](https://frappe.io/erpnext) that puts accounting, inventory, sales, purchasing, manufacturing and HR in one system. Four things make it a practical fit for a Saudi company.",
+          "The first is Arabic. ERPNext supports Arabic and right-to-left screens, each user can choose their own language, and invoices can be printed in Arabic, English or both side by side. Our guide to [ERPNext in Arabic](/insights/erpnext-in-arabic) shows how this works in practice. The other three:"
+        ],
+        "list": [
+          "Saudi riyal: Frappe's [country data](https://github.com/frappe/frappe/blob/develop/frappe/geo/country_info.json) lists Saudi Arabia with the riyal (SAR) and its 100-halala subunit. You can keep your books in SAR and still trade in dollars or euros, because accounts and reports run in several currencies with exchange rates.",
+          "Multi-company: one installation can hold several companies and branches, which suits a group with more than one legal entity.",
+          "No per-user licence: the software has no licence fee, whether you have five users or fifty, so adding staff does not raise the software bill."
+        ]
+      },
+      {
+        "heading": "What an ERPNext implementation involves, phase by phase",
+        "paragraphs": [
+          "Implementation means setting ERPNext up around how your company works. Our [ERP implementation service](/services/erp-implementation) typically runs 6 to 16 weeks depending on the modules. A company that starts with accounting and stock sits toward the short end; adding manufacturing, HR or several companies lengthens it. The work follows this order:"
+        ],
+        "list": [
+          "Discovery and process mapping: we learn how you sell, buy, stock and approve, and agree what the system must do. If another system would suit you better, we say so before any work starts.",
+          "Core setup: company, chart of accounts, taxes, warehouses, price lists, users and roles.",
+          "Customisation: the extra fields, approval steps, reports and print formats your processes need.",
+          "Integrations: connecting ERPNext to the other systems you use.",
+          "Data migration: moving customers, suppliers, items, opening balances and open invoices from spreadsheets or your old system, after the data has been cleaned.",
+          "Training and testing: your team works through real cases on a copy of the system before go-live.",
+          "Go-live and the first weeks: we support real use, usually in stages so the business never stops."
+        ]
+      },
+      {
+        "heading": "What the Saudi setting adds: VAT and e-invoicing",
+        "paragraphs": [
+          "ERPNext handles VAT through flexible tax templates, which we set up with your accountant during core setup. What is specific to Saudi Arabia is e-invoicing. FATOORA, run by the [Zakat, Tax and Customs Authority (ZATCA)](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx), is not part of ERPNext's core. It is added by apps on the Frappe marketplace, which Frappe lists on its [page for Saudi Arabia](https://frappe.io/erpnext/saudiarabia) together with other apps built for the Kingdom, such as Zakat calculation.",
+          "We keep the details in their own guide, [ERPNext and ZATCA e-invoicing](/insights/erpnext-zatca-e-invoicing), so they are not repeated here. In planning terms, treat it as a separate line of the project, with its own setup and testing, and ask any provider how they have handled it."
+        ]
+      },
+      {
+        "heading": "Customisation: DocTypes, workflows, reports and print formats",
+        "paragraphs": [
+          "Much of ERPNext can be adapted without touching its core. A [DocType](https://docs.frappe.io/framework/user/en/basics/doctypes) is the building block behind every record in the system, such as a customer or an invoice, and it defines which fields are stored and how they behave. Extra fields and new DocTypes are how we capture what is specific to your company.",
+          "The main tools are these:"
+        ],
+        "list": [
+          "DocTypes and fields: add a field to an existing form, or create a new record type for something ERPNext does not cover.",
+          "Workflows: customisable multi-level approvals, so a document passes through the people you choose before it is submitted.",
+          "Reports: standard reports adjusted to your columns and filters, and custom reports for the figures your managers ask for.",
+          "Print formats: invoices, quotations and delivery notes designed in Arabic, English or both."
+        ]
+      },
+      {
+        "heading": "Four typical customisation needs",
+        "paragraphs": [
+          "These are the kinds of requests we see, described in general terms. The closer you stay to the standard system, the lower the cost today and the easier each upgrade, so we keep custom code for what configuration cannot do."
+        ],
+        "list": [
+          "An approval step: purchase orders above an agreed amount go to a second approver before they reach the supplier.",
+          "A bilingual invoice: a print format with every label in Arabic and English, plus your logo and letter head, so one page serves local and foreign customers.",
+          "An extra field and a report: a field on the sales order for the project or site a delivery is for, and a report that groups sales by it.",
+          "A role-based view: warehouse staff see stock and deliveries but not the accounts. ERPNext sets roles and permissions down to the field."
+        ]
+      },
+      {
+        "heading": "Integrations: payments, eCommerce, shipping and reporting",
+        "paragraphs": [
+          "ERPNext has a REST API, and its [product page](https://frappe.io/erpnext) lists connectors for payment gateways and eCommerce platforms. Which ones you need depends on how your company takes and makes payments, so we scope integrations during discovery. In general terms:"
+        ],
+        "list": [
+          "Banks and payment providers: online payments connect through a gateway's API. Whether a particular Saudi bank or provider offers one is something to confirm with them early.",
+          "eCommerce: ERPNext lists connectors for platforms such as Shopify and WooCommerce. For Saudi platforms such as [Salla](https://salla.com/) and [Zid](https://zid.sa/), ask your provider whether a connector exists or the link has to be built on the API.",
+          "Shipping, WhatsApp and reporting tools: these are part of the integration work we do.",
+          "E-invoicing: this reaches ERPNext through the apps described in the section above."
+        ]
+      },
+      {
+        "heading": "Hosting: Frappe Cloud or your own server",
+        "paragraphs": [
+          "ERPNext needs a server. You can rent one on [Frappe Cloud](https://frappe.io/cloud/pricing), the hosting service from the company behind ERPNext, which handles updates and backups for a monthly fee, or run it on your own server or a cloud provider you choose.",
+          "Frappe Cloud lets you choose the cloud provider and the region your site runs in. If your sector has rules about where data must be stored, decide this at the start, because moving later is possible but extra work. Either way the data belongs to you and can be exported at any time."
+        ]
+      },
+      {
+        "heading": "Support after go-live",
+        "paragraphs": [
+          "The first weeks of real use are when questions appear, so support starts at go-live. After that most companies keep a monthly support plan or a bank of support hours. It covers:"
+        ],
+        "list": [
+          "Answering questions and fixing problems",
+          "Small changes, such as a new report, field or print format",
+          "Training for new staff",
+          "Upgrades, which are easier when the system carries few custom changes"
+        ]
+      },
+      {
+        "heading": "What drives the cost of ERPNext in Saudi Arabia",
+        "paragraphs": [
+          "ERPNext has no licence fee. You pay for hosting, implementation, any customisation and support. Our [ERPNext cost guide](/insights/erpnext-cost) puts Frappe Cloud hosting from about SAR 19 a month, a small implementation (accounts and stock, under 20 users) at roughly SAR 7,500 to 45,000, and support plans at SAR 750 to 3,750 a month. These are estimates published by firms that implement ERPNext, not our price list.",
+          "Two providers can quote very different totals for the same company because they are not pricing the same work. What moves the price is scope:"
+        ],
+        "list": [
+          "How many modules you start with: accounting and stock only, or also manufacturing, HR and payroll.",
+          "How many companies, branches and warehouses you run.",
+          "How much data you move, and how clean it is.",
+          "How far your processes differ from ERPNext's standard way of working, which sets how much customisation is needed.",
+          "E-invoicing setup and testing, if you invoice in Saudi Arabia.",
+          "What happens after go-live: a support plan, a bank of hours, or nothing."
+        ]
+      },
+      {
+        "heading": "How to choose an ERPNext service provider: six questions",
+        "paragraphs": [
+          "Many buyers look for the lowest price and the highest quality at once, but no single ranking fits every company: the right provider is the one whose scope covers your needs. A lower total is not a better deal if it leaves out data migration, training or support, and a higher one is not better because it is higher. Compare scopes, not totals. These questions bring out the differences:"
+        ],
+        "list": [
+          "Can I see the written scope? It should list the modules, the data to move, the documents to design, the training and the support after go-live.",
+          "Can I see Arabic print formats and a working ZATCA setup? Ask to see them, not to hear about them.",
+          "Will you tell me if ERPNext is the wrong choice? A good provider starts from your processes. Our comparison of [ERPNext and Odoo](/insights/erpnext-vs-odoo) shows what an honest comparison looks like.",
+          "Who owns the system and the code, and where is it hosted? The answer should be you.",
+          "How are customisations and upgrades handled? Heavy custom code has to be checked at every major upgrade.",
+          "What happens after go-live? Ask what the support plan covers and how quickly questions are answered."
+        ]
+      },
+      {
+        "heading": "Common questions",
+        "paragraphs": [
+          "Can ERPNext be customised for our company in Saudi Arabia? Yes. Fields, workflows, reports and print formats are adapted to your processes, and custom apps are built only for what configuration cannot cover.",
+          "Do you offer ERPNext support in Saudi Arabia? Yes. We support companies remotely after go-live, with a monthly plan or a bank of hours, in Arabic or English.",
+          "Does ERPNext handle Saudi e-invoicing? Through apps added to it. Read our guide to [ERPNext and ZATCA e-invoicing](/insights/erpnext-zatca-e-invoicing) before you plan the project.",
+          "Is there a fee per user? No. The software has no licence fee, so adding staff does not raise its cost; hosting and support change with what you need.",
+          "How long does an ERPNext implementation take? Typically 6 to 16 weeks depending on the modules, covering process mapping, setup, data migration, training and support.",
+          "Can we start with a few modules and grow? Yes. Most companies start with accounting, stock, sales and purchasing, and add manufacturing or HR later, which is usually lighter on cost and easier on the team."
+        ]
+      }
+    ],
+    "cta": {
+      "heading": "Planning an ERPNext project in Saudi Arabia?",
+      "body": "Tell us how your company works. After a short call we send a written proposal with the scope, the price and the timeline.",
+      "label": "See ERP consulting and implementation"
+    }
+  },
+  "ar": {
+    "slug": "erpnext-saudi-arabia",
+    "date": "2026-11-29",
+    "service": "erp-implementation",
+    "category": "أنظمة ERP",
+    "title": "ERPNext في السعودية: التنفيذ والتكلفة والدعم",
+    "description": "ما الذي يشمله مشروع ERPNext في السعودية، وما الذي يحدد تكلفته، وكيف تختار مزوّد خدمات ERPNext: المراحل والتخصيص والاستضافة والدعم.",
+    "intro": "ننفّذ نظام ERPNext ونخصّصه وندعمه للشركات في السعودية، ونعمل عن بُعد في ليبيا ودول الخليج. تحصل على نظام واحد للمحاسبة والمخزون والمبيعات والمشتريات، يُعدّ وفق طريقة عمل شركتك بالعربية أو الإنجليزية أو كليهما، ويستمر دعمه بعد التشغيل. ويستغرق المشروع عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات. وإن كنت تقارن بين مزوّدي خدمات ERPNext في المملكة، فالسعر وحده لا يكشف الفرق بينهم، لأن كل عرض قد يغطي عملًا مختلفًا. يشرح هذا الدليل ما يشمله التنفيذ، وما تضيفه البيئة السعودية، وما الذي يحدد التكلفة، وكيف تختار المزوّد بمقارنة النطاقات لا الأرقام المجردة، وماذا تطلب منه قبل أن توقّع.",
+    "sections": [
+      {
+        "heading": "لماذا يناسب ERPNext الشركات في السعودية",
+        "paragraphs": [
+          "ERPNext [نظام ERP مفتوح المصدر](https://frappe.io/erpnext) يجمع المحاسبة والمخزون والمبيعات والمشتريات والتصنيع والموارد البشرية في نظام واحد. وهناك أربعة أمور تجعله مناسبًا عمليًا للشركة السعودية.",
+          "الأول هو العربية. يدعم ERPNext اللغة العربية والشاشات من اليمين إلى اليسار، ويختار كل مستخدم لغته، ويمكن طباعة الفواتير بالعربية أو الإنجليزية أو كلتيهما جنبًا إلى جنب. ويبيّن دليلنا عن [ERPNext بالعربي](/insights/erpnext-in-arabic) كيف يعمل ذلك عمليًا. أما الثلاثة الأخرى:"
+        ],
+        "list": [
+          "الريال السعودي: تدرج [بيانات الدول](https://github.com/frappe/frappe/blob/develop/frappe/geo/country_info.json) لدى Frappe السعودية بالريال (SAR) ووحدته الفرعية الهللة (100 هللة). فتستطيع مسك دفاترك بالريال والتعامل بالدولار أو اليورو، لأن الحسابات والتقارير تعمل بعدة عملات مع أسعار صرف.",
+          "تعدد الشركات: يستوعب تثبيت واحد عدة شركات وفروع، وهذا يناسب مجموعة فيها أكثر من كيان قانوني.",
+          "لا ترخيص لكل مستخدم: لا رسوم ترخيص على البرنامج، سواء كان لديك خمسة مستخدمين أو خمسون، فلا ترتفع تكلفة البرنامج بإضافة موظفين."
+        ]
+      },
+      {
+        "heading": "ما الذي يشمله تنفيذ ERPNext، مرحلةً بمرحلة",
+        "paragraphs": [
+          "التنفيذ يعني إعداد ERPNext وفق طريقة عمل شركتك، لا تركيب برنامج جاهز وتركه. ويستغرق مشروع [تنفيذ نظام ERP](/services/erp-implementation) لدينا عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات. فالشركة التي تبدأ بالمحاسبة والمخزون تقترب من الحد الأدنى، وتطيل المدةَ إضافةُ التصنيع أو الموارد البشرية أو عدة شركات. ويسير العمل بهذا الترتيب:"
+        ],
+        "list": [
+          "الاستكشاف ورسم العمليات: نتعرف على طريقة بيعك وشرائك وتخزينك واعتمادك، ونتفق على ما يجب أن يقدمه النظام. وإن كان نظام آخر أنسب لك أخبرناك قبل بدء أي عمل.",
+          "الإعداد الأساسي: الشركة ودليل الحسابات والضرائب والمستودعات وقوائم الأسعار والمستخدمون والصلاحيات.",
+          "التخصيص: الحقول الإضافية وخطوات الاعتماد والتقارير ونماذج الطباعة التي تحتاجها إجراءاتك.",
+          "التكاملات: ربط ERPNext بالأنظمة الأخرى التي تستخدمها.",
+          "نقل البيانات: نقل العملاء والموردين والأصناف والأرصدة الافتتاحية والفواتير المفتوحة من الجداول أو نظامك القديم، بعد تنظيف البيانات.",
+          "التدريب والاختبار: يجرّب فريقك حالات حقيقية على نسخة من النظام قبل التشغيل، فتظهر الأخطاء قبل أن تمس عملك الفعلي.",
+          "التشغيل والأسابيع الأولى: ندعم الاستخدام الفعلي، وغالبًا على مراحل حتى لا يتوقف العمل."
+        ]
+      },
+      {
+        "heading": "ما تضيفه البيئة السعودية: ضريبة القيمة المضافة والفوترة الإلكترونية",
+        "paragraphs": [
+          "يتعامل ERPNext مع ضريبة القيمة المضافة عبر قوالب ضريبية مرنة، نُعدّها مع محاسبك في مرحلة الإعداد الأساسي. أما ما تنفرد به السعودية فهو الفوترة الإلكترونية. فنظام «فاتورة» الذي تديره [هيئة الزكاة والضريبة والجمارك](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx) ليس جزءًا من النظام الأساسي في ERPNext، بل تضيفه تطبيقات من متجر Frappe، تعرضها Frappe في [صفحتها الخاصة بالسعودية](https://frappe.io/erpnext/saudiarabia) إلى جانب تطبيقات أخرى مبنية للمملكة، مثل حساب الزكاة.",
+          "ونفرد تفاصيل هذا الموضوع في دليل مستقل هو [ERPNext والفوترة الإلكترونية: الربط مع هيئة الزكاة](/insights/erpnext-zatca-e-invoicing)، فلا نكررها هنا. وما يهمك في التخطيط أن تعدّه بندًا منفصلًا في المشروع، له إعداده واختباره، وأن تسأل أي مزوّد كيف تعامل معه فعليًا.",
+          "وتتغير القواعد والمواعيد، فتأكد دائمًا مما ينطبق على شركتك مع مستشارك الضريبي."
+        ]
+      },
+      {
+        "heading": "التخصيص: نماذج DocType وسير العمل والتقارير ونماذج الطباعة",
+        "paragraphs": [
+          "يمكن تكييف جزء كبير من ERPNext دون المساس بنواته. و[DocType](https://docs.frappe.io/framework/user/en/basics/doctypes) هو اللبنة التي يقوم عليها كل سجل في النظام، مثل العميل أو الفاتورة، وهو يحدد الحقول المخزّنة وسلوكها. وبالحقول الإضافية ونماذج DocType الجديدة نلتقط ما تتميز به شركتك.",
+          "وهذه هي الأدوات الرئيسية:"
+        ],
+        "list": [
+          "نماذج DocType والحقول: إضافة حقل إلى نموذج قائم، أو إنشاء نوع سجل جديد لما لا يغطيه ERPNext.",
+          "سير العمل: موافقات متعددة المستويات قابلة للتخصيص، فيمر المستند بمن تحددهم قبل اعتماده.",
+          "التقارير: تقارير قياسية معدّلة بأعمدتك ومرشحاتك، وتقارير خاصة بالأرقام التي يطلبها مديروك.",
+          "نماذج الطباعة: فواتير وعروض أسعار وإشعارات تسليم مصممة بالعربية أو الإنجليزية أو كلتيهما."
+        ]
+      },
+      {
+        "heading": "أربع حاجات تخصيص نموذجية",
+        "paragraphs": [
+          "هذه أنواع الطلبات التي نصادفها، موصوفة بعبارات عامة. وكلما بقيت أقرب إلى النظام القياسي قلّت التكلفة اليوم وسهلت كل ترقية، لذلك نحتفظ بالشيفرة المخصصة لما لا تستطيع الإعدادات تحقيقه."
+        ],
+        "list": [
+          "خطوة اعتماد: أوامر الشراء التي تفوق مبلغًا متفقًا عليه تذهب إلى معتمِد ثانٍ قبل وصولها إلى المورد.",
+          "فاتورة ثنائية اللغة: نموذج طباعة تظهر فيه كل التسميات بالعربية والإنجليزية، مع شعارك وترويسة الشركة، فتخدم صفحة واحدة العميل المحلي والأجنبي.",
+          "حقل إضافي وتقرير: حقل في أمر البيع للمشروع أو الموقع الذي يُسلَّم إليه الطلب، وتقرير يجمّع المبيعات بحسبه.",
+          "عرض بحسب الدور: يرى موظفو المستودع المخزون والتسليم دون الحسابات. ويحدد ERPNext الأدوار والصلاحيات حتى مستوى الحقل."
+        ]
+      },
+      {
+        "heading": "التكاملات: المدفوعات والتجارة الإلكترونية والشحن والتقارير",
+        "paragraphs": [
+          "لدى ERPNext واجهة REST API، وتسرد [صفحة المنتج](https://frappe.io/erpnext) موصِّلات لبوابات الدفع ومنصات التجارة الإلكترونية. وما تحتاجه منها يعتمد على طريقة قبولك المدفوعات وسدادها، لذا نحدد التكاملات في مرحلة الاستكشاف. وبعبارات عامة:"
+        ],
+        "list": [
+          "البنوك ومزوّدو الدفع: تتصل المدفوعات الإلكترونية عبر واجهة API الخاصة ببوابة الدفع. وهل يوفرها بنك أو مزوّد سعودي بعينه أمر يُؤكَّد معه مبكرًا.",
+          "التجارة الإلكترونية: يسرد ERPNext موصِّلات لمنصات مثل Shopify وWooCommerce. أما المنصات السعودية مثل [سلة](https://salla.com/) و[زد](https://zid.sa/) فاسأل مزوّدك هل يوجد موصِّل جاهز أم يلزم بناء الربط عبر واجهة API.",
+          "الشحن وWhatsApp وأدوات التقارير: وهذه جزء من أعمال التكامل التي ننفذها.",
+          "الفوترة الإلكترونية: تصل إلى ERPNext عبر التطبيقات الموصوفة في القسم السابق."
+        ]
+      },
+      {
+        "heading": "الاستضافة: Frappe Cloud أو خادمك الخاص",
+        "paragraphs": [
+          "يحتاج ERPNext إلى خادم. يمكنك استئجار واحد على [Frappe Cloud](https://frappe.io/cloud/pricing)، خدمة الاستضافة من الشركة التي تقف وراء ERPNext، وهي تتولى التحديثات والنسخ الاحتياطية مقابل رسم شهري، أو تشغيله على خادمك أو على مزوّد سحابي تختاره.",
+          "وتتيح Frappe Cloud اختيار مزوّد السحابة والمنطقة التي يعمل فيها موقعك. وإن كان في قطاعك قواعد تحدد مكان تخزين البيانات فاحسم ذلك من البداية، لأن النقل لاحقًا ممكن لكنه عمل إضافي. وفي الحالتين تبقى البيانات ملكك ويمكن تصديرها في أي وقت."
+        ]
+      },
+      {
+        "heading": "الدعم بعد التشغيل",
+        "paragraphs": [
+          "الأسابيع الأولى من الاستخدام الفعلي هي وقت ظهور الأسئلة، ولذلك يبدأ الدعم عند التشغيل. وبعدها تحتفظ معظم الشركات بخطة دعم شهرية أو رصيد من ساعات الدعم. ويشمل:"
+        ],
+        "list": [
+          "الإجابة عن الأسئلة وإصلاح المشكلات",
+          "تعديلات صغيرة، مثل تقرير أو حقل أو نموذج طباعة جديد",
+          "تدريب الموظفين الجدد",
+          "الترقيات، وهي أسهل عندما يحمل النظام تعديلات مخصصة قليلة"
+        ]
+      },
+      {
+        "heading": "ما الذي يحدد تكلفة ERPNext في السعودية",
+        "paragraphs": [
+          "لا رسوم ترخيص على ERPNext. ما تدفعه هو الاستضافة والتنفيذ وأي تخصيص والدعم. ويذكر [دليل تكلفة ERPNext](/insights/erpnext-cost) لدينا أن استضافة Frappe Cloud تبدأ من نحو 19 ريالًا شهريًا، وأن التنفيذ الصغير (محاسبة ومخزون لأقل من 20 مستخدمًا) يقارب 7,500 إلى 45,000 ريال، وخطط الدعم من 750 إلى 3,750 ريال شهريًا. وهذه تقديرات تنشرها جهات تنفيذ ERPNext، وليست قائمة أسعارنا.",
+          "وقد يقدّم مزوّدان عرضين مختلفين جدًا لشركة واحدة لأنهما لا يسعّران العمل نفسه. فالذي يحرّك السعر هو النطاق، وهذه عناصره:",
+          "ولهذا لا يفيد أن تسأل «كم يكلّف ERPNext؟» قبل أن تعرف ما تريد تنفيذه. فكلما حددت الوحدات والفروع وشكل المستندات والبيانات التي ستنقلها، صار العرض الذي تتلقاه أدق وأسهل مقارنة بغيره."
+        ],
+        "list": [
+          "عدد الوحدات التي تبدأ بها: المحاسبة والمخزون فقط، أم يضاف إليها التصنيع والموارد البشرية والرواتب.",
+          "عدد الشركات والفروع والمستودعات التي تديرها.",
+          "حجم البيانات المنقولة ومدى نظافتها.",
+          "مدى اختلاف إجراءاتك عن طريقة عمل ERPNext القياسية، وهو ما يحدد حجم التخصيص المطلوب.",
+          "إعداد الفوترة الإلكترونية واختبارها، إن كنت تصدر فواتير في السعودية.",
+          "ما بعد التشغيل: خطة دعم، أو رصيد ساعات، أو لا شيء."
+        ]
+      },
+      {
+        "heading": "كيف تختار مزوّد خدمات ERPNext: ستة أسئلة",
+        "paragraphs": [
+          "كثيرون يبحثون عن مزوّد بأقل سعر وأعلى جودة معًا، لكن لا يوجد ترتيب واحد يصلح للجميع، فالمزوّد المناسب هو من يغطي نطاقك أنت. والعرض الأقل ليس صفقة جيدة إن أسقط نقل البيانات أو التدريب أو الدعم، والأعلى ليس أفضل لمجرد أنه أعلى. لذلك قارن النطاقات لا المجاميع. وقبل أن تطلب عروضًا جهّز لكل مزوّد الأمور نفسها: وصفًا موجزًا لكيفية بيعك وشرائك وتخزينك، وعدد المستخدمين والفروع والمستودعات، ونماذج من فواتيرك الحالية، وما إذا كنت تصدر فواتير إلكترونية. فحين يبني الجميع عروضهم على المعلومات ذاتها تصبح المقارنة منصفة. وهذه الأسئلة تكشف الفروق:"
+        ],
+        "list": [
+          "هل أستطيع الاطلاع على النطاق المكتوب؟ يجب أن يذكر الوحدات والبيانات المنقولة والمستندات المصممة والتدريب والدعم بعد التشغيل.",
+          "هل أستطيع رؤية نماذج طباعة عربية وإعداد عامل للربط مع هيئة الزكاة؟ اطلب أن تراها، لا أن تسمع عنها فقط.",
+          "هل ستخبرني إن كان ERPNext خيارًا خاطئًا؟ المزوّد الجيد يبدأ من إجراءاتك. وتبيّن [مقارنتنا بين ERPNext وOdoo](/insights/erpnext-vs-odoo) شكل المقارنة الأمينة.",
+          "من يملك النظام والشيفرة، وأين يُستضاف؟ يجب أن يكون الجواب أنت.",
+          "كيف تُعالَج التخصيصات والترقيات؟ فالشيفرة المخصصة الكثيرة تُراجَع عند كل ترقية كبرى.",
+          "ماذا يحدث بعد التشغيل؟ اسأل عمّا تغطيه خطة الدعم وسرعة الرد على الأسئلة."
+        ]
+      },
+      {
+        "heading": "أسئلة شائعة",
+        "paragraphs": [
+          "هل يمكن تخصيص ERPNext لشركتنا في السعودية؟ نعم. تُكيَّف الحقول وسير العمل والتقارير ونماذج الطباعة وفق إجراءاتك، ولا تُبنى تطبيقات مخصصة إلا لما لا تغطيه الإعدادات.",
+          "هل تقدمون دعم ERPNext في السعودية؟ نعم. ندعم الشركات عن بُعد بعد التشغيل، بخطة شهرية أو رصيد ساعات، بالعربية أو الإنجليزية.",
+          "هل يتعامل ERPNext مع الفوترة الإلكترونية السعودية؟ عبر تطبيقات تُضاف إليه. اقرأ دليلنا عن [ERPNext والفوترة الإلكترونية: الربط مع هيئة الزكاة](/insights/erpnext-zatca-e-invoicing) قبل أن تخطط للمشروع.",
+          "هل تُحتسب رسوم لكل مستخدم؟ لا رسوم ترخيص على البرنامج، فلا ترتفع تكلفته بإضافة موظفين، وإنما تتغير الاستضافة والدعم بحسب حاجتك.",
+          "كم يستغرق تنفيذ ERPNext؟ عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات، ويشمل رسم العمليات والإعداد ونقل البيانات والتدريب والدعم.",
+          "هل يمكن البدء بوحدات قليلة ثم التوسع؟ نعم. تبدأ معظم الشركات بالمحاسبة والمخزون والمبيعات والمشتريات، ثم تضيف التصنيع أو الموارد البشرية لاحقًا، وهذا غالبًا أخف تكلفة وأسهل على الفريق."
+        ]
+      }
+    ],
+    "cta": {
+      "heading": "تخطط لمشروع ERPNext في السعودية؟",
+      "body": "أخبرنا كيف تعمل شركتك. وبعد مكالمة قصيرة نرسل عرضًا مكتوبًا بالنطاق والسعر والمدة.",
+      "label": "استشارات وتنفيذ أنظمة ERP"
+    }
+  }
+}
