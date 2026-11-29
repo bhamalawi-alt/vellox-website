@@ -87,7 +87,7 @@
       {
         "heading": "A preparation checklist for ERPNext users",
         "paragraphs": [
-          "Most of the work is data and setup, and it can start before you choose a provider. This is the order we follow in an [ERPNext implementation](/services/erp-implementation):"
+          "Most of the work is data and setup, and it can start before you choose a provider. For the wider picture of an ERPNext project in Oman, see our guide to [ERPNext in Oman](/insights/erpnext-oman). This is the order we follow in an [ERPNext implementation](/services/erp-implementation).:"
         ],
         "list": [
           "Check that your company's legal name, address and VATIN in ERPNext match your VAT registration with the OTA",
@@ -213,7 +213,7 @@
       {
         "heading": "قائمة تجهيز لمستخدمي ERPNext",
         "paragraphs": [
-          "معظم العمل بيانات وإعدادات، ويمكن أن يبدأ قبل اختيار المزوّد. وهذا هو الترتيب الذي نتبعه في [تنفيذ ERPNext](/services/erp-implementation):"
+          "معظم العمل بيانات وإعدادات، ويمكن أن يبدأ قبل اختيار المزوّد. وللصورة الأوسع لمشروع ERPNext في عُمان، راجع دليلنا عن [ERPNext في عُمان](/insights/erpnext-oman). وهذا هو الترتيب الذي نتبعه في [تنفيذ ERPNext](/services/erp-implementation).:"
         ],
         "list": [
           "التأكد من أن الاسم القانوني للشركة وعنوانها ورقم التعريف الضريبي (VATIN) في ERPNext تطابق تسجيلك في ضريبة القيمة المضافة لدى الجهاز",

@@ -56,7 +56,7 @@ function formatDate(locale: Locale, iso: string) {
 }
 
 /** Guide text with its [words](/path) links turned into real links. */
-function RichText({ text, locale }: { text: string; locale: Locale }) {
+export function RichText({ text, locale }: { text: string; locale: Locale }) {
   const parts: React.ReactNode[] = [];
   let last = 0;
   for (const match of text.matchAll(ARTICLE_LINK)) {

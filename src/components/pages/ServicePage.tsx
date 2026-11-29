@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
+import { RichText } from "./ArticlePage";
 import { Accordion } from "../ui/accordion";
 import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
@@ -135,7 +136,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
             <p className="text-lg leading-relaxed md:text-xl">{service.summary}</p>
             {service.intro.map((paragraph) => (
               <p key={paragraph.slice(0, 48)} className="text-lg leading-relaxed md:text-xl">
-                {paragraph}
+                <RichText text={paragraph} locale={locale} />
               </p>
             ))}
           </div>

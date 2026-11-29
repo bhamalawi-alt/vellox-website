@@ -10,6 +10,7 @@
 import type { Locale } from "../lib/i18n";
 import erpnextVsOdoo from "./guides/erpnext-vs-odoo.json";
 import omanEInvoicing from "./guides/erpnext-oman-e-invoicing.json";
+import erpnextOman from "./guides/erpnext-oman.json";
 import onlineStoreOmanLibya from "./guides/online-store-oman-libya.json";
 import brandIdentityCost from "./guides/brand-identity-cost-oman-libya.json";
 import appDevelopmentCost from "./guides/app-development-cost-oman-libya.json";
@@ -1812,7 +1813,7 @@ const AR: Article[] = [
 
 // Longer guides are kept one per file in ./guides, each with its English and
 // Arabic versions, and join the lists here.
-const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
+const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, erpnextOman, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
 for (const guide of GUIDES) {
   EN.push(guide.en);
   AR.push(guide.ar);
