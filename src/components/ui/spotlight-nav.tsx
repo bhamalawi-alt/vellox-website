@@ -7,8 +7,10 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { animate } from "framer-motion";
-import { cn } from "../../lib/utils";
+import { loadAnimate } from "../../lib/lazy-animate";
+// clsx, not cn: tailwind-merge is ~8 KB gzipped in every page's JavaScript,
+// and these class lists never conflict.
+import { clsx as cn } from "clsx";
 
 export type SpotlightNavItem = { label: string; href: string };
 
@@ -41,18 +43,24 @@ export function SpotlightNav({
     };
     const spring = { type: "spring" as const, stiffness: 200, damping: 20 };
 
+    // animate() arrives in a lazy chunk; `cancelled` drops any animation that
+    // would start after this effect has been cleaned up.
+    let cancelled = false;
+    let ambience: { stop: () => void } | undefined;
     const target = centerOf(activeIndex);
-    nav.style.setProperty("--ambience-opacity", target === null ? "0" : "1");
-    const ambience =
-      target === null
-        ? undefined
-        : animate(ambienceX.current, target, {
-            ...spring,
-            onUpdate: (v) => {
-              ambienceX.current = v;
-              nav.style.setProperty("--ambience-x", `${v}px`);
-            },
-          });
+    if (target === null) nav.style.setProperty("--ambience-opacity", "0");
+    else
+      loadAnimate().then((animate) => {
+        if (cancelled) return;
+        nav.style.setProperty("--ambience-opacity", "1");
+        ambience = animate(ambienceX.current, target, {
+          ...spring,
+          onUpdate: (v) => {
+            ambienceX.current = v;
+            nav.style.setProperty("--ambience-x", `${v}px`);
+          },
+        });
+      });
 
     const onMove = (e: PointerEvent) => {
       const x = e.clientX - nav.getBoundingClientRect().left;
@@ -64,17 +72,21 @@ export function SpotlightNav({
       nav.style.setProperty("--spotlight-opacity", "0");
       const back = centerOf(activeIndex);
       if (back === null) return;
-      animate(spotlightX.current, back, {
-        ...spring,
-        onUpdate: (v) => {
-          spotlightX.current = v;
-          nav.style.setProperty("--spotlight-x", `${v}px`);
-        },
+      loadAnimate().then((animate) => {
+        if (cancelled) return;
+        animate(spotlightX.current, back, {
+          ...spring,
+          onUpdate: (v) => {
+            spotlightX.current = v;
+            nav.style.setProperty("--spotlight-x", `${v}px`);
+          },
+        });
       });
     };
     nav.addEventListener("pointermove", onMove);
     nav.addEventListener("pointerleave", onLeave);
     return () => {
+      cancelled = true;
       ambience?.stop();
       nav.removeEventListener("pointermove", onMove);
       nav.removeEventListener("pointerleave", onLeave);

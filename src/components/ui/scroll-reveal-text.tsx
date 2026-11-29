@@ -6,11 +6,12 @@
 
 import { useRef } from "react";
 import {
-  motion,
+  m,
   useScroll,
   useTransform,
   type MotionValue,
 } from "framer-motion";
+import { MotionFeatures } from "../MotionFeatures";
 
 function Word({
   word,
@@ -27,10 +28,10 @@ function Word({
   const rotateX = useTransform(progress, [0, 0.55], [offset * 16, 0]);
   const opacity = useTransform(progress, [0, 0.45], [0.15, 1]);
   return (
-    <motion.span className="scroll-reveal-word inline-block" style={{ x, rotateX, opacity }}>
+    <m.span className="scroll-reveal-word inline-block" style={{ x, rotateX, opacity }}>
       {word}
       {" "}
-    </motion.span>
+    </m.span>
   );
 }
 
@@ -52,19 +53,21 @@ export function ScrollRevealText({
   // Server and client render the same tree; reduced motion is handled in CSS
   // (.scroll-reveal-word in globals.css) so hydration never mismatches.
   return (
-    <div ref={ref} style={{ perspective: "600px" }}>
-      <p className={className}>
-        <span>
-          {words.map((word, i) => (
-            <Word
-              key={i}
-              word={word}
-              offset={i - center}
-              progress={scrollYProgress}
-            />
-          ))}
-        </span>
-      </p>
-    </div>
+    <MotionFeatures>
+      <div ref={ref} style={{ perspective: "600px" }}>
+        <p className={className}>
+          <span>
+            {words.map((word, i) => (
+              <Word
+                key={i}
+                word={word}
+                offset={i - center}
+                progress={scrollYProgress}
+              />
+            ))}
+          </span>
+        </p>
+      </div>
+    </MotionFeatures>
   );
 }

@@ -3,8 +3,10 @@
 // Adapted from Skiper UI — Skiper 58 TextRoll (free tier, attribution required).
 // https://skiper-ui.com · Author: @gurvinder-singh02
 
-import { motion } from "framer-motion";
-import { cn } from "../../lib/utils";
+import { m } from "framer-motion";
+// clsx, not cn: tailwind-merge is ~8 KB gzipped in every page's JavaScript,
+// and these class lists never conflict.
+import { clsx as cn } from "clsx";
 
 const STAGGER = 0.03;
 
@@ -22,7 +24,7 @@ export function TextRoll({
     center ? STAGGER * Math.abs(i - (letters.length - 1) / 2) : STAGGER * i;
 
   return (
-    <motion.span
+    <m.span
       initial="initial"
       whileHover="hovered"
       whileFocus="hovered"
@@ -32,28 +34,28 @@ export function TextRoll({
       <span className="sr-only">{children}</span>
       <span aria-hidden="true" className="block">
         {letters.map((l, i) => (
-          <motion.span
+          <m.span
             key={i}
             variants={{ initial: { y: 0 }, hovered: { y: "-100%" } }}
             transition={{ ease: "easeInOut", delay: delay(i) }}
             className="inline-block whitespace-pre"
           >
             {l}
-          </motion.span>
+          </m.span>
         ))}
       </span>
       <span aria-hidden="true" className="absolute inset-0 block">
         {letters.map((l, i) => (
-          <motion.span
+          <m.span
             key={i}
             variants={{ initial: { y: "100%" }, hovered: { y: 0 } }}
             transition={{ ease: "easeInOut", delay: delay(i) }}
             className="inline-block whitespace-pre"
           >
             {l}
-          </motion.span>
+          </m.span>
         ))}
       </span>
-    </motion.span>
+    </m.span>
   );
 }

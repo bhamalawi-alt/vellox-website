@@ -6,12 +6,13 @@
 
 import { useRef } from "react";
 import {
-  motion,
+  m,
   useReducedMotion,
   useScroll,
   useTransform,
   type MotionValue,
 } from "framer-motion";
+import { MotionFeatures } from "../MotionFeatures";
 
 import { BrandMark } from "../BrandLogo";
 import { imageSources } from "../../lib/project-images";
@@ -33,7 +34,7 @@ function Column({
   className?: string;
 }) {
   return (
-    <motion.div
+    <m.div
       style={{ y }}
       className={`relative flex h-full w-1/2 min-w-0 flex-col gap-[2vw] md:w-1/4 ${offset} ${className}`}
     >
@@ -58,7 +59,7 @@ function Column({
           )}
         </div>
       ))}
-    </motion.div>
+    </m.div>
   );
 }
 
@@ -80,19 +81,21 @@ export function ParallaxGallery({ images }: { images: GalleryImage[] }) {
   );
 
   return (
-    <div
-      ref={ref}
-      className="relative box-border flex h-[120vh] gap-[2vw] overflow-hidden p-[2vw] md:h-[160vh]"
-    >
-      {columns.map((column, i) => (
-        <Column
-          key={i}
-          images={column}
-          y={ys[i]}
-          offset={COLUMN_OFFSETS[i]}
-          className={i > 1 ? "hidden md:flex" : ""}
-        />
-      ))}
-    </div>
+    <MotionFeatures>
+      <div
+        ref={ref}
+        className="relative box-border flex h-[120vh] gap-[2vw] overflow-hidden p-[2vw] md:h-[160vh]"
+      >
+        {columns.map((column, i) => (
+          <Column
+            key={i}
+            images={column}
+            y={ys[i]}
+            offset={COLUMN_OFFSETS[i]}
+            className={i > 1 ? "hidden md:flex" : ""}
+          />
+        ))}
+      </div>
+    </MotionFeatures>
   );
 }
