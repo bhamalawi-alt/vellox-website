@@ -112,7 +112,7 @@ const EN: Article[] = [
       {
         heading: "Types of ERP systems",
         paragraphs: [
-          "ERP systems are usually sorted in three ways, and knowing them helps you rule out what does not fit early.",
+          "ERP systems are usually sorted in four ways, and knowing them helps you rule out what does not fit early.",
         ],
         list: [
           "By where it runs: a cloud system you rent and reach over the internet, or an on-premise system on your own server that you fully control.",
@@ -992,7 +992,7 @@ const AR: Article[] = [
       {
         heading: "أنواع أنظمة ERP",
         paragraphs: [
-          "تُصنَّف أنظمة ERP عادةً بثلاث طرق، ومعرفتها تساعدك على استبعاد ما لا يناسبك مبكرًا.",
+          "تُصنَّف أنظمة ERP عادةً بأربع طرق، ومعرفتها تساعدك على استبعاد ما لا يناسبك مبكرًا.",
         ],
         list: [
           "بحسب مكان التشغيل: نظام سحابي تستأجره وتصل إليه عبر الإنترنت، أو نظام على خادمك الخاص (محلي) تتحكم فيه كاملًا.",
