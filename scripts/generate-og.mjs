@@ -75,11 +75,14 @@ async function titleImage(title, locale) {
   for (let size = 64; size >= 36; size -= 2) {
     const buf = await sharp({
       text: {
-        text: `<span foreground="#ffffff">${escapeMarkup(title)}</span>`,
+        // A leading right-to-left mark makes Pango treat an Arabic title that starts
+        // with a Latin word (ERPNext) as a right-to-left paragraph.
+        text: `<span foreground="#ffffff">${ar ? "\u200F" : ""}${escapeMarkup(title)}</span>`,
         font: `${ar ? "DejaVu Sans" : "Inter Display"} ${ar ? "" : "Medium "}${size}px`,
         width: TITLE_BOX.width,
         wrap: "word",
-        align: ar ? "right" : "left",
+        // Pango mirrors alignment for right-to-left text, so "left" lands on the right.
+        align: "left",
         rtl: ar,
         spacing: Math.round(size * 0.16),
         rgba: true,
