@@ -13,6 +13,11 @@ import { BASE, pageMeta } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
+/** The guide's own share image, one per language; see scripts/generate-og.mjs. */
+function articleImage(locale: Locale, slug: string) {
+  return `/og/insights/${slug}${locale === "ar" ? ".ar" : ""}.png`;
+}
+
 export function articleParams() {
   return ARTICLE_SLUGS.map((slug) => ({ slug }));
 }
@@ -28,10 +33,13 @@ export function articleMetadata(locale: Locale, slug: string): Metadata {
     path: `/insights/${article.slug}`,
     locale,
   });
+  const image = { url: articleImage(locale, article.slug), width: 1200, height: 630, alt: article.title };
   return {
     ...meta,
+    twitter: { ...meta.twitter, images: [image.url] },
     openGraph: {
       ...meta.openGraph,
+      images: [image],
       type: "article",
       publishedTime: article.date,
       ...(article.updated ? { modifiedTime: article.updated } : {}),
@@ -118,7 +126,7 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
         mainEntityOfPage: url,
         author: { "@id": `${BASE}/#organization` },
         publisher: { "@id": `${BASE}/#organization` },
-        image: `${BASE}/og-default.png`,
+        image: BASE + articleImage(locale, article.slug),
       },
       {
         "@type": "BreadcrumbList",

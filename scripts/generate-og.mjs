@@ -1,9 +1,10 @@
 // Generates the share image and app icons from the Vellox logos in public/logos.
 // Run with: bun scripts/generate-og.mjs
 import sharp from "sharp";
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { getArticles } from "../src/content/articles.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const logo = (file) => join(root, "public", "logos", file);
@@ -11,7 +12,7 @@ const INK = "#0a0a0a";
 const BRAND = "#3730e8";
 
 // Share image: white lockup on ink, brand-blue glow and rule.
-const glow = Buffer.from(`
+const background = (extra = "") => Buffer.from(`
 <svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="g" cx="50%" cy="115%" r="75%">
@@ -21,8 +22,9 @@ const glow = Buffer.from(`
   </defs>
   <rect width="1200" height="630" fill="${INK}"/>
   <rect width="1200" height="630" fill="url(#g)"/>
-  <rect x="560" y="430" width="80" height="6" rx="3" fill="${BRAND}"/>
+  ${extra}
 </svg>`);
+const glow = background(`<rect x="560" y="430" width="80" height="6" rx="3" fill="${BRAND}"/>`);
 const lockup = await sharp(logo("logo-06.png")).resize({ width: 760 }).toBuffer();
 const lockupMeta = await sharp(lockup).metadata();
 await sharp(glow)
@@ -61,4 +63,53 @@ header.writeUInt32LE(png32.length, 14); // size
 header.writeUInt32LE(22, 18); // offset
 writeFileSync(join(root, "src", "app", "favicon.ico"), Buffer.concat([header, png32]));
 
-console.log("Wrote og-default.png, icon.png, apple-icon.png, icon-512.png, favicon.ico");
+// One share image per guide and language, read from the guide sources so a new
+// guide gets its image the next time this runs: public/og/insights/{slug}.png
+// (English) and {slug}.ar.png (Arabic). Titles are set with Inter (English) and
+// DejaVu Sans (Arabic) from the system fonts.
+const escapeMarkup = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const TITLE_BOX = { width: 1040, height: 300 };
+async function titleImage(title, locale) {
+  const ar = locale === "ar";
+  // Largest size at which the title fits the box.
+  for (let size = 64; size >= 36; size -= 2) {
+    const buf = await sharp({
+      text: {
+        text: `<span foreground="#ffffff">${escapeMarkup(title)}</span>`,
+        font: `${ar ? "DejaVu Sans" : "Inter Display"} ${ar ? "" : "Medium "}${size}px`,
+        width: TITLE_BOX.width,
+        wrap: "word",
+        align: ar ? "right" : "left",
+        rtl: ar,
+        spacing: Math.round(size * 0.16),
+        rgba: true,
+      },
+    })
+      .png()
+      .toBuffer();
+    const meta = await sharp(buf).metadata();
+    if (meta.height <= TITLE_BOX.height || size === 36) return { buf, meta };
+  }
+}
+
+const guideLogo = await sharp(logo("logo-06.png")).resize({ width: 220 }).toBuffer();
+const guideLogoMeta = await sharp(guideLogo).metadata();
+mkdirSync(join(root, "public", "og", "insights"), { recursive: true });
+let guideCount = 0;
+for (const locale of ["en", "ar"]) {
+  for (const article of getArticles(locale)) {
+    const ar = locale === "ar";
+    const { buf, meta } = await titleImage(article.title, locale);
+    const guideBackground = background(`<rect x="${ar ? 1200 - 80 - 80 : 80}" y="190" width="80" height="6" rx="3" fill="${BRAND}"/>`);
+    await sharp(guideBackground)
+      .composite([
+        { input: guideLogo, left: ar ? 1200 - 80 - guideLogoMeta.width : 80, top: 70 },
+        { input: buf, left: ar ? 80 + TITLE_BOX.width - meta.width : 80, top: 230 },
+      ])
+      .png({ palette: true, quality: 90, compressionLevel: 9 })
+      .toFile(join(root, "public", "og", "insights", `${article.slug}${ar ? ".ar" : ""}.png`));
+    guideCount++;
+  }
+}
+
+console.log(`Wrote ${guideCount} guide share images, og-default.png, icon.png, apple-icon.png, icon-512.png, favicon.ico`);
