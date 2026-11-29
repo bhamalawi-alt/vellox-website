@@ -56,7 +56,7 @@ const EN: Article[] = [
   {
     slug: "what-is-an-erp-system",
     date: PUBLISHED,
-    updated: "2026-11-15",
+    updated: "2026-11-29",
     service: "erp-implementation",
     category: "ERP",
     title: "What Is an ERP System? A Plain Guide for Gulf Companies",
@@ -66,14 +66,15 @@ const EN: Article[] = [
       "An ERP (Enterprise Resource Planning) system is one piece of software, built on one shared database, that runs a company's core operations: accounting, purchasing, stock, sales and often manufacturing, projects and HR. Every department works from the same figures, so an order entered once updates stock, invoices and the accounts without retyping. This guide explains the main modules, how ERP differs from accounting software, the signs your company is ready for one, and how to choose and roll one out.",
     sections: [
       {
-        heading: "What ERP means",
+        heading: "What ERP means and what it stands for",
         paragraphs: [
-          "ERP stands for Enterprise Resource Planning. In practice it is one system, with one database, that runs the core of a business: accounting, purchasing, stock, sales, and often manufacturing, projects and HR.",
+          "ERP stands for Enterprise Resource Planning. The \"resources\" are everything a company uses to operate: money, stock, purchasing, sales and people. It is usually said letter by letter, E-R-P.",
+          "In practice it is one system, with one database, that runs the core of a business: accounting, purchasing, stock, sales, and often manufacturing, projects and HR. Some companies call it business management software or a resource planning system; these are different names for the same thing.",
           "The point is not the features. It is that every department works from the same numbers. When a salesperson confirms an order, the stock is reserved, the invoice is ready and the accounts update, without anyone retyping anything.",
         ],
       },
       {
-        heading: "The main ERP modules, one by one",
+        heading: "ERP components: the main modules, one by one",
         paragraphs: [
           "An ERP is set up as modules, one for each part of the business. You switch on the ones you need and add others later. The names vary between products, but the list is much the same everywhere; [ERPNext's own module list](https://frappe.io/erpnext) is a typical example. Most companies start with accounting, purchasing, sales and stock.",
         ],
@@ -101,11 +102,31 @@ const EN: Article[] = [
         ],
       },
       {
-        heading: "ERP compared with accounting software",
+        heading: "ERP or accounting software?",
         paragraphs: [
           "Accounting software records what has already happened: invoices, payments, expenses and the ledgers behind them. It answers the accountant's questions well. It does not usually run the operations that produce those numbers, so stock, purchasing and sales orders live somewhere else and reach the accounts later, by hand or by import.",
           "An ERP includes accounting and also runs the operations. The delivery that leaves the warehouse and the invoice that follows it are documents in the same system, so the ledger is updated as the work happens, not at month end.",
           "The practical test is simple. If the only people who need the system are in the finance team, accounting software is enough. If sales, the warehouse and purchasing all need to see and change the same data, you are describing an ERP.",
+        ],
+      },
+      {
+        heading: "Types of ERP systems",
+        paragraphs: [
+          "ERP systems are usually sorted in three ways, and knowing them helps you rule out what does not fit early.",
+        ],
+        list: [
+          "By where it runs: a cloud system you rent and reach over the internet, or an on-premise system on your own server that you fully control.",
+          "By licence: a licensed system with an annual fee per user, or an open-source system with no licence fee for the software itself, where the cost goes into setup, hosting and support.",
+          "By scope: a general system that covers every activity, or one built for a single sector such as manufacturing, retail or distribution.",
+          "By company size: lighter systems for small businesses, and broader ones for companies with several branches and subsidiaries.",
+        ],
+      },
+      {
+        heading: "ERP for online stores",
+        paragraphs: [
+          "An online store adds orders that arrive at any hour and stock that changes with every purchase, which is where spreadsheets fail first. If the store is not connected to the company's system, every order is copied into invoices and stock by hand, and an item that has run out can still be sold.",
+          "When the store is connected to an ERP, each order reaches the system automatically: stock is reserved, the invoice is created and the payment is recorded in the accounts, and the real stock level shows in the store. Returns and shipping follow the same path.",
+          "Before you choose, ask whether a ready-made connection to your store platform exists or has to be built, and whether stock levels pass in both directions. That connection decides whether an ERP is worth it for your store.",
         ],
       },
       {
@@ -915,7 +936,7 @@ const AR: Article[] = [
   {
     slug: "what-is-an-erp-system",
     date: PUBLISHED,
-    updated: "2026-11-15",
+    updated: "2026-11-29",
     service: "erp-implementation",
     category: "أنظمة ERP",
     title: "ما هو نظام ERP؟ دليل الشركات في ليبيا والخليج",
@@ -925,14 +946,15 @@ const AR: Article[] = [
       "نظام ERP، أي تخطيط موارد المؤسسة، برنامج واحد بقاعدة بيانات مشتركة واحدة يدير العمليات الأساسية في الشركة: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية. تعمل كل الأقسام على الأرقام نفسها، فالطلب الذي يُدخَل مرة واحدة يحدّث المخزون والفواتير والحسابات من دون إعادة كتابة. يشرح هذا الدليل الوحدات الرئيسية، والفرق بين ERP وبرنامج المحاسبة، وعلامات جاهزية شركتك، وكيف تختار النظام وتطبّقه.",
     sections: [
       {
-        heading: "ما معنى ERP؟",
+        heading: "ما معنى ERP وما اختصاره",
         paragraphs: [
-          "ERP اختصار لعبارة Enterprise Resource Planning، أي تخطيط موارد المؤسسة. وهو عمليًا نظام واحد بقاعدة بيانات واحدة يدير قلب العمل: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية.",
+          "ERP اختصار لعبارة Enterprise Resource Planning، ومعناها بالعربية تخطيط موارد المؤسسة. وتُقرأ الحروف الثلاثة كما هي: إي آر بي. والمقصود بالموارد هنا كل ما تستخدمه الشركة لتعمل: المال والمخزون والمشتريات والمبيعات والموظفون.",
+          "وهو عمليًا نظام واحد بقاعدة بيانات واحدة يدير قلب العمل: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية. وتسمّيه بعض الشركات برنامج إدارة موارد الشركة أو نظام تخطيط الموارد، وكلها أسماء للشيء نفسه.",
           "الفكرة ليست في عدد الخصائص، بل في أن كل الأقسام تعمل على الأرقام نفسها. عندما يؤكد موظف المبيعات طلبًا، يُحجز المخزون وتجهز الفاتورة وتتحدث الحسابات، من دون أن يعيد أحد كتابة شيء.",
         ],
       },
       {
-        heading: "وحدات نظام ERP الرئيسية واحدة واحدة",
+        heading: "مكونات نظام ERP: الوحدات الرئيسية واحدة واحدة",
         paragraphs: [
           "يُعدّ نظام ERP على شكل وحدات، لكل جزء من العمل وحدة. تفعّل ما تحتاجه منها وتضيف غيرها لاحقًا. تختلف الأسماء من نظام إلى آخر، لكن القائمة متشابهة في كل الأنظمة، و[قائمة وحدات ERPNext](https://frappe.io/erpnext) مثال معتاد عليها. وتبدأ معظم الشركات بالمحاسبة والمشتريات والمبيعات والمخزون.",
         ],
@@ -960,11 +982,31 @@ const AR: Article[] = [
         ],
       },
       {
-        heading: "الفرق بين نظام ERP وبرنامج المحاسبة",
+        heading: "نظام ERP أم برنامج محاسبة؟",
         paragraphs: [
           "برنامج المحاسبة يسجّل ما حدث فعلًا: الفواتير والمدفوعات والمصروفات والدفاتر التي وراءها. وهو يجيب عن أسئلة المحاسب جيدًا. لكنه لا يدير عادةً العمليات التي تُنتج هذه الأرقام، فيبقى المخزون والمشتريات وأوامر البيع في مكان آخر، وتصل إلى الحسابات لاحقًا يدويًا أو بالاستيراد.",
           "أما نظام ERP فيتضمن المحاسبة ويدير العمليات أيضًا. فإشعار التسليم الذي يخرج من المستودع والفاتورة التي تتبعه مستندان في النظام نفسه، فتتحدث الدفاتر مع سير العمل لا في نهاية الشهر.",
           "والاختبار العملي بسيط. إن كان من يحتاجون إلى النظام هم فريق المالية فقط، فبرنامج المحاسبة يكفي. وإن كانت المبيعات والمستودع والمشتريات تحتاج كلها إلى رؤية البيانات نفسها وتعديلها، فأنت تصف نظام ERP.",
+        ],
+      },
+      {
+        heading: "أنواع أنظمة ERP",
+        paragraphs: [
+          "تُصنَّف أنظمة ERP عادةً بثلاث طرق، ومعرفتها تساعدك على استبعاد ما لا يناسبك مبكرًا.",
+        ],
+        list: [
+          "بحسب مكان التشغيل: نظام سحابي تستأجره وتصل إليه عبر الإنترنت، أو نظام على خادمك الخاص (محلي) تتحكم فيه كاملًا.",
+          "بحسب الترخيص: نظام مرخّص برسوم سنوية لكل مستخدم، أو نظام مفتوح المصدر لا رسوم ترخيص على البرنامج نفسه، وتذهب التكلفة إلى الإعداد والاستضافة والدعم.",
+          "بحسب النطاق: نظام عام يغطي كل الأنشطة، أو نظام مخصص لقطاع بعينه كالتصنيع أو التجزئة أو التوزيع.",
+          "بحسب حجم الشركة: أنظمة خفيفة للشركات الصغيرة، وأنظمة أوسع للشركات التي لها فروع وشركات تابعة.",
+        ],
+      },
+      {
+        heading: "نظام ERP للمتاجر الإلكترونية",
+        paragraphs: [
+          "المتجر الإلكتروني يضيف إلى الشركة طلبات تصل في أي ساعة، ومخزونًا يتغير مع كل عملية شراء، وهنا يظهر ضعف الجداول سريعًا. فإن لم يتصل المتجر بنظام الشركة، يُنقل كل طلب إلى الفواتير والمخزون يدويًا، ويُباع صنف نفد من المستودع.",
+          "يوصَل المتجر بنظام ERP ليصل كل طلب إلى النظام تلقائيًا، فيُحجز المخزون وتُنشأ الفاتورة وتُسجَّل الدفعة في الحسابات، ويظهر رصيد المخزون الفعلي في المتجر. ويشمل ذلك المرتجعات والشحن أيضًا.",
+          "اسأل قبل الاختيار: هل يوجد ربط جاهز بمنصة متجرك، أم يلزم بناؤه؟ وهل تُنقل أرصدة المخزون في الاتجاهين؟ فهذا الربط هو أهم ما يُحدِّد جدوى النظام لمتجرك.",
         ],
       },
       {
