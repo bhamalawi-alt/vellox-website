@@ -1,6 +1,7 @@
 import { describe, expect, it } from "bun:test";
 import sitemap from "./sitemap";
 import { getArticles } from "../content/articles";
+import { SERVICES } from "../content/services";
 import { BASE } from "../lib/seo";
 
 describe("sitemap", () => {
@@ -17,6 +18,15 @@ describe("sitemap", () => {
       for (const prefix of ["", "/ar"]) {
         const entry = entries.find((e) => e.url === `${BASE}${prefix}/insights/${article.slug}`)!;
         expect(entry.lastModified).toBe(date);
+      }
+    }
+  });
+  it("dates every service page with its last content edit, in both languages", () => {
+    for (const service of SERVICES) {
+      for (const prefix of ["", "/ar"]) {
+        const entry = entries.find((e) => e.url === `${BASE}${prefix}/services/${service.slug}`)!;
+        expect(entry.lastModified).toBeDefined();
+        expect(entry.lastModified).toBe(service.updated);
       }
     }
   });

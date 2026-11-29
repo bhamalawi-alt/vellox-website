@@ -1,0 +1,258 @@
+{
+  "en": {
+    "slug": "erpnext-oman",
+    "date": "2026-11-29",
+    "service": "erp-implementation",
+    "category": "ERP",
+    "title": "ERPNext in Oman: Implementation, Customisation & Support",
+    "description": "What an ERPNext project in Oman involves: implementation phases, customisation, integrations, hosting, support, cost and how to choose a consultant.",
+    "intro": "We implement, customise and support ERPNext for companies in Oman, working remotely across Libya and the Gulf. You get one system for accounting, stock, sales and purchasing, set up around how your company already works, in Arabic, English or both, and supported after go-live. A typical project takes 6 to 16 weeks depending on the modules. This guide covers what an implementation involves, what can be customised, what ERPNext connects to, where it is hosted, what support looks like, what it costs and how to choose a consultant.",
+    "sections": [
+      {
+        "heading": "Why ERPNext suits companies in Oman",
+        "paragraphs": [
+          "ERPNext is an [open-source ERP](https://frappe.io/erpnext) that puts accounting, inventory, sales, purchasing, manufacturing and HR in one system. Four things make it a practical fit for an Omani company.",
+          "The first is Arabic. ERPNext supports Arabic and right-to-left screens, each user can choose their own language, and invoices can be printed in Arabic, English or both side by side. Our guide to [ERPNext in Arabic](/insights/erpnext-in-arabic) shows how this works in practice. The other three:"
+        ],
+        "list": [
+          "Multi-currency: accounts and reports can run in several currencies with exchange rates. Frappe's [country data](https://github.com/frappe/frappe/blob/develop/frappe/geo/country_info.json) lists Oman with the Omani rial (OMR) and its 1,000-baisa subunit, so you can keep your books in OMR and still trade in dollars or euros.",
+          "Multi-company: one installation can hold several companies and branches, which suits a group with more than one legal entity.",
+          "No per-user licence: the software has no licence fee, whether you have five users or fifty, so adding staff does not raise the software bill."
+        ]
+      },
+      {
+        "heading": "What an ERPNext implementation involves, phase by phase",
+        "paragraphs": [
+          "Implementation means setting ERPNext up around how your company works. Our [ERP implementation service](/services/erp-implementation) typically runs 6 to 16 weeks depending on the modules. A company that starts with accounting and stock sits toward the short end; adding manufacturing, HR or several companies lengthens it. The work follows this order:"
+        ],
+        "list": [
+          "Discovery and process mapping: we learn how you sell, buy, stock and approve, and agree what the system must do. If another system would suit you better, we say so before any work starts.",
+          "Core setup: company, chart of accounts, taxes, warehouses, price lists, users and roles.",
+          "Customisation: the extra fields, approval steps, reports and print formats your processes need.",
+          "Integrations: connecting ERPNext to the other systems you use.",
+          "Data migration: moving customers, suppliers, items, opening balances and open invoices from spreadsheets or your old system, after the data has been cleaned.",
+          "Training and testing: your team works through real cases on a copy of the system before go-live.",
+          "Go-live and the first weeks: we support real use, usually in stages so the business never stops."
+        ]
+      },
+      {
+        "heading": "Customisation: DocTypes, workflows, reports and print formats",
+        "paragraphs": [
+          "Much of ERPNext can be adapted without touching its core. A [DocType](https://docs.frappe.io/framework/user/en/basics/doctypes) is the building block behind every record in the system, such as a customer or an invoice, and it defines which fields are stored and how they behave. Extra fields and new DocTypes are how we capture what is specific to your company.",
+          "The main tools are these:"
+        ],
+        "list": [
+          "DocTypes and fields: add a field to an existing form, or create a new record type for something ERPNext does not cover.",
+          "Workflows: customisable multi-level approvals, so a document passes through the people you choose before it is submitted.",
+          "Reports: standard reports adjusted to your columns and filters, and custom reports for the figures your managers ask for.",
+          "Print formats: invoices, quotations and delivery notes designed in Arabic, English or both."
+        ]
+      },
+      {
+        "heading": "Four typical customisation needs",
+        "paragraphs": [
+          "These are the kinds of requests we see, described in general terms. The closer you stay to the standard system, the lower the cost today and the easier each upgrade, so we keep custom code for what configuration cannot do."
+        ],
+        "list": [
+          "An approval step: purchase orders above an agreed amount go to a second approver before they reach the supplier.",
+          "A bilingual invoice: a print format with every label in Arabic and English, plus your logo and letter head, so one page serves local and foreign customers.",
+          "An extra field and a report: a field on the sales order for the project or site a delivery is for, and a report that groups sales by it.",
+          "A role-based view: warehouse staff see stock and deliveries but not the accounts. ERPNext sets roles and permissions down to the field."
+        ]
+      },
+      {
+        "heading": "Integrations: banks, payments, eCommerce and e-invoicing",
+        "paragraphs": [
+          "ERPNext has a REST API, and its [product page](https://frappe.io/erpnext) lists connectors for payment gateways and eCommerce platforms. Which ones you need depends on how your company takes and makes payments, so we scope integrations during discovery. In general terms:"
+        ],
+        "list": [
+          "Banks and payment providers: online payments connect through a gateway's API. Whether a particular Omani bank or provider offers one is something to confirm with them early.",
+          "eCommerce: ERPNext lists connectors for platforms such as Shopify and WooCommerce, which bring orders into the system.",
+          "Shipping, WhatsApp and reporting tools: these are part of the integration work we do.",
+          "E-invoicing: Oman's Fawtara programme is run by the Oman Tax Authority and reaches ERPNext through an accredited service provider. We keep that topic in its own guide: [ERPNext and Oman Fawtara e-invoicing](/insights/erpnext-oman-e-invoicing)."
+        ]
+      },
+      {
+        "heading": "Hosting: Frappe Cloud or your own server",
+        "paragraphs": [
+          "ERPNext needs a server. You can rent one on [Frappe Cloud](https://frappe.io/cloud/pricing), the hosting service from the company behind ERPNext, which handles updates and backups for a monthly fee, or run it on your own server or a cloud provider you choose.",
+          "Frappe Cloud lets you choose the cloud provider and the region your site runs in. If your sector has rules about where data must be stored, decide this at the start, because moving later is possible but extra work. Either way the data belongs to you and can be exported at any time."
+        ]
+      },
+      {
+        "heading": "Support after go-live",
+        "paragraphs": [
+          "The first weeks of real use are when questions appear, so support starts at go-live. After that most companies keep a monthly support plan or a bank of support hours. It covers:"
+        ],
+        "list": [
+          "Answering questions and fixing problems",
+          "Small changes, such as a new report, field or print format",
+          "Training for new staff",
+          "Upgrades, which are easier when the system carries few custom changes"
+        ]
+      },
+      {
+        "heading": "What does ERPNext cost in Oman?",
+        "paragraphs": [
+          "ERPNext has no licence fee. You pay for hosting, implementation, any customisation and support. Our [ERPNext cost guide](/insights/erpnext-cost) puts Frappe Cloud hosting from US$5 a month, a small implementation (accounts and stock, under 20 users) at roughly US$2,000 to 12,000, and support plans at US$200 to 1,000 a month. These are estimates published by firms that implement ERPNext, not our price list.",
+          "ERPNext work is priced for each business once its processes and timeline are scoped. After a short call we send a written proposal with the scope, the price and the timeline."
+        ]
+      },
+      {
+        "heading": "How to choose an ERPNext consultant: five questions",
+        "paragraphs": [
+          "Compare scopes, not totals. These questions bring out the differences:"
+        ],
+        "list": [
+          "Can I see the written scope? It should list the modules, the data to move, the documents to design, the training and the support after go-live.",
+          "Will you tell me if ERPNext is the wrong choice? A good consultant starts from your processes. Our comparison of [ERPNext and Odoo](/insights/erpnext-vs-odoo) shows what an honest comparison looks like.",
+          "Who owns the system and the code, and where is it hosted? The answer should be you.",
+          "How are customisations and upgrades handled? Heavy custom code has to be checked at every major upgrade.",
+          "What happens after go-live? Ask what the support plan covers and how quickly questions are answered."
+        ]
+      },
+      {
+        "heading": "Common questions",
+        "paragraphs": [
+          "Can ERPNext be customised for our company in Oman? Yes. Fields, workflows, reports and print formats are adapted to your processes, and custom apps are built only for what configuration cannot cover.",
+          "Do you offer ERPNext support in Oman? Yes. We support companies remotely after go-live, with a monthly plan or a bank of hours, in Arabic or English.",
+          "Can ERPNext integrate with our other systems? Usually, through its API and its listed connectors. We confirm the details for each system during discovery.",
+          "How long does an ERPNext implementation take? Typically 6 to 16 weeks depending on the modules, covering process mapping, setup, data migration, training and support."
+        ]
+      }
+    ],
+    "cta": {
+      "heading": "Planning an ERPNext project in Oman?",
+      "body": "Tell us how your company works. After a short call we send a written proposal with the scope, the price and the timeline.",
+      "label": "See ERP consulting and implementation"
+    }
+  },
+  "ar": {
+    "slug": "erpnext-oman",
+    "date": "2026-11-29",
+    "service": "erp-implementation",
+    "category": "أنظمة ERP",
+    "title": "ERPNext في عُمان: التنفيذ والتخصيص والدعم",
+    "description": "ما الذي يشمله مشروع ERPNext في عُمان: مراحل التنفيذ والتخصيص والتكاملات والاستضافة والدعم والتكلفة، وخمسة أسئلة لاختيار المستشار.",
+    "intro": "ننفّذ نظام ERPNext ونخصّصه وندعمه للشركات في عُمان، ونعمل عن بُعد في ليبيا ودول الخليج. تحصل على نظام واحد للمحاسبة والمخزون والمبيعات والمشتريات، يُعدّ وفق طريقة عمل شركتك بالعربية أو الإنجليزية أو كليهما، ويستمر دعمه بعد التشغيل. ويستغرق المشروع عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات. يشرح هذا الدليل ما يشمله التنفيذ، وما الذي يمكن تخصيصه، وبماذا يرتبط ERPNext، وأين يُستضاف، وكيف يكون الدعم، وكم يكلّف، وكيف تختار المستشار.",
+    "sections": [
+      {
+        "heading": "لماذا يناسب ERPNext الشركات في عُمان",
+        "paragraphs": [
+          "ERPNext [نظام ERP مفتوح المصدر](https://frappe.io/erpnext) يجمع المحاسبة والمخزون والمبيعات والمشتريات والتصنيع والموارد البشرية في نظام واحد. وهناك أربعة أمور تجعله مناسبًا عمليًا للشركة العُمانية.",
+          "الأول هو العربية. يدعم ERPNext اللغة العربية والشاشات من اليمين إلى اليسار، ويختار كل مستخدم لغته، ويمكن طباعة الفواتير بالعربية أو الإنجليزية أو كلتيهما جنبًا إلى جنب. ويبيّن دليلنا عن [ERPNext بالعربي](/insights/erpnext-in-arabic) كيف يعمل ذلك عمليًا. أما الثلاثة الأخرى:"
+        ],
+        "list": [
+          "تعدد العملات: يمكن أن تعمل الحسابات والتقارير بعدة عملات مع أسعار صرف. وتدرج [بيانات الدول](https://github.com/frappe/frappe/blob/develop/frappe/geo/country_info.json) لدى Frappe عُمان بالريال العُماني (OMR) ووحدته الفرعية البيسة (1,000 بيسة)، فتستطيع مسك دفاترك بالريال العُماني والتعامل بالدولار أو اليورو.",
+          "تعدد الشركات: يستوعب تثبيت واحد عدة شركات وفروع، وهذا يناسب مجموعة فيها أكثر من كيان قانوني.",
+          "لا ترخيص لكل مستخدم: لا رسوم ترخيص على البرنامج، سواء كان لديك خمسة مستخدمين أو خمسون، فلا ترتفع تكلفة البرنامج بإضافة موظفين."
+        ]
+      },
+      {
+        "heading": "ما الذي يشمله تنفيذ ERPNext، مرحلةً بمرحلة",
+        "paragraphs": [
+          "التنفيذ يعني إعداد ERPNext وفق طريقة عمل شركتك. ويستغرق مشروع [تنفيذ نظام ERP](/services/erp-implementation) لدينا عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات. فالشركة التي تبدأ بالمحاسبة والمخزون تقترب من الحد الأدنى، وتطيل المدةَ إضافةُ التصنيع أو الموارد البشرية أو عدة شركات. ويسير العمل بهذا الترتيب:"
+        ],
+        "list": [
+          "الاستكشاف ورسم العمليات: نتعرف على طريقة بيعك وشرائك وتخزينك واعتمادك، ونتفق على ما يجب أن يقدمه النظام. وإن كان نظام آخر أنسب لك أخبرناك قبل بدء أي عمل.",
+          "الإعداد الأساسي: الشركة ودليل الحسابات والضرائب والمستودعات وقوائم الأسعار والمستخدمون والصلاحيات.",
+          "التخصيص: الحقول الإضافية وخطوات الاعتماد والتقارير ونماذج الطباعة التي تحتاجها إجراءاتك.",
+          "التكاملات: ربط ERPNext بالأنظمة الأخرى التي تستخدمها.",
+          "نقل البيانات: نقل العملاء والموردين والأصناف والأرصدة الافتتاحية والفواتير المفتوحة من الجداول أو نظامك القديم، بعد تنظيف البيانات.",
+          "التدريب والاختبار: يجرّب فريقك حالات حقيقية على نسخة من النظام قبل التشغيل.",
+          "التشغيل والأسابيع الأولى: ندعم الاستخدام الفعلي، وغالبًا على مراحل حتى لا يتوقف العمل."
+        ]
+      },
+      {
+        "heading": "التخصيص: نماذج DocType وسير العمل والتقارير ونماذج الطباعة",
+        "paragraphs": [
+          "يمكن تكييف جزء كبير من ERPNext دون المساس بنواته. و[DocType](https://docs.frappe.io/framework/user/en/basics/doctypes) هو اللبنة التي يقوم عليها كل سجل في النظام، مثل العميل أو الفاتورة، وهو يحدد الحقول المخزّنة وسلوكها. وبالحقول الإضافية ونماذج DocType الجديدة نلتقط ما تتميز به شركتك.",
+          "وهذه هي الأدوات الرئيسية:"
+        ],
+        "list": [
+          "نماذج DocType والحقول: إضافة حقل إلى نموذج قائم، أو إنشاء نوع سجل جديد لما لا يغطيه ERPNext.",
+          "سير العمل: موافقات متعددة المستويات قابلة للتخصيص، فيمر المستند بمن تحددهم قبل اعتماده.",
+          "التقارير: تقارير قياسية معدّلة بأعمدتك ومرشحاتك، وتقارير خاصة بالأرقام التي يطلبها مديروك.",
+          "نماذج الطباعة: فواتير وعروض أسعار وإشعارات تسليم مصممة بالعربية أو الإنجليزية أو كلتيهما."
+        ]
+      },
+      {
+        "heading": "أربع حاجات تخصيص نموذجية",
+        "paragraphs": [
+          "هذه أنواع الطلبات التي نصادفها، موصوفة بعبارات عامة. وكلما بقيت أقرب إلى النظام القياسي قلّت التكلفة اليوم وسهلت كل ترقية، لذلك نحتفظ بالشيفرة المخصصة لما لا تستطيع الإعدادات تحقيقه."
+        ],
+        "list": [
+          "خطوة اعتماد: أوامر الشراء التي تفوق مبلغًا متفقًا عليه تذهب إلى معتمِد ثانٍ قبل وصولها إلى المورد.",
+          "فاتورة ثنائية اللغة: نموذج طباعة تظهر فيه كل التسميات بالعربية والإنجليزية، مع شعارك وترويسة الشركة، فتخدم صفحة واحدة العميل المحلي والأجنبي.",
+          "حقل إضافي وتقرير: حقل في أمر البيع للمشروع أو الموقع الذي يُسلَّم إليه الطلب، وتقرير يجمّع المبيعات بحسبه.",
+          "عرض بحسب الدور: يرى موظفو المستودع المخزون والتسليم دون الحسابات. ويحدد ERPNext الأدوار والصلاحيات حتى مستوى الحقل."
+        ]
+      },
+      {
+        "heading": "التكاملات: البنوك والمدفوعات والتجارة الإلكترونية والفوترة الإلكترونية",
+        "paragraphs": [
+          "لدى ERPNext واجهة REST API، وتسرد [صفحة المنتج](https://frappe.io/erpnext) موصِّلات لبوابات الدفع ومنصات التجارة الإلكترونية. وما تحتاجه منها يعتمد على طريقة قبولك المدفوعات وسدادها، لذا نحدد التكاملات في مرحلة الاستكشاف. وبعبارات عامة:"
+        ],
+        "list": [
+          "البنوك ومزوّدو الدفع: تتصل المدفوعات الإلكترونية عبر واجهة API الخاصة ببوابة الدفع. وهل يوفرها بنك أو مزوّد عُماني بعينه أمر يُؤكَّد معه مبكرًا.",
+          "التجارة الإلكترونية: يسرد ERPNext موصِّلات لمنصات مثل Shopify وWooCommerce تُدخل الطلبات إلى النظام.",
+          "الشحن وWhatsApp وأدوات التقارير: وهذه جزء من أعمال التكامل التي ننفذها.",
+          "الفوترة الإلكترونية: يدير جهاز الضرائب في عُمان برنامج «فوترة»، ويصل إليه ERPNext عبر مزوّد خدمة معتمد. ونفرد لهذا الموضوع دليلًا مستقلًا: [ERPNext والفوترة الإلكترونية في عُمان](/insights/erpnext-oman-e-invoicing)."
+        ]
+      },
+      {
+        "heading": "الاستضافة: Frappe Cloud أو خادمك الخاص",
+        "paragraphs": [
+          "يحتاج ERPNext إلى خادم. يمكنك استئجار واحد على [Frappe Cloud](https://frappe.io/cloud/pricing)، خدمة الاستضافة من الشركة التي تقف وراء ERPNext، وهي تتولى التحديثات والنسخ الاحتياطية مقابل رسم شهري، أو تشغيله على خادمك أو على مزوّد سحابي تختاره.",
+          "وتتيح Frappe Cloud اختيار مزوّد السحابة والمنطقة التي يعمل فيها موقعك. وإن كان في قطاعك قواعد تحدد مكان تخزين البيانات فاحسم ذلك من البداية، لأن النقل لاحقًا ممكن لكنه عمل إضافي. وفي الحالتين تبقى البيانات ملكك ويمكن تصديرها في أي وقت."
+        ]
+      },
+      {
+        "heading": "الدعم بعد التشغيل",
+        "paragraphs": [
+          "الأسابيع الأولى من الاستخدام الفعلي هي وقت ظهور الأسئلة، ولذلك يبدأ الدعم عند التشغيل. وبعدها تحتفظ معظم الشركات بخطة دعم شهرية أو رصيد من ساعات الدعم. ويشمل:"
+        ],
+        "list": [
+          "الإجابة عن الأسئلة وإصلاح المشكلات",
+          "تعديلات صغيرة، مثل تقرير أو حقل أو نموذج طباعة جديد",
+          "تدريب الموظفين الجدد",
+          "الترقيات، وهي أسهل عندما يحمل النظام تعديلات مخصصة قليلة"
+        ]
+      },
+      {
+        "heading": "كم تكلفة ERPNext في عُمان؟",
+        "paragraphs": [
+          "لا رسوم ترخيص على ERPNext. ما تدفعه هو الاستضافة والتنفيذ وأي تخصيص والدعم. ويذكر [دليل تكلفة ERPNext](/insights/erpnext-cost) لدينا أن استضافة Frappe Cloud تبدأ من 5 دولارات أمريكية شهريًا، وأن التنفيذ الصغير (محاسبة ومخزون لأقل من 20 مستخدمًا) يقارب 2,000 إلى 12,000 دولار، وخطط الدعم من 200 إلى 1,000 دولار شهريًا. وهذه تقديرات تنشرها جهات تنفيذ ERPNext، وليست قائمة أسعارنا.",
+          "ويُسعَّر عمل ERPNext لكل شركة بعد تحديد إجراءاتها وجدولها الزمني. وبعد مكالمة قصيرة نرسل عرضًا مكتوبًا بالنطاق والسعر والمدة."
+        ]
+      },
+      {
+        "heading": "كيف تختار مستشار ERPNext: خمسة أسئلة",
+        "paragraphs": [
+          "قارن النطاقات لا المجاميع. وهذه الأسئلة تكشف الفروق:"
+        ],
+        "list": [
+          "هل أستطيع الاطلاع على النطاق المكتوب؟ يجب أن يذكر الوحدات والبيانات المنقولة والمستندات المصممة والتدريب والدعم بعد التشغيل.",
+          "هل ستخبرني إن كان ERPNext خيارًا خاطئًا؟ المستشار الجيد يبدأ من إجراءاتك. وتبيّن [مقارنتنا بين ERPNext وOdoo](/insights/erpnext-vs-odoo) شكل المقارنة الأمينة.",
+          "من يملك النظام والشيفرة، وأين يُستضاف؟ يجب أن يكون الجواب أنت.",
+          "كيف تُعالَج التخصيصات والترقيات؟ فالشيفرة المخصصة الكثيرة تُراجَع عند كل ترقية كبرى.",
+          "ماذا يحدث بعد التشغيل؟ اسأل عمّا تغطيه خطة الدعم وسرعة الرد على الأسئلة."
+        ]
+      },
+      {
+        "heading": "أسئلة شائعة",
+        "paragraphs": [
+          "هل يمكن تخصيص ERPNext لشركتنا في عُمان؟ نعم. تُكيَّف الحقول وسير العمل والتقارير ونماذج الطباعة وفق إجراءاتك، ولا تُبنى تطبيقات مخصصة إلا لما لا تغطيه الإعدادات.",
+          "هل تقدمون دعم ERPNext في عُمان؟ نعم. ندعم الشركات عن بُعد بعد التشغيل، بخطة شهرية أو رصيد ساعات، بالعربية أو الإنجليزية.",
+          "هل يمكن ربط ERPNext بأنظمتنا الأخرى؟ غالبًا نعم، عبر واجهة API والموصِّلات المدرجة. ونؤكد التفاصيل لكل نظام في مرحلة الاستكشاف.",
+          "كم يستغرق تنفيذ ERPNext؟ عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات، ويشمل رسم العمليات والإعداد ونقل البيانات والتدريب والدعم."
+        ]
+      }
+    ],
+    "cta": {
+      "heading": "تخطط لمشروع ERPNext في عُمان؟",
+      "body": "أخبرنا كيف تعمل شركتك. وبعد مكالمة قصيرة نرسل عرضًا مكتوبًا بالنطاق والسعر والمدة.",
+      "label": "استشارات وتنفيذ أنظمة ERP"
+    }
+  }
+}

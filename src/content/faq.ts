@@ -53,6 +53,8 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "What is ERPNext?", a: "ERPNext is an open-source ERP system that puts accounting, inventory, sales, purchasing, manufacturing and HR in one place. You own it, with no per-user licence fees for the software itself." },
       { q: "Does ERPNext work in Arabic?", a: "Yes. ERPNext supports Arabic and right-to-left layouts, and we set it up around how your business already works, in Arabic, English or both." },
       { q: "How long does an ERPNext implementation take?", a: "Engagements typically run 6–16 weeks depending on the modules, covering process mapping, setup, data migration from your old system, training and support." },
+      { q: "Do you customise ERPNext for companies in Oman?", a: "Yes. We work remotely with companies in Oman, Libya and the Gulf and build what your processes need on top of ERPNext: custom DocTypes, workflows, validations, reports and print formats, plus integrations with the tools you already use." },
+      { q: "Do you support ERPNext after go-live?", a: "Yes. After launch we stay on a training and support retainer: we answer your team's questions, fix issues, apply ERPNext updates and add the reports and workflows you need as the business grows." },
     ],
   },
   ar: {
@@ -96,6 +98,8 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "ما هو نظام ERPNext؟", a: "ERPNext نظام ERP مفتوح المصدر يجمع المحاسبة والمخزون والمبيعات والمشتريات والتصنيع والموارد البشرية في مكان واحد. النظام ملكك، من دون رسوم ترخيص لكل مستخدم على البرنامج نفسه." },
       { q: "هل يعمل ERPNext بالعربي؟", a: "نعم. يدعم ERPNext اللغة العربية والكتابة من اليمين إلى اليسار، ونُعدّه وفق الطريقة التي يعمل بها عملك فعلًا، بالعربية أو الإنجليزية أو كليهما." },
       { q: "كم يستغرق تنفيذ نظام ERPNext؟", a: "يستغرق المشروع عادةً من 6 إلى 16 أسبوعًا بحسب الوحدات، ويشمل رسم العمليات والإعداد ونقل البيانات من نظامك القديم والتدريب والدعم." },
+      { q: "هل تخصّصون ERPNext للشركات في عُمان؟", a: "نعم. نعمل عن بُعد مع الشركات في عُمان وليبيا والخليج، ونبني فوق ERPNext ما تحتاجه إجراءاتكم: مستندات وسير عمل وقواعد تحقق وتقارير ونماذج طباعة مخصصة، مع الربط بالأدوات التي تستخدمونها." },
+      { q: "هل تقدمون الدعم بعد تشغيل ERPNext؟", a: "نعم. بعد الإطلاق نبقى معكم بعقد تدريب ودعم: نجيب عن أسئلة فريقكم، ونصلح المشكلات، ونطبّق تحديثات ERPNext، ونضيف التقارير وسير العمل التي تحتاجونها مع نمو الشركة." },
     ],
   },
 };

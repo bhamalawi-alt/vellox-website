@@ -1,6 +1,7 @@
 {
   "/uploads/projects/crowd-racing/crowd-racing-01.webp": {
     "width": 2800,
+    "height": 1576,
     "variants": [
       960,
       1400
@@ -8,6 +9,7 @@
   },
   "/uploads/projects/crowd-racing/crowd-racing-02.webp": {
     "width": 2800,
+    "height": 1576,
     "variants": [
       960,
       1400
@@ -15,72 +17,84 @@
   },
   "/uploads/projects/crowd-racing/crowd-racing-03.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-04.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-05.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-06.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-07.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-08.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-09.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-10.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-11.webp": {
     "width": 1400,
+    "height": 782,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-12.webp": {
     "width": 1400,
+    "height": 2508,
     "variants": [
       960
     ]
   },
   "/uploads/projects/crowd-racing/crowd-racing-13.webp": {
     "width": 1400,
+    "height": 782,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-01.webp": {
     "width": 2000,
+    "height": 1125,
     "variants": [
       960,
       1400
@@ -88,6 +102,7 @@
   },
   "/uploads/projects/amank/amank-02.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -95,6 +110,7 @@
   },
   "/uploads/projects/amank/amank-03.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -102,12 +118,14 @@
   },
   "/uploads/projects/amank/amank-04.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-05.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -115,6 +133,7 @@
   },
   "/uploads/projects/amank/amank-06.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -122,24 +141,28 @@
   },
   "/uploads/projects/amank/amank-07.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-08.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-09.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-10.webp": {
     "width": 2000,
+    "height": 1400,
     "variants": [
       960,
       1400
@@ -147,6 +170,7 @@
   },
   "/uploads/projects/amank/amank-11.webp": {
     "width": 2000,
+    "height": 1400,
     "variants": [
       960,
       1400
@@ -154,12 +178,14 @@
   },
   "/uploads/projects/amank/amank-12.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/amank/amank-13.webp": {
     "width": 2000,
+    "height": 1334,
     "variants": [
       960,
       1400
@@ -167,6 +193,7 @@
   },
   "/uploads/projects/oryx/oryx-01.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -174,6 +201,7 @@
   },
   "/uploads/projects/oryx/oryx-02.webp": {
     "width": 2800,
+    "height": 1575,
     "variants": [
       960,
       1400
@@ -181,72 +209,84 @@
   },
   "/uploads/projects/oryx/oryx-03.webp": {
     "width": 1400,
+    "height": 408,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-04.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-05.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-06.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-07.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-08.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-09.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-10.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-11.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-12.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-13.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]
   },
   "/uploads/projects/oryx/oryx-14.webp": {
     "width": 1400,
+    "height": 788,
     "variants": [
       960
     ]

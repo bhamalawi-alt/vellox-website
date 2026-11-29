@@ -4,8 +4,11 @@
 // https://www.vengenceui.com · github.com/Ashutoshx7/VengeanceUI
 
 import { useEffect, useRef, useState } from "react";
-import { animate, useInView, useReducedMotion } from "framer-motion";
-import { cn } from "../../lib/utils";
+import { useInView, useReducedMotion } from "framer-motion";
+import { loadAnimate } from "../../lib/lazy-animate";
+// clsx, not cn: tailwind-merge is ~8 KB gzipped in every page's JavaScript,
+// and these class lists never conflict.
+import { clsx as cn } from "clsx";
 
 // Renders the final value on the server so crawlers and link previews never
 // see "0"; the count-up only runs in the browser once the number scrolls in.
@@ -40,12 +43,20 @@ export function StatsCounter({
   useEffect(() => {
     if (!inView || !counts) return;
     // Count from 60% so no false low figure ever shows on screen
-    const controls = animate(Math.round(value * 0.6), value, {
-      duration: 1.4,
-      ease: [0.22, 1, 0.36, 1],
-      onUpdate: (v) => setDisplay(Math.round(v)),
+    let cancelled = false;
+    let controls: { stop: () => void } | undefined;
+    loadAnimate().then((animate) => {
+      if (cancelled) return;
+      controls = animate(Math.round(value * 0.6), value, {
+        duration: 1.4,
+        ease: [0.22, 1, 0.36, 1],
+        onUpdate: (v) => setDisplay(Math.round(v)),
+      });
     });
-    return () => controls.stop();
+    return () => {
+      cancelled = true;
+      controls?.stop();
+    };
   }, [inView, counts, value]);
 
   return (

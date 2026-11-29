@@ -4,7 +4,7 @@
     "date": "2026-11-15",
     "service": "erp-implementation",
     "category": "ERP",
-    "title": "ERPNext & UAE E-Invoicing: Compliance Guide — Vellox Studio",
+    "title": "ERPNext & UAE E-Invoicing: Compliance Guide",
     "description": "UAE structured e-invoicing starts Jan & July 2027. How ERPNext connects to Accredited Service Providers via Peppol PINT AE, and gets your company compliant.",
     "intro": "The UAE is making structured e-invoicing mandatory in phases. Businesses with revenue of AED 50 million or more must go live by 1 January 2027, and smaller businesses by 1 July 2027. ERPNext has no UAE e-invoicing in its core, so it meets the rules by connecting to an Accredited Service Provider through an app or an integration. This guide explains the system, the official dates, how it differs from Saudi Arabia's, and what to prepare in ERPNext.",
     "sections": [
@@ -171,7 +171,7 @@
     "date": "2026-11-15",
     "service": "erp-implementation",
     "category": "أنظمة ERP",
-    "title": "ERPNext والفوترة الإلكترونية في الإمارات: ما الذي يجب تجهيزه؟",
+    "title": "ERPNext والفوترة الإلكترونية في الإمارات: ما يلزم تجهيزه؟",
     "description": "مواعيد الفوترة الإلكترونية في الإمارات، ومن تشمله، وكيف يعمل نموذج الزوايا الخمس عبر شبكة Peppol، وكيف تجهّز ERPNext ومزوّد الخدمة المعتمد.",
     "intro": "تطبّق الإمارات الفوترة الإلكترونية المنظمة إلزاميًا على مراحل. على المنشآت التي تبلغ إيراداتها 50 مليون درهم أو أكثر أن تبدأ التطبيق في موعد أقصاه 1 يناير 2027، وعلى المنشآت الأصغر في موعد أقصاه 1 يوليو 2027. ولا يتضمن ERPNext الفوترة الإلكترونية الإماراتية في نسخته الأساسية، لذا يلبّي المتطلبات بالربط مع مزوّد خدمة معتمد عبر تطبيق أو تكامل. يشرح هذا الدليل النظام، والمواعيد الرسمية، واختلافه عن النظام السعودي، وما الذي يجب تجهيزه في ERPNext.",
     "sections": [

@@ -13,6 +13,11 @@ import { BASE, pageMeta } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
+/** The guide's own share image, one per language; see scripts/generate-og.mjs. */
+function articleImage(locale: Locale, slug: string) {
+  return `/og/insights/${slug}${locale === "ar" ? ".ar" : ""}.png`;
+}
+
 export function articleParams() {
   return ARTICLE_SLUGS.map((slug) => ({ slug }));
 }
@@ -28,10 +33,13 @@ export function articleMetadata(locale: Locale, slug: string): Metadata {
     path: `/insights/${article.slug}`,
     locale,
   });
+  const image = { url: articleImage(locale, article.slug), width: 1200, height: 630, alt: article.title };
   return {
     ...meta,
+    twitter: { ...meta.twitter, images: [image.url] },
     openGraph: {
       ...meta.openGraph,
+      images: [image],
       type: "article",
       publishedTime: article.date,
       ...(article.updated ? { modifiedTime: article.updated } : {}),
@@ -48,7 +56,7 @@ function formatDate(locale: Locale, iso: string) {
 }
 
 /** Guide text with its [words](/path) links turned into real links. */
-function RichText({ text, locale }: { text: string; locale: Locale }) {
+export function RichText({ text, locale }: { text: string; locale: Locale }) {
   const parts: React.ReactNode[] = [];
   let last = 0;
   for (const match of text.matchAll(ARTICLE_LINK)) {
@@ -118,13 +126,14 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
         mainEntityOfPage: url,
         author: { "@id": `${BASE}/#organization` },
         publisher: { "@id": `${BASE}/#organization` },
-        image: `${BASE}/og-default.png`,
+        image: BASE + articleImage(locale, article.slug),
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: ui.articlesHeading, item: BASE + href("/insights") },
-          { "@type": "ListItem", position: 2, name: article.title, item: url },
+          { "@type": "ListItem", position: 1, name: "Vellox Studio", item: locale === "ar" ? `${BASE}/ar` : BASE },
+          { "@type": "ListItem", position: 2, name: ui.articlesHeading, item: BASE + href("/insights") },
+          { "@type": "ListItem", position: 3, name: article.title, item: url },
         ],
       },
     ],
@@ -160,15 +169,32 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
       <article className="bg-bg py-20 text-ink md:py-28">
         <div className="mx-auto w-full max-w-6xl px-6">
           <div className="max-w-[68ch]">
-            <p className="mb-14 text-lg leading-relaxed md:text-xl">{article.intro}</p>
-            {article.sections.map((section) => {
+            <p className="mb-10 text-lg leading-relaxed md:text-xl">{article.intro}</p>
+            <nav aria-label={ui.inThisGuide} className="mb-14">
+              <h2 className="display mb-4 text-xl md:text-2xl">{ui.inThisGuide}</h2>
+              <ol className="space-y-3 border-s-2 border-line ps-5">
+                {article.sections.map((section, i) => (
+                  <li key={i} className="text-base leading-relaxed md:text-lg">
+                    <a
+                      href={`#section-${i + 1}`}
+                      className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                    >
+                      {section.heading}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            {article.sections.map((section, sectionIndex) => {
               // A list follows the paragraph that introduces it (the last one
               // ending in a colon), or the last paragraph when none does.
               const lead = section.paragraphs.findLastIndex((p) => /[:：]\s*$/.test(p));
               const listAfter = lead === -1 ? section.paragraphs.length - 1 : lead;
               return (
               <section key={section.heading} className="mb-12 border-t border-line pt-8">
-                <h2 className="display mb-5 text-2xl md:text-3xl">{section.heading}</h2>
+                <h2 id={`section-${sectionIndex + 1}`} className="display mb-5 text-2xl md:text-3xl">
+                  {section.heading}
+                </h2>
                 <div className="space-y-4">
                   {section.paragraphs.map((paragraph, i) => (
                     // Index keys: the text can hold link markup, and the lists never reorder.

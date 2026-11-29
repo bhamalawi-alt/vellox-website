@@ -8,7 +8,7 @@ import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { englishAttrs, getProject, getProjects, paragraphs } from "../../lib/projects";
-import { imageSources } from "../../lib/project-images";
+import { imageSize, imageSources } from "../../lib/project-images";
 import { BASE, fitDescription, pageMeta, projectTitle } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft } from "./shared";
@@ -76,8 +76,9 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: ui.breadcrumbPortfolio, item: BASE + href("/portfolio") },
-          { "@type": "ListItem", position: 2, name: project.title, item: url },
+          { "@type": "ListItem", position: 1, name: "Vellox Studio", item: locale === "ar" ? `${BASE}/ar` : BASE },
+          { "@type": "ListItem", position: 2, name: ui.breadcrumbPortfolio, item: BASE + href("/portfolio") },
+          { "@type": "ListItem", position: 3, name: project.title, item: url },
         ],
       },
     ],
@@ -197,8 +198,7 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
                     alt={g.alt || ui.galleryImageAlt(project.title, i + 1)}
                     loading="lazy"
                     decoding="async"
-                    width={1200}
-                    height={800}
+                    {...imageSize(g.image, { width: 1200, height: 800 })}
                     className="h-full w-full object-cover"
                   />
                 </li>

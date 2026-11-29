@@ -17,7 +17,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     { path: "/", priority: 1 },
     { path: "/services", priority: 0.9 },
-    ...SERVICES.map((service) => ({ path: `/services/${service.slug}`, priority: 0.9 })),
+    ...SERVICES.map((service) => ({
+      path: `/services/${service.slug}`,
+      priority: 0.9,
+      lastModified: service.updated,
+    })),
     ...getProjects("en").map((project) => ({ path: `/portfolio/${project.slug}`, priority: 0.8 })),
     ...["/about", "/contact", "/portfolio", "/insights"].map((path) => ({ path, priority: 0.7 })),
     ...getArticles("en").map((article) => ({

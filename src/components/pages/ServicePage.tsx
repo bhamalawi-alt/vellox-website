@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
+import { RichText } from "./ArticlePage";
 import { Accordion } from "../ui/accordion";
 import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
@@ -87,8 +88,9 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: ui.breadcrumbServices, item: BASE + href("/services") },
-          { "@type": "ListItem", position: 2, name: service.title, item: url },
+          { "@type": "ListItem", position: 1, name: "Vellox Studio", item: locale === "ar" ? `${BASE}/ar` : BASE },
+          { "@type": "ListItem", position: 2, name: ui.breadcrumbServices, item: BASE + href("/services") },
+          { "@type": "ListItem", position: 3, name: service.title, item: url },
         ],
       },
     ],
@@ -134,7 +136,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
             <p className="text-lg leading-relaxed md:text-xl">{service.summary}</p>
             {service.intro.map((paragraph) => (
               <p key={paragraph.slice(0, 48)} className="text-lg leading-relaxed md:text-xl">
-                {paragraph}
+                <RichText text={paragraph} locale={locale} />
               </p>
             ))}
           </div>

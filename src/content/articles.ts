@@ -10,6 +10,8 @@
 import type { Locale } from "../lib/i18n";
 import erpnextVsOdoo from "./guides/erpnext-vs-odoo.json";
 import omanEInvoicing from "./guides/erpnext-oman-e-invoicing.json";
+import erpnextOman from "./guides/erpnext-oman.json";
+import erpnextSaudiArabia from "./guides/erpnext-saudi-arabia.json";
 import onlineStoreOmanLibya from "./guides/online-store-oman-libya.json";
 import brandIdentityCost from "./guides/brand-identity-cost-oman-libya.json";
 import appDevelopmentCost from "./guides/app-development-cost-oman-libya.json";
@@ -56,24 +58,25 @@ const EN: Article[] = [
   {
     slug: "what-is-an-erp-system",
     date: PUBLISHED,
-    updated: "2026-11-15",
+    updated: "2026-11-29",
     service: "erp-implementation",
     category: "ERP",
-    title: "What is an ERP System? A Guide for Companies in Oman & Gulf",
+    title: "What Is an ERP System? A Plain Guide for Gulf Companies",
     description:
-      "What an ERP system does, why companies in Oman and the Gulf need one, how to choose ERPNext, and what implementation costs — without stopping your business.",
+      "What an ERP system does, the signs your company needs one, what it replaces, and how to choose and roll one out without stopping the business.",
     intro:
       "An ERP (Enterprise Resource Planning) system is one piece of software, built on one shared database, that runs a company's core operations: accounting, purchasing, stock, sales and often manufacturing, projects and HR. Every department works from the same figures, so an order entered once updates stock, invoices and the accounts without retyping. This guide explains the main modules, how ERP differs from accounting software, the signs your company is ready for one, and how to choose and roll one out.",
     sections: [
       {
-        heading: "What ERP means",
+        heading: "What ERP means and what it stands for",
         paragraphs: [
-          "ERP stands for Enterprise Resource Planning. In practice it is one system, with one database, that runs the core of a business: accounting, purchasing, stock, sales, and often manufacturing, projects and HR.",
+          "ERP stands for Enterprise Resource Planning. The \"resources\" are everything a company uses to operate: money, stock, purchasing, sales and people. It is usually said letter by letter, E-R-P.",
+          "In practice it is one system, with one database, that runs the core of a business: accounting, purchasing, stock, sales, and often manufacturing, projects and HR. Some companies call it business management software or a resource planning system; these are different names for the same thing.",
           "The point is not the features. It is that every department works from the same numbers. When a salesperson confirms an order, the stock is reserved, the invoice is ready and the accounts update, without anyone retyping anything.",
         ],
       },
       {
-        heading: "The main ERP modules, one by one",
+        heading: "ERP components: the main modules, one by one",
         paragraphs: [
           "An ERP is set up as modules, one for each part of the business. You switch on the ones you need and add others later. The names vary between products, but the list is much the same everywhere; [ERPNext's own module list](https://frappe.io/erpnext) is a typical example. Most companies start with accounting, purchasing, sales and stock.",
         ],
@@ -101,11 +104,31 @@ const EN: Article[] = [
         ],
       },
       {
-        heading: "ERP compared with accounting software",
+        heading: "ERP or accounting software?",
         paragraphs: [
           "Accounting software records what has already happened: invoices, payments, expenses and the ledgers behind them. It answers the accountant's questions well. It does not usually run the operations that produce those numbers, so stock, purchasing and sales orders live somewhere else and reach the accounts later, by hand or by import.",
           "An ERP includes accounting and also runs the operations. The delivery that leaves the warehouse and the invoice that follows it are documents in the same system, so the ledger is updated as the work happens, not at month end.",
           "The practical test is simple. If the only people who need the system are in the finance team, accounting software is enough. If sales, the warehouse and purchasing all need to see and change the same data, you are describing an ERP.",
+        ],
+      },
+      {
+        heading: "Types of ERP systems",
+        paragraphs: [
+          "ERP systems are usually sorted in four ways, and knowing them helps you rule out what does not fit early.",
+        ],
+        list: [
+          "By where it runs: a cloud system you rent and reach over the internet, or an on-premise system on your own server that you fully control.",
+          "By licence: a licensed system with an annual fee per user, or an open-source system with no licence fee for the software itself, where the cost goes into setup, hosting and support.",
+          "By scope: a general system that covers every activity, or one built for a single sector such as manufacturing, retail or distribution.",
+          "By company size: lighter systems for small businesses, and broader ones for companies with several branches and subsidiaries.",
+        ],
+      },
+      {
+        heading: "ERP for online stores",
+        paragraphs: [
+          "An online store adds orders that arrive at any hour and stock that changes with every purchase, which is where spreadsheets fail first. If the store is not connected to the company's system, every order is copied into invoices and stock by hand, and an item that has run out can still be sold.",
+          "When the store is connected to an ERP, each order reaches the system automatically: stock is reserved, the invoice is created and the payment is recorded in the accounts, and the real stock level shows in the store. Returns and shipping follow the same path.",
+          "Before you choose, ask whether a ready-made connection to your store platform exists or has to be built, and whether stock levels pass in both directions. That connection decides whether an ERP is worth it for your store.",
         ],
       },
       {
@@ -134,7 +157,7 @@ const EN: Article[] = [
         heading: "Cloud or on your own server, open source or licensed",
         paragraphs: [
           "Modern ERPs run either in the cloud or on a server you control. Cloud is faster to start and needs no IT team; your own server gives you full control over your data and where it is stored.",
-          "Licensed systems charge per user, every year. [Open-source systems such as ERPNext](/insights/erpnext-in-arabic) have [no licence fee](https://frappe.io/erpnext) for the software itself, so [the cost goes into setting it up properly](/insights/erpnext-cost) around your processes, hosting and support.",
+          "Licensed systems charge per user, every year. [Open-source systems such as ERPNext](/insights/erpnext-in-arabic) have [no licence fee](https://frappe.io/erpnext) for the software itself, so [the cost goes into setting it up properly](/insights/erpnext-cost) around your processes, hosting and support. If you are choosing between ERPNext and Odoo, [this comparison](/insights/erpnext-vs-odoo) sets out how each is licensed.",
         ],
       },
       {
@@ -213,7 +236,7 @@ const EN: Article[] = [
           "Custom design or a template: custom design takes research, layout and several rounds of review",
           "Languages: a proper Arabic and English site needs right-to-left layouts, not just translated text",
           "Content management: whether your team can update pages, projects and articles without a developer",
-          "Features: [online payments](/services/ecommerce), bookings, member areas or integrations with other systems",
+          "Features: [online payments](/services/ecommerce), bookings, member areas or integrations with other systems; a customer app is a separate project, priced in our [app cost guide for Oman and Libya](/insights/app-development-cost-oman-libya)",
           "Content: who writes the copy and who provides the photos",
         ],
       },
@@ -339,7 +362,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext in Arabic: Open-Source ERP for Libya & Gulf Companies",
+    title: "ERPNext in Arabic: Open-Source ERP for Libya & the Gulf",
     description:
       "ERPNext works fully in Arabic with RTL layouts, VAT, e-invoicing and multi-currency — no licence fee. A practical guide for companies in Libya and the Gulf.",
     intro:
@@ -482,7 +505,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "web-development",
     category: "Web",
-    title: "How to choose a web design company: 8 questions to ask before you sign",
+    title: "How to Choose a Web Design Company: 8 Questions to Ask",
     description:
       "Eight questions that separate a reliable web design company from a risky one: portfolio, Arabic, ownership, editing, search, timeline and support.",
     intro:
@@ -620,7 +643,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "ERPNext & ZATCA e-invoicing: Saudi Compliance Guide — Vellox Studio",
+    title: "ERPNext & ZATCA E-Invoicing: Saudi Compliance Guide",
     description:
       "How ERPNext meets Saudi FATOORA phase one and two: XML, QR codes, cryptographic stamps, ZATCA clearance. Step-by-step compliance guide for your company.",
     intro:
@@ -746,6 +769,7 @@ const EN: Article[] = [
         heading: "What about the rest of the Gulf?",
         paragraphs: [
           "[The UAE has announced its own e-invoicing system](/insights/erpnext-uae-e-invoicing), introduced in phases starting with larger businesses, and [Oman has announced a programme of its own](/insights/erpnext-oman-e-invoicing). The details differ from Saudi Arabia's, so check the rules in each country where you invoice. Rules and dates change, so confirm what applies to you with your tax adviser.",
+          "For the wider picture of an ERPNext project in the Kingdom, see our guide to [ERPNext in Saudi Arabia](/insights/erpnext-saudi-arabia): implementation, cost and how to choose a provider.",
         ],
       },
     ],
@@ -761,7 +785,7 @@ const EN: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "ERP",
-    title: "How much does ERPNext cost? Licence, Hosting & Implementation",
+    title: "How Much Does ERPNext Cost? Licence, Hosting & Setup",
     description:
       "ERPNext has no licence fee. Hosting starts at $5/mo, implementation from $2,000. See the full cost breakdown for ERPNext in Oman, Libya and Saudi Arabia.",
     intro:
@@ -825,7 +849,7 @@ const EN: Article[] = [
           "An ERPNext budget has two shapes. Year one carries the one-off costs: implementation, data migration, document design, training, any hardware, and the e-invoicing setup if you invoice in Saudi Arabia. Hosting and support start in the same year but are small beside them.",
           "From year two the one-off costs are gone. What remains is hosting, a support plan or support hours, and upgrades. Because ERPNext has [no fee per user](https://frappe.io/erpnext), these do not rise when you add staff. Hosting rises only when the system needs a larger server.",
           "Upgrades are the later-year cost to plan for. Frappe says it plans to support two major versions of ERPNext at a time, which it puts at roughly 2.5 to 3 years of support for each version. Plan for a major upgrade inside that window, and expect it to cost more the more custom code you carry.",
-          "This is the main contrast with systems licensed per user, where the yearly bill grows as the team grows.",
+          "This is the main contrast with systems licensed per user, such as the [Enterprise edition of Odoo](/insights/erpnext-vs-odoo), where the yearly bill grows as the team grows.",
         ],
       },
       {
@@ -915,7 +939,7 @@ const AR: Article[] = [
   {
     slug: "what-is-an-erp-system",
     date: PUBLISHED,
-    updated: "2026-11-15",
+    updated: "2026-11-29",
     service: "erp-implementation",
     category: "أنظمة ERP",
     title: "ما هو نظام ERP؟ دليل الشركات في ليبيا والخليج",
@@ -925,14 +949,15 @@ const AR: Article[] = [
       "نظام ERP، أي تخطيط موارد المؤسسة، برنامج واحد بقاعدة بيانات مشتركة واحدة يدير العمليات الأساسية في الشركة: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية. تعمل كل الأقسام على الأرقام نفسها، فالطلب الذي يُدخَل مرة واحدة يحدّث المخزون والفواتير والحسابات من دون إعادة كتابة. يشرح هذا الدليل الوحدات الرئيسية، والفرق بين ERP وبرنامج المحاسبة، وعلامات جاهزية شركتك، وكيف تختار النظام وتطبّقه.",
     sections: [
       {
-        heading: "ما معنى ERP؟",
+        heading: "ما معنى ERP وما اختصاره",
         paragraphs: [
-          "ERP اختصار لعبارة Enterprise Resource Planning، أي تخطيط موارد المؤسسة. وهو عمليًا نظام واحد بقاعدة بيانات واحدة يدير قلب العمل: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية.",
+          "ERP اختصار لعبارة Enterprise Resource Planning، ومعناها بالعربية تخطيط موارد المؤسسة. وتُقرأ الحروف الثلاثة كما هي: إي آر بي. والمقصود بالموارد هنا كل ما تستخدمه الشركة لتعمل: المال والمخزون والمشتريات والمبيعات والموظفون.",
+          "وهو عمليًا نظام واحد بقاعدة بيانات واحدة يدير قلب العمل: المحاسبة والمشتريات والمخزون والمبيعات، وغالبًا التصنيع والمشاريع والموارد البشرية. وتسمّيه بعض الشركات برنامج إدارة موارد الشركة أو نظام تخطيط الموارد، وكلها أسماء للشيء نفسه.",
           "الفكرة ليست في عدد الخصائص، بل في أن كل الأقسام تعمل على الأرقام نفسها. عندما يؤكد موظف المبيعات طلبًا، يُحجز المخزون وتجهز الفاتورة وتتحدث الحسابات، من دون أن يعيد أحد كتابة شيء.",
         ],
       },
       {
-        heading: "وحدات نظام ERP الرئيسية واحدة واحدة",
+        heading: "مكونات نظام ERP: الوحدات الرئيسية واحدة واحدة",
         paragraphs: [
           "يُعدّ نظام ERP على شكل وحدات، لكل جزء من العمل وحدة. تفعّل ما تحتاجه منها وتضيف غيرها لاحقًا. تختلف الأسماء من نظام إلى آخر، لكن القائمة متشابهة في كل الأنظمة، و[قائمة وحدات ERPNext](https://frappe.io/erpnext) مثال معتاد عليها. وتبدأ معظم الشركات بالمحاسبة والمشتريات والمبيعات والمخزون.",
         ],
@@ -960,11 +985,31 @@ const AR: Article[] = [
         ],
       },
       {
-        heading: "الفرق بين نظام ERP وبرنامج المحاسبة",
+        heading: "نظام ERP أم برنامج محاسبة؟",
         paragraphs: [
           "برنامج المحاسبة يسجّل ما حدث فعلًا: الفواتير والمدفوعات والمصروفات والدفاتر التي وراءها. وهو يجيب عن أسئلة المحاسب جيدًا. لكنه لا يدير عادةً العمليات التي تُنتج هذه الأرقام، فيبقى المخزون والمشتريات وأوامر البيع في مكان آخر، وتصل إلى الحسابات لاحقًا يدويًا أو بالاستيراد.",
           "أما نظام ERP فيتضمن المحاسبة ويدير العمليات أيضًا. فإشعار التسليم الذي يخرج من المستودع والفاتورة التي تتبعه مستندان في النظام نفسه، فتتحدث الدفاتر مع سير العمل لا في نهاية الشهر.",
           "والاختبار العملي بسيط. إن كان من يحتاجون إلى النظام هم فريق المالية فقط، فبرنامج المحاسبة يكفي. وإن كانت المبيعات والمستودع والمشتريات تحتاج كلها إلى رؤية البيانات نفسها وتعديلها، فأنت تصف نظام ERP.",
+        ],
+      },
+      {
+        heading: "أنواع أنظمة ERP",
+        paragraphs: [
+          "تُصنَّف أنظمة ERP عادةً بأربع طرق، ومعرفتها تساعدك على استبعاد ما لا يناسبك مبكرًا.",
+        ],
+        list: [
+          "بحسب مكان التشغيل: نظام سحابي تستأجره وتصل إليه عبر الإنترنت، أو نظام على خادمك الخاص (محلي) تتحكم فيه كاملًا.",
+          "بحسب الترخيص: نظام مرخّص برسوم سنوية لكل مستخدم، أو نظام مفتوح المصدر لا رسوم ترخيص على البرنامج نفسه، وتذهب التكلفة إلى الإعداد والاستضافة والدعم.",
+          "بحسب النطاق: نظام عام يغطي كل الأنشطة، أو نظام مخصص لقطاع بعينه كالتصنيع أو التجزئة أو التوزيع.",
+          "بحسب حجم الشركة: أنظمة خفيفة للشركات الصغيرة، وأنظمة أوسع للشركات التي لها فروع وشركات تابعة.",
+        ],
+      },
+      {
+        heading: "نظام ERP للمتاجر الإلكترونية",
+        paragraphs: [
+          "المتجر الإلكتروني يضيف إلى الشركة طلبات تصل في أي ساعة، ومخزونًا يتغير مع كل عملية شراء، وهنا يظهر ضعف الجداول سريعًا. فإن لم يتصل المتجر بنظام الشركة، يُنقل كل طلب إلى الفواتير والمخزون يدويًا، ويُباع صنف نفد من المستودع.",
+          "يوصَل المتجر بنظام ERP ليصل كل طلب إلى النظام تلقائيًا، فيُحجز المخزون وتُنشأ الفاتورة وتُسجَّل الدفعة في الحسابات، ويظهر رصيد المخزون الفعلي في المتجر. ويشمل ذلك المرتجعات والشحن أيضًا.",
+          "اسأل قبل الاختيار: هل يوجد ربط جاهز بمنصة متجرك، أم يلزم بناؤه؟ وهل تُنقل أرصدة المخزون في الاتجاهين؟ فهذا الربط هو أهم ما يُحدِّد جدوى النظام لمتجرك.",
         ],
       },
       {
@@ -993,7 +1038,7 @@ const AR: Article[] = [
         heading: "سحابي أم على خادمك، مفتوح المصدر أم بترخيص؟",
         paragraphs: [
           "تعمل أنظمة ERP الحديثة إما على السحابة أو على خادم تتحكم فيه. السحابة أسرع في البدء ولا تحتاج فريق تقنية معلومات، والخادم الخاص يمنحك تحكمًا كاملًا في بياناتك ومكان حفظها.",
-          "الأنظمة المرخّصة تفرض رسومًا لكل مستخدم كل سنة. أما [الأنظمة مفتوحة المصدر مثل ERPNext](/insights/erpnext-in-arabic) [فلا رسوم ترخيص](https://frappe.io/erpnext) فيها على البرنامج نفسه، [فتذهب التكلفة إلى إعداده جيدًا](/insights/erpnext-cost) وفق عملياتك، وإلى الاستضافة والدعم.",
+          "الأنظمة المرخّصة تفرض رسومًا لكل مستخدم كل سنة. أما [الأنظمة مفتوحة المصدر مثل ERPNext](/insights/erpnext-in-arabic) [فلا رسوم ترخيص](https://frappe.io/erpnext) فيها على البرنامج نفسه، [فتذهب التكلفة إلى إعداده جيدًا](/insights/erpnext-cost) وفق عملياتك، وإلى الاستضافة والدعم. وإن كنت تفاضل بين ERPNext وOdoo، فإن [هذه المقارنة](/insights/erpnext-vs-odoo) توضح كيف يُرخَّص كل منهما.",
         ],
       },
       {
@@ -1072,7 +1117,7 @@ const AR: Article[] = [
           "تصميم خاص أم قالب جاهز: التصميم الخاص يحتاج بحثًا وتخطيطًا وعدة جولات مراجعة",
           "اللغات: الموقع العربي والإنجليزي الصحيح يحتاج تصميمًا من اليمين إلى اليسار، لا مجرد ترجمة",
           "نظام إدارة المحتوى: هل يستطيع فريقك تحديث الصفحات والمشاريع والمقالات من دون مبرمج",
-          "الخصائص: [الدفع الإلكتروني](/services/ecommerce) أو الحجوزات أو مناطق الأعضاء أو الربط مع أنظمة أخرى",
+          "الخصائص: [الدفع الإلكتروني](/services/ecommerce) أو الحجوزات أو مناطق الأعضاء أو الربط مع أنظمة أخرى؛ أما تطبيق العملاء فمشروع منفصل، تجد أسعاره في [دليل تكلفة التطبيقات في عُمان وليبيا](/insights/app-development-cost-oman-libya)",
           "المحتوى: من يكتب النصوص ومن يوفّر الصور",
         ],
       },
@@ -1198,7 +1243,7 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "ERPNext بالعربي: نظام ERP مفتوح المصدر للشركات في ليبيا والخليج",
+    title: "ERPNext بالعربي: نظام ERP مفتوح المصدر لليبيا والخليج",
     description:
       "ERPNext يعمل بالعربية بالكامل، بلا رسوم ترخيص، يدعم ضريبة القيمة المضافة والفوترة الإلكترونية والعملات المتعددة — دليل عملي للشركات في ليبيا والخليج.",
     intro:
@@ -1479,7 +1524,7 @@ const AR: Article[] = [
     updated: "2026-11-15",
     service: "erp-implementation",
     category: "أنظمة ERP",
-    title: "الفوترة الإلكترونية مع ERPNext: دليل الربط مع هيئة الزكاة (فاتورة)",
+    title: "الفوترة الإلكترونية مع ERPNext: دليل الربط مع هيئة الزكاة",
     description:
       "ما الذي تتطلبه الفوترة الإلكترونية «فاتورة» في المرحلتين الأولى والثانية، وكيف يلبّيها ERPNext، وخطوات تجهيز شركتك في السعودية قبل موعد الربط.",
     intro:
@@ -1605,6 +1650,7 @@ const AR: Article[] = [
         heading: "وماذا عن بقية دول الخليج؟",
         paragraphs: [
           "[أعلنت الإمارات نظامها الخاص للفوترة الإلكترونية](/insights/erpnext-uae-e-invoicing)، ويُطبَّق على مراحل تبدأ بالشركات الأكبر، كما [أعلنت عُمان برنامجها الخاص](/insights/erpnext-oman-e-invoicing). وتختلف التفاصيل عن السعودية، لذا راجع القواعد في كل بلد تصدر فيه فواتير. ولأن القواعد والمواعيد تتغير، تأكد مما ينطبق عليك مع مستشارك الضريبي.",
+          "وللصورة الأوسع لمشروع ERPNext في المملكة، راجع دليلنا عن [ERPNext في السعودية](/insights/erpnext-saudi-arabia): التنفيذ والتكلفة وكيف تختار المزوّد.",
         ],
       },
     ],
@@ -1630,7 +1676,7 @@ const AR: Article[] = [
         heading: "البرنامج نفسه: بلا رسوم ترخيص",
         paragraphs: [
           "يصدر ERPNext [برخصة GNU GPL](https://www.gnu.org/licenses/gpl-3.0.html) مفتوحة المصدر. يمكنك استخدامه لأي عدد من المستخدمين والشركات دون رسوم ترخيص، وكل الوحدات متاحة.",
-          "وهذا أكبر فرق عن الأنظمة المرخّصة لكل مستخدم، حيث ترتفع التكلفة مع كل موظف تضيفه. أما مع ERPNext فإضافة المستخدمين لا تغيّر ما تدفعه مقابل البرنامج.",
+          "وهذا أكبر فرق عن الأنظمة المرخّصة لكل مستخدم، مثل [نسخة Enterprise من Odoo](/insights/erpnext-vs-odoo)، حيث ترتفع التكلفة مع كل موظف تضيفه. أما مع ERPNext فإضافة المستخدمين لا تغيّر ما تدفعه مقابل البرنامج.",
         ],
       },
       {
@@ -1770,7 +1816,7 @@ const AR: Article[] = [
 
 // Longer guides are kept one per file in ./guides, each with its English and
 // Arabic versions, and join the lists here.
-const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
+const GUIDES: { en: Article; ar: Article }[] = [erpnextVsOdoo, uaeEInvoicing, omanEInvoicing, erpnextOman, erpnextSaudiArabia, onlineStoreOmanLibya, brandIdentityCost, appDevelopmentCost];
 for (const guide of GUIDES) {
   EN.push(guide.en);
   AR.push(guide.ar);
@@ -1794,6 +1840,7 @@ const ALSO_FOR: Record<string, string[]> = {
   "how-much-does-a-website-cost": ["ecommerce", "brand-identity"],
   "how-to-choose-a-web-design-company": ["ecommerce", "user-experience-design", "web-mobile-applications"],
   "brand-identity-cost-oman-libya": ["brand-strategy"],
+  "online-store-oman-libya": ["visual-content"],
 };
 
 /** The guides shown on a service page, in its "related guides" block. */

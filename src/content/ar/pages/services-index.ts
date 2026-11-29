@@ -1,7 +1,7 @@
 import type { PageCopy } from "../../pages/services-index";
 
 export const COPY: PageCopy = {
-  metaTitle: "خدمات تصميم المواقع والهوية والتطبيقات وERPNext — Vellox Studio",
+  metaTitle: "خدمات تصميم المواقع والهوية وERPNext — Vellox Studio",
   metaDescription: "تصميم مواقع ومتاجر إلكترونية وهوية بصرية وبرمجة تطبيقات ونظام ERPNext للشركات في ليبيا والخليج وعُمان، مع فريق واحد من الاستراتيجية إلى الإطلاق.",
   eyebrow: "خدماتنا",
   headline: "استوديو متكامل يغطي العلامة التجارية والمنتج والتطوير، من أول رسم إلى الإطلاق على نطاق واسع.",

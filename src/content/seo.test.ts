@@ -174,8 +174,8 @@ describe("insights articles", () => {
       expect(getArticlesForService(locale, "erp-implementation").map((a) => a.slug)).toContain("erpnext-in-arabic");
     });
   }
-  it("lists no guides for a service no article leads to", () => {
-    expect(getArticlesForService("en", "visual-content")).toEqual([]);
+  it("shows only the store guide on the photography page, which no guide leads to", () => {
+    expect(getArticlesForService("en", "visual-content").map((a) => a.slug)).toEqual(["online-store-oman-libya"]);
   });
   // Guides used to link only to one service page, never to each other.
   for (const locale of ["en", "ar"] as const) {

@@ -4,7 +4,10 @@
 // https://www.vengenceui.com · github.com/Ashutoshx7/VengeanceUI
 
 import { useId, useState, type ReactNode } from "react";
-import { cn } from "../../lib/utils";
+// clsx, not cn: tailwind-merge is ~8 KB gzipped in every page's JavaScript,
+// and these class lists never conflict (the open/closed colours are picked
+// explicitly instead of letting tailwind-merge drop text-muted).
+import { clsx as cn } from "clsx";
 
 export type AccordionItem = { id: string; label: string; title: string; body: ReactNode };
 
@@ -47,8 +50,8 @@ export function Accordion({
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "absolute end-5 top-1/2 -translate-y-1/2 text-2xl font-light leading-none text-muted transition-transform duration-300",
-                    isOpen && "rotate-45 text-ink",
+                    "absolute end-5 top-1/2 -translate-y-1/2 text-2xl font-light leading-none transition-transform duration-300",
+                    isOpen ? "rotate-45 text-ink" : "text-muted",
                   )}
                 >
                   +

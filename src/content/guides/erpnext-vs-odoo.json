@@ -131,7 +131,7 @@
         "heading": "Which has more partners and talent in the Gulf?",
         "paragraphs": [
           "Odoo, by a wide margin. On 15 November 2026 Odoo's partner directory listed 196 partners in Saudi Arabia, 120 in the UAE, 19 in Oman and 22 in Libya. Frappe states that it has more than 200 partners worldwide, and only a small share of them are in the Gulf.",
-          "A larger network means more choice of implementers, more developers with experience and an easier time replacing a partner. With ERPNext, check the team more carefully: ask to see Arabic print formats, a working ZATCA setup and how they handle upgrades. This is the part of the work we cover in [ERPNext implementation](/services/erp-implementation).",
+          "A larger network means more choice of implementers, more developers with experience and an easier time replacing a partner. With ERPNext, check the team more carefully: ask to see Arabic print formats, a working ZATCA setup and how they handle upgrades. This is the part of the work we cover in [ERPNext implementation](/services/erp-implementation). For a Saudi company, our guide to [ERPNext in Saudi Arabia](/insights/erpnext-saudi-arabia) sets out what drives the cost and how to compare providers.",
           "Neither vendor is your main contact for a project. Frappe does not implement ERPNext itself and works through partners. Odoo offers its own packs for small companies and points mid-size companies to partners."
         ]
       },
@@ -171,7 +171,7 @@
     "date": "2026-11-15",
     "service": "erp-implementation",
     "category": "أنظمة ERP",
-    "title": "مقارنة ERPNext و Odoo: أيهما أنسب للشركات في السعودية والخليج؟",
+    "title": "مقارنة ERPNext و Odoo: أيهما أنسب للسعودية والخليج؟",
     "description": "مقارنة منصفة بين ERPNext و Odoo لشركات الخليج: الترخيص، وسعر المستخدم، والاستضافة، والعربية، والربط مع هيئة الزكاة، والتخصيص والترقيات.",
     "intro": "ERPNext و Odoo نظامان قادران على إدارة شركة كاملة، والفرق الأكبر بينهما في النموذج التجاري. ERPNext مفتوح المصدر بالكامل، وكل وحداته متاحة بلا رسوم لكل مستخدم. أما Odoo فله نسخة Community مجانية ونسخة Enterprise مدفوعة تُسعَّر لكل مستخدم، وفيها مزايا أكثر وشبكة شركاء أوسع بكثير في الخليج. يقارن هذا الدليل بين النظامين في الترخيص والسعر والاستضافة والعربية والربط مع هيئة الزكاة والتخصيص والترقيات والدعم المحلي، وينتهي بمتى تختار كلًّا منهما.",
     "sections": [
@@ -299,7 +299,7 @@
         "paragraphs": [
           "Odoo، وبفارق كبير. في 15 نوفمبر 2026 كان دليل شركاء Odoo يضم 196 شريكًا في السعودية و120 في الإمارات و19 في عُمان و22 في ليبيا. وتذكر Frappe أن لديها أكثر من 200 شريك حول العالم، ونسبة صغيرة منهم فقط في الخليج.",
           "الشبكة الأوسع تعني خيارات أكثر من المنفّذين، ومطوّرين أكثر خبرة، وسهولة أكبر في تغيير الشريك. ومع ERPNext دقّق في الفريق أكثر: اطلب أن ترى نماذج طباعة عربية، وربطًا يعمل مع هيئة الزكاة، وطريقتهم في الترقيات. وهذا هو الجزء الذي نتولاه في [تنفيذ ERPNext](/services/erp-implementation).",
-          "وليست أي من الشركتين جهة تواصلك الأساسية في المشروع. Frappe لا تنفّذ ERPNext بنفسها وتعمل عبر الشركاء. و Odoo تقدّم باقاتها الخاصة للشركات الصغيرة وتوجّه الشركات المتوسطة إلى الشركاء."
+          "وليست أي من الشركتين جهة تواصلك الأساسية في المشروع. Frappe لا تنفّذ ERPNext بنفسها وتعمل عبر الشركاء. و Odoo تقدّم باقاتها الخاصة للشركات الصغيرة وتوجّه الشركات المتوسطة إلى الشركاء. وإن كانت شركتك في السعودية فراجع دليلنا عن [ERPNext في السعودية](/insights/erpnext-saudi-arabia)، فهو يبيّن ما يحدد التكلفة وكيف تقارن بين المزوّدين."
         ]
       },
       {
