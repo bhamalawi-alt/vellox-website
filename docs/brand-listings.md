@@ -30,10 +30,10 @@ listing is what tells Google that Vellox Studio (two L's) is its own business.
 ## Long description (Google Business Profile allows 750 characters)
 
 **English:**
-Vellox Studio is a design and engineering studio for companies in Libya, Saudi Arabia, the UAE and Oman. One team covers brand strategy, brand identity and logo design, website design and development, eCommerce stores, mobile and web apps, UI/UX design, product photography and ERPNext implementation as a Frappe Partner. We build fast, bilingual Arabic and English websites that rank in search and that your team can edit without calling us. Every project starts with a short call to agree on scope, timeline and fit, and we typically reply within one working day. Visit velloxstudio.com or message us on WhatsApp.
+Vellox Studio is a design and engineering studio for companies in Libya, Saudi Arabia, the UAE and Oman. One team covers brand strategy, brand identity and logo design, website design and development, eCommerce stores, mobile and web apps, UI/UX design, product photography and ERP consulting and ERPNext implementation. We build fast, bilingual Arabic and English websites that rank in search and that your team can edit without calling us. Every project starts with a short call to agree on scope, timeline and fit, and we typically reply within one working day. Visit velloxstudio.com or message us on WhatsApp.
 
 **Arabic:**
-Vellox Studio استوديو تصميم وتطوير يعمل مع الشركات في ليبيا والسعودية والإمارات وعُمان. فريق واحد يغطي استراتيجية العلامة التجارية وتصميم الهوية البصرية والشعار، وتصميم وتطوير المواقع الإلكترونية، وتصميم المتاجر الإلكترونية، وبرمجة تطبيقات الجوال والويب، وتصميم واجهات وتجربة المستخدم، وتصوير المنتجات، وتنفيذ نظام ERPNext بصفتنا شريكًا لـ Frappe. نبني مواقع سريعة بالعربية والإنجليزية تظهر في نتائج البحث ويستطيع فريقك تعديلها بنفسه. يبدأ كل مشروع بمكالمة قصيرة لتحديد النطاق والجدول الزمني، ونردّ عادةً خلال يوم عمل. زوروا velloxstudio.com أو راسلونا عبر واتساب.
+Vellox Studio استوديو تصميم وتطوير يعمل مع الشركات في ليبيا والسعودية والإمارات وعُمان. فريق واحد يغطي استراتيجية العلامة التجارية وتصميم الهوية البصرية والشعار، وتصميم وتطوير المواقع الإلكترونية، وتصميم المتاجر الإلكترونية، وبرمجة تطبيقات الجوال والويب، وتصميم واجهات وتجربة المستخدم، وتصوير المنتجات، واستشارات ERP وتنفيذ نظام ERPNext. نبني مواقع سريعة بالعربية والإنجليزية تظهر في نتائج البحث ويستطيع فريقك تعديلها بنفسه. يبدأ كل مشروع بمكالمة قصيرة لتحديد النطاق والجدول الزمني، ونردّ عادةً خلال يوم عمل. زوروا velloxstudio.com أو راسلونا عبر واتساب.
 
 ## Services to list
 
@@ -50,7 +50,7 @@ Website design · Website development · eCommerce website development · Shopif
 | Clutch | Agencies' main review directory, ranks well in the Gulf | clutch.co/get-listed |
 | GoodFirms | Agency directory with Middle East categories | goodfirms.co |
 | DesignRush | Agency directory, strong for "agency in Dubai/Riyadh" | designrush.com/agency/get-listed |
-| Frappe Partner directory | ERPNext buyers look here first | frappe.io/partners (ask Frappe to list you) |
+| Frappe Partner directory | Apply once eligible; ERPNext buyers look here first | frappe.io/partners (ask Frappe to list you) |
 | Behance | Already live; keep the website link in the profile | behance.net/velloxstudio |
 
 ## Email signature
