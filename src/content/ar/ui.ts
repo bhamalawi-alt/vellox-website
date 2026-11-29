@@ -63,6 +63,7 @@ export const UI: UiStrings = {
   homeGuidesHeading: "أدلة لأصحاب الشركات",
   allGuides: "كل الأدلة",
   moreGuides: "أدلة أخرى",
+  inThisGuide: "في هذا الدليل",
   timeline: "المدة",
   viewService: "عرض الخدمة",
   allServices: "كل الخدمات",

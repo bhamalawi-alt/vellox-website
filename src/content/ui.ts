@@ -65,6 +65,7 @@ export const UI = {
   homeGuidesHeading: "Guides for founders",
   allGuides: "All guides",
   moreGuides: "More guides",
+  inThisGuide: "In this guide",
   timeline: "Timeline",
   viewService: "View service",
   allServices: "All services",

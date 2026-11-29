@@ -161,15 +161,32 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
       <article className="bg-bg py-20 text-ink md:py-28">
         <div className="mx-auto w-full max-w-6xl px-6">
           <div className="max-w-[68ch]">
-            <p className="mb-14 text-lg leading-relaxed md:text-xl">{article.intro}</p>
-            {article.sections.map((section) => {
+            <p className="mb-10 text-lg leading-relaxed md:text-xl">{article.intro}</p>
+            <nav aria-label={ui.inThisGuide} className="mb-14">
+              <h2 className="display mb-4 text-xl md:text-2xl">{ui.inThisGuide}</h2>
+              <ol className="space-y-3 border-s-2 border-line ps-5">
+                {article.sections.map((section, i) => (
+                  <li key={i} className="text-base leading-relaxed md:text-lg">
+                    <a
+                      href={`#section-${i + 1}`}
+                      className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                    >
+                      {section.heading}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            {article.sections.map((section, sectionIndex) => {
               // A list follows the paragraph that introduces it (the last one
               // ending in a colon), or the last paragraph when none does.
               const lead = section.paragraphs.findLastIndex((p) => /[:：]\s*$/.test(p));
               const listAfter = lead === -1 ? section.paragraphs.length - 1 : lead;
               return (
               <section key={section.heading} className="mb-12 border-t border-line pt-8">
-                <h2 className="display mb-5 text-2xl md:text-3xl">{section.heading}</h2>
+                <h2 id={`section-${sectionIndex + 1}`} className="display mb-5 text-2xl md:text-3xl">
+                  {section.heading}
+                </h2>
                 <div className="space-y-4">
                   {section.paragraphs.map((paragraph, i) => (
                     // Index keys: the text can hold link markup, and the lists never reorder.
