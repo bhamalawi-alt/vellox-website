@@ -4,6 +4,8 @@ import { FRAPPE_BADGE as FRAPPE_BADGE_AR, SERVICES as SERVICES_AR } from "./ar/s
 export type ServiceEntry = {
   slug: string;
   index: number;
+  /** ISO date of the last real content edit, used as the sitemap lastmod. */
+  updated?: string;
   title: string;
   /** The service page's H1: the phrase people search for. `title` stays the
    *  short name used in menus, cards and breadcrumbs. */
@@ -29,6 +31,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "brand-strategy",
     outcome: "A positioning your whole team can repeat",
     index: 1,
+    updated: "2026-11-29",
     title: "Brand Strategy",
     heading: "Brand Strategy & Positioning",
     summaryHeading: "What is brand strategy?",
@@ -57,6 +60,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "brand-identity",
     outcome: "A logo, identity, and brand book",
     index: 2,
+    updated: "2026-11-29",
     title: "Brand Identity",
     heading: "Brand Identity & Logo Design",
     summaryHeading: "What does brand identity design include?",
@@ -84,6 +88,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "user-experience-design",
     outcome: "Screens tested before they're built",
     index: 3,
+    updated: "2026-11-29",
     title: "User Experience Design",
     heading: "UI/UX Design",
     summaryHeading: "What is UI/UX design?",
@@ -112,6 +117,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "visual-content",
     outcome: "Photos that sell on shelf and online",
     index: 4,
+    updated: "2026-11-29",
     title: "Visual Content",
     heading: "Product & Brand Photography",
     summaryHeading: "What does product photography include?",
@@ -136,6 +142,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "web-development",
     outcome: "A fast site your team can edit",
     index: 5,
+    updated: "2026-11-29",
     title: "Web Development",
     heading: "Website Design & Development",
     summaryHeading: "What is included in website design and development?",
@@ -164,6 +171,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "ecommerce",
     outcome: "A store that takes orders from day one",
     index: 6,
+    updated: "2026-11-29",
     title: "eCommerce",
     heading: "eCommerce Website Development",
     summaryHeading: "What does eCommerce website development include?",
@@ -192,6 +200,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "web-mobile-applications",
     outcome: "An app people come back to",
     index: 7,
+    updated: "2026-11-29",
     title: "Web and Mobile Apps",
     heading: "Mobile & Web App Development",
     summaryHeading: "What does mobile and web app development include?",
@@ -219,6 +228,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "erp-implementation",
     outcome: "One system for accounting, stock, and sales",
     index: 8,
+    updated: "2026-11-29",
     title:
       "ERP Consulting & Implementation",
     heading:
