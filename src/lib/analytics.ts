@@ -11,6 +11,15 @@ export function isMeasurementId(id: string): boolean {
 
 export const ANALYTICS_ENABLED = isMeasurementId(GA_MEASUREMENT_ID);
 
+// The tag and its consent banner run only on the live site. A local build
+// (localhost), a preview deployment (*.workers.dev, *.pages.dev) or any copy
+// of the pages on another host loads nothing and sends nothing to GA4.
+export const ANALYTICS_HOSTS: readonly string[] = ["www.velloxstudio.com", "velloxstudio.com"];
+
+export function isAnalyticsHost(hostname: string): boolean {
+  return ANALYTICS_HOSTS.includes(hostname.toLowerCase());
+}
+
 export type Consent = "granted" | "denied";
 
 export const CONSENT_KEY = "vellox-analytics-consent";

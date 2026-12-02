@@ -8,6 +8,7 @@ import {
   CONSENT_KEY,
   GA_MEASUREMENT_ID,
   gtagInitScript,
+  isAnalyticsHost,
   leadEventFor,
   parseConsent,
   trackEvent,
@@ -49,6 +50,10 @@ function subscribe(onChange: () => void) {
   };
 }
 
+// The hostname never changes while the page is open: nothing to subscribe to.
+const subscribeNever = () => () => {};
+const onLiveHost = () => isAnalyticsHost(window.location.hostname);
+
 // Removes the GA cookies after a visitor withdraws consent. They are set on
 // the registrable domain, so clear both the host and the dotted parent.
 function clearGaCookies() {
@@ -65,7 +70,7 @@ function clearGaCookies() {
 
 // Consent banner plus the Google tag. The tag loads only once the visitor
 // accepts; until then nothing is requested from Google. Rendered by SiteShell
-// only when a measurement ID is set.
+// only when a measurement ID is set, and only on the live host.
 export function AnalyticsConsent({ locale }: { locale: Locale }) {
   const ui = getUi(locale).consent;
   // undefined on the server and during hydration, so the banner never
@@ -73,6 +78,9 @@ export function AnalyticsConsent({ locale }: { locale: Locale }) {
   const consent = useSyncExternalStore(subscribe, readStored, () => undefined);
   const [reopened, setReopened] = useState(false);
   const open = consent === null || reopened;
+  // False on the server and on any host that is not the live site (localhost,
+  // preview deployments), where neither the banner nor the tag is rendered.
+  const liveHost = useSyncExternalStore(subscribeNever, onLiveHost, () => false);
 
   // Counts WhatsApp and email link clicks anywhere on the page as leads.
   useEffect(() => {
@@ -100,6 +108,8 @@ export function AnalyticsConsent({ locale }: { locale: Locale }) {
     store(choice);
     setReopened(false);
   };
+
+  if (!liveHost) return null;
 
   return (
     <>
