@@ -1,10 +1,10 @@
 import { describe, expect, it } from "bun:test";
-import { getServices } from "./services";
+import { getServices, isListedService } from "./services";
 import { aboutCopy, contactCopy, homeCopy, insightsCopy, portfolioCopy, servicesIndexCopy } from "./pages";
 import { getSite } from "./site";
 import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
-import { articleLinks, getArticle, getArticles, getArticlesForService, getRelatedArticles } from "./articles";
+import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
 
 // Search-result limits: Google cuts titles after about 60 characters and
@@ -238,6 +238,19 @@ describe("insights articles", () => {
     it("links to the same pages in both languages", () => {
       for (const article of getArticles("en")) {
         expect(articleLinks(getArticle("ar", article.slug)!).sort()).toEqual(articleLinks(article).sort());
+      }
+    });
+    it("never links from a listed guide to an unlisted guide or service", () => {
+      const unlisted = new Set([
+        ...getArticles("en").filter((a) => !isListedArticle(a)).map((a) => `/insights/${a.slug}`),
+        ...getServices("en").filter((s) => !isListedService(s.slug)).map((s) => `/services/${s.slug}`),
+      ]);
+      expect(unlisted.size).toBeGreaterThan(1);
+      for (const locale of ["en", "ar"] as const) {
+        for (const article of getListedArticles(locale)) {
+          for (const href of articleLinks(article)) expect(unlisted.has(href), `${locale} ${article.slug} → ${href}`).toBe(false);
+          for (const other of getRelatedArticles(locale, article.slug)) expect(isListedArticle(other)).toBe(true);
+        }
       }
     });
     it("leaves no link markup in the plain-text fields", () => {

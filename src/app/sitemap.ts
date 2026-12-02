@@ -2,14 +2,15 @@ import type { MetadataRoute } from "next";
 import { BASE } from "../lib/seo";
 import { ARABIC_LIVE, localePath } from "../lib/i18n";
 import { isListedService, SERVICES } from "../content/services";
-import { getArticles } from "../content/articles";
+import { getListedArticles } from "../content/articles";
 import { getProjects } from "../lib/projects";
 
 export const dynamic = "force-static";
 
 type Entry = { path: string; priority: number; lastModified?: string };
 
-// Unlisted services (see UNLISTED_SERVICES) are noindex and stay out of here.
+// Unlisted services (see UNLISTED_SERVICES) and their guides are noindex and
+// stay out of here.
 // lastModified only where the content carries a real date (the guides): a
 // build timestamp on every URL tells crawlers nothing.
 // While the Arabic site is live every English URL lists its Arabic twin as an
@@ -25,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...getProjects("en").map((project) => ({ path: `/portfolio/${project.slug}`, priority: 0.8 })),
     ...["/about", "/contact", "/portfolio", "/insights"].map((path) => ({ path, priority: 0.7 })),
-    ...getArticles("en").map((article) => ({
+    ...getListedArticles("en").map((article) => ({
       path: `/insights/${article.slug}`,
       priority: 0.7,
       lastModified: article.updated ?? article.date,

@@ -2,6 +2,8 @@
 // hreflang pairs, no sourcemaps, and the Formspree endpoint warning.
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { getArticles, isListedArticle } from "../src/content/articles.ts";
+import { UNLISTED_SERVICES } from "../src/content/services.ts";
 
 const OUT = "out";
 const BASE = "https://www.velloxstudio.com";
@@ -20,8 +22,13 @@ const ROUTES = [
 // Mirrors ARABIC_LIVE in src/lib/i18n.ts without importing TypeScript.
 const ARABIC_LIVE = /export const ARABIC_LIVE = true/.test(readFileSync("src/lib/i18n.ts", "utf8"));
 // Pages kept reachable but out of search: noindex, not in the sitemap, and
-// not linked from any other page. Mirrors UNLISTED_SERVICES in services.ts.
-const UNLISTED = ["/services/erp-implementation"];
+// not linked from any listed page. Read from the sources (UNLISTED_SERVICES
+// in services.ts and the guides that lead to those services).
+const GUIDES = getArticles("en").map((a) => `/insights/${a.slug}`);
+const UNLISTED = [
+  ...[...UNLISTED_SERVICES].map((slug) => `/services/${slug}`),
+  ...getArticles("en").filter((a) => !isListedArticle(a)).map((a) => `/insights/${a.slug}`),
+];
 const isUnlisted = (route) => UNLISTED.includes(route.replace(/^\/ar(?=\/)/, ""));
 const NOINDEX = /<meta name="robots" content="noindex/;
 const arPath = (r) => (r === "/" ? "/ar" : `/ar${r}`);
@@ -83,6 +90,15 @@ for (const route of AR_ROUTES) {
   }
 }
 
+// Guides: every one is built in both languages; only the unlisted are noindex.
+for (const route of [...GUIDES, ...GUIDES.map(arPath)]) {
+  const html = htmlFor(route);
+  check(html !== null, `missing guide artifact: ${route}`);
+  if (html === null) continue;
+  check(html.includes(`rel="canonical" href="${BASE}${route}"`), `${route}: canonical should be ${route}`);
+  check(NOINDEX.test(html) === isUnlisted(route), `${route}: ${isUnlisted(route) ? "should be noindex" : "must not be noindex"}`);
+}
+
 check(existsSync(join(OUT, "_next", "static")), "static export missing _next assets");
 const maps = [];
 (function walk(dir) { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = join(dir, e.name); if (e.isDirectory()) walk(p); else if (p.endsWith(".map")) maps.push(p); } })(OUT);
@@ -96,8 +112,23 @@ if (existsSync(join(OUT, "sitemap.xml"))) {
     const wanted = ARABIC_LIVE && !isUnlisted(route);
     check(listed === wanted, `sitemap: ${route} ${wanted ? "missing" : "listed but should not be"}`);
   }
-  for (const route of UNLISTED) {
-    check(!sitemap.includes(`<loc>${BASE}${route}</loc>`), `sitemap: ${route} is unlisted but still in the sitemap`);
+  for (const route of [...UNLISTED, ...UNLISTED.map(arPath)]) {
+    check(!sitemap.includes(`${BASE}${route}<`), `sitemap: ${route} is unlisted but still in the sitemap`);
+  }
+  for (const route of [...GUIDES, ...GUIDES.map(arPath)].filter((r) => !isUnlisted(r))) {
+    check(sitemap.includes(`<loc>${BASE}${route}</loc>`), `sitemap: ${route} missing`);
+  }
+}
+
+// No listed page may link to an unlisted one (unlisted pages may link to each other).
+{
+  const all = [...UNLISTED, ...UNLISTED.map(arPath)];
+  const own = new Set(all.map((r) => join(OUT, `${r}.html`)));
+  const pages = [];
+  (function walk(dir) { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = join(dir, e.name); if (e.isDirectory()) walk(p); else if (p.endsWith(".html")) pages.push(p); } })(OUT);
+  for (const page of pages.filter((p) => !own.has(p))) {
+    const html = readFileSync(page, "utf8");
+    for (const route of all) check(!html.includes(`href="${route}"`), `${page}: links to the unlisted page ${route}`);
   }
 }
 

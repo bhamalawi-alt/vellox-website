@@ -8,6 +8,7 @@
 // table's note says so.
 
 import type { Locale } from "../lib/i18n";
+import { isListedService } from "./services";
 import erpnextVsOdoo from "./guides/erpnext-vs-odoo.json";
 import omanEInvoicing from "./guides/erpnext-oman-e-invoicing.json";
 import erpnextOman from "./guides/erpnext-oman.json";
@@ -1826,6 +1827,18 @@ const BY_LOCALE: Record<Locale, Article[]> = { en: EN, ar: AR };
 
 export function getArticles(locale: Locale): Article[] {
   return BY_LOCALE[locale];
+}
+
+/** False for a guide that leads to a service the studio no longer promotes.
+ *  Such a guide stays reachable by URL but is noindex, out of the sitemap,
+ *  and not linked from the guide lists or from any listed guide. */
+export function isListedArticle(article: Article): boolean {
+  return isListedService(article.service);
+}
+
+/** The guides shown on the insights index, the home page and the sitemap. */
+export function getListedArticles(locale: Locale): Article[] {
+  return BY_LOCALE[locale].filter(isListedArticle);
 }
 
 export function getArticle(locale: Locale, slug: string): Article | undefined {

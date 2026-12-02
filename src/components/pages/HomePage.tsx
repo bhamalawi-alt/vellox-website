@@ -16,8 +16,8 @@ import { ScrollRevealText, StickyStack } from "../ui/lazy-scroll-motion";
 import { StaggerText } from "../ui/stagger-text";
 import { StatsCounter } from "../ui/stats-counter";
 import { homeCopy, portfolioCopy } from "../../content/pages";
-import { getArticles } from "../../content/articles";
-import { getServices, isListedService } from "../../content/services";
+import { getListedArticles } from "../../content/articles";
+import { getServices } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { coverForService, getProjects } from "../../lib/projects";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
@@ -46,8 +46,7 @@ export function HomePage({ locale }: { locale: Locale }) {
   const headline = COPY.hero.headline.split(" ").map((w) => ({ w, em: em.has(w) }));
 
   // The newest guides, so the home page links into the guide library.
-  const guides = getArticles(locale)
-    .filter((a) => isListedService(a.service))
+  const guides = getListedArticles(locale)
     .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date))
     .slice(0, 4);
 

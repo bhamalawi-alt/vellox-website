@@ -5,7 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
 import { ArrowLink } from "../ui/arrow-link";
-import { ARTICLE_LINK, ARTICLE_SLUGS, getArticle, getRelatedArticles } from "../../content/articles";
+import { ARTICLE_LINK, ARTICLE_SLUGS, getArticle, getRelatedArticles, isListedArticle } from "../../content/articles";
 import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
@@ -32,6 +32,7 @@ export function articleMetadata(locale: Locale, slug: string): Metadata {
     description: article.description,
     path: `/insights/${article.slug}`,
     locale,
+    noindex: !isListedArticle(article),
   });
   const image = { url: articleImage(locale, article.slug), width: 1200, height: 630, alt: article.title };
   return {
