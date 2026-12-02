@@ -171,17 +171,17 @@ export const SERVICES: ServiceEntry[] = [
     slug: "ecommerce",
     outcome: "A store that takes orders from day one",
     index: 6,
-    updated: "2026-11-29",
+    updated: "2026-12-03",
     title: "eCommerce",
-    heading: "eCommerce Website Development",
+    heading: "Shopify & eCommerce Store Development",
     summaryHeading: "What does eCommerce website development include?",
     summary:
       "eCommerce website development is the design and build of an online store that takes orders, accepts payments and is easy for your team to run day to day. At Vellox Studio, we build stores on Shopify, which suits most businesses and launches quickly, or custom-built when a business needs subscriptions, marketplaces, B2B pricing or other models Shopify does not support. Work includes product data and collections, search, checkout, migration from platforms such as WooCommerce or Magento, and payment integration with Stripe or regional providers such as Checkout.com, PayTabs, Tap and mada. For brands in Oman, Libya and the wider Gulf, stores can run in Arabic and English. After launch, an optional conversion programme tests product pages, checkout and mobile experience to grow revenue from the visitors you already have.",
     tagline:
       "Online stores built to sell — on Shopify or custom-built — and tuned for revenue after launch.",
-    metaTitle: "eCommerce Development in Oman & Libya — Vellox Studio",
+    metaTitle: "Shopify & eCommerce Store Development — Vellox Studio",
     metaDescription:
-      "Online store design and development on Shopify or custom-built, for brands in Oman, Libya and the wider Gulf. Built to take orders from day one.",
+      "Online store design and development on Shopify or custom-built, for brands in Libya, Saudi Arabia, the UAE and Oman. Built to take orders from day one.",
     intro: [
       "eCommerce is where brand, UX, and engineering converge on a single metric: revenue. We build Shopify stores, custom headless storefronts, multi-vendor marketplaces, and B2B portals — each engineered for the specific business model it serves. We don't just build and leave: after launch, a CRO retainer keeps testing and improving conversion.",
     ],

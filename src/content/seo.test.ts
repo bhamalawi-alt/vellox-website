@@ -99,11 +99,11 @@ describe("pages that used to compete for the same search", () => {
 // that can be delivered remotely names both in its search title. Product
 // photography needs a shoot on location, so it makes no country claim.
 describe("Oman and Libya focus", () => {
-  // The web-development hub title names "Libya & the Gulf" (owner-approved
-  // SF-02), so it is checked by the hub test above instead.
-  const REMOTE = (slug: string) => slug !== "visual-content" && slug !== "web-development";
+  // The web-development hub title and ecommerce titles drop the country (owner-approved
+  // SF-02, SF-06), so they are not held to this rule.
+  const REMOTE = (slug: string) => !["visual-content", "web-development", "ecommerce"].includes(slug);
   // Owner-approved descriptions list the four markets in brain/offers.md order.
-  const LISTS_MARKETS = (slug: string) => slug === "web-development";
+  const LISTS_MARKETS = (slug: string) => ["web-development", "ecommerce"].includes(slug);
   const NAMES = { en: [/Oman/, /Libya/], ar: [/عُمان/, /ليبيا/] };
   it("names Oman and Libya in every remote service's search title", () => {
     for (const locale of ["en", "ar"] as const) {
