@@ -12,7 +12,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [Brand Identity & Logo Design](https://www.velloxstudio.com/services/brand-identity): logo, colour, typography, packaging and a brand book.
 - [UI/UX Design](https://www.velloxstudio.com/services/user-experience-design): research, wireframes, prototypes and interface design in Arabic and English.
 - [Website Design & Development](https://www.velloxstudio.com/services/web-development): fast bilingual websites built for search, with a CMS the client's team can edit.
-- [eCommerce Website Development](https://www.velloxstudio.com/services/ecommerce): Shopify or custom online stores, with regional payment providers.
+- [Shopify & eCommerce Store Development](https://www.velloxstudio.com/services/ecommerce): Shopify or custom online stores, with regional payment providers.
 - [Mobile & Web App Development](https://www.velloxstudio.com/services/web-mobile-applications): iOS, Android and web apps, from UX to App Store and Google Play launch.
 - [Product & Brand Photography](https://www.velloxstudio.com/services/visual-content): product, lifestyle and eCommerce photography.
 

@@ -128,7 +128,7 @@ describe("pages that used to compete for the same search", () => {
   it("leaves 'web design company' to the web design page, not the homepage", () => {
     expect(homeCopy("en").metaTitle).not.toMatch(/Web Design/i);
     expect(homeCopy("ar").metaTitle).not.toMatch(/شركة تصميم مواقع/);
-    expect(getServices("en").find((s) => s.slug === "web-development")!.metaTitle).toMatch(/Web Design Company/);
+    expect(getServices("en").find((s) => s.slug === "web-development")!.metaTitle).not.toMatch(/Company in/);
   });
   it("leaves 'ERPNext بالعربي' to the Arabic guide, not the Arabic service page", () => {
     expect(getServices("ar").find((s) => s.slug === "erp-implementation")!.metaTitle).not.toMatch(/بالعربي/);
@@ -155,7 +155,11 @@ describe("pages that used to compete for the same search", () => {
 // that can be delivered remotely names both in its search title. Product
 // photography needs a shoot on location, so it makes no country claim.
 describe("Oman and Libya focus", () => {
-  const REMOTE = (slug: string) => slug !== "visual-content";
+  // The web-development hub title and ecommerce titles drop the country (owner-approved
+  // SF-02, SF-06), so they are not held to this rule.
+  const REMOTE = (slug: string) => !["visual-content", "web-development", "ecommerce"].includes(slug);
+  // Owner-approved descriptions list the four markets in brain/offers.md order.
+  const LISTS_MARKETS = (slug: string) => ["web-development", "ecommerce"].includes(slug);
   const NAMES = { en: [/Oman/, /Libya/], ar: [/عُمان/, /ليبيا/] };
   it("names Oman and Libya in every remote service's search title", () => {
     for (const locale of ["en", "ar"] as const) {
@@ -167,7 +171,7 @@ describe("Oman and Libya focus", () => {
   it("no longer lists Libya first and Oman last", () => {
     for (const locale of ["en", "ar"] as const) {
       for (const service of getServices(locale)) {
-        const text = [service.summary, service.metaDescription].join(" ");
+        const text = [service.summary, LISTS_MARKETS(service.slug) ? "" : service.metaDescription].join(" ");
         expect(text).not.toMatch(/Libya, Saudi Arabia, the UAE and Oman|ليبيا والسعودية والإمارات وعُمان/);
       }
     }
