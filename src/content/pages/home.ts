@@ -1,12 +1,12 @@
 export const COPY = {
-  "metaTitle": "Vellox Studio — Brand, Websites & ERP for Libya & the Gulf",
+  "metaTitle": "Vellox Studio — Brand & Web Studio for Libya & the Gulf",
   "hero": {
     "metaLeft": "Remote-first",
     "metaRight": "Libya & Gulf",
     "eyebrow": "Business Development Studio",
     "headline": "We design brands and build websites and stores for companies in Libya and the Gulf.",
     "support": "One team from the first logo to the store that sells it — and, when you're ready, the system that runs the business.",
-    "metaDescription": "Brand identity, web design, eCommerce and ERP implementation for companies in Libya, Saudi Arabia, the UAE and Oman. One team from strategy to launch.",
+    "metaDescription": "Brand identity, web design and eCommerce for companies in Libya, Saudi Arabia, the UAE and Oman. One team from strategy to launch.",
     "primaryCta": "Start a Project",
     "emphasis": ["Libya", "Gulf."],
     "secondaryCta": "View Work",
@@ -19,7 +19,6 @@ export const COPY = {
     "eCommerce",
     "Web and Mobile Apps",
     "Visual Content",
-    "ERP Consulting & Implementation",
   ],
   "whatWeDo": {
     "heading": "Start with the brand or the website. Add the rest when you're ready.",
@@ -27,13 +26,8 @@ export const COPY = {
     "stages": [
       { "heading": "Brand", "slugs": ["brand-strategy", "brand-identity", "visual-content"] },
       { "heading": "Website and store", "slugs": ["web-development", "ecommerce", "user-experience-design"] },
-      { "heading": "Apps and operations", "slugs": ["web-mobile-applications", "erp-implementation"] },
+      { "heading": "Apps and operations", "slugs": ["web-mobile-applications"] },
     ],
-  },
-  "erpNote": {
-    "lead": "ERP consulting and implementation.",
-    "body": "When the spreadsheets stop coping, we help you choose the right system and set it up around how you already work, most often ERPNext, the open-source ERP for accounting, stock, and sales.",
-    "link": "How we run an ERP project",
   },
   "proof": {
     "heading": "Recent work",

@@ -9,6 +9,7 @@ import { HeroArt } from "../HeroArt";
 import { CtaArt } from "../CtaArt";
 import { CaseStudyCard } from "../CaseStudyCard";
 import { HomeProof } from "../HomeProof";
+import { MarketLinks } from "../MarketLinks";
 import { ArrowLink } from "../ui/arrow-link";
 import { ImageRevealList } from "../ui/image-reveal-list";
 import { ProgressiveBlur } from "../ui/progressive-blur";
@@ -16,7 +17,8 @@ import { ScrollRevealText, StickyStack } from "../ui/lazy-scroll-motion";
 import { StaggerText } from "../ui/stagger-text";
 import { StatsCounter } from "../ui/stats-counter";
 import { homeCopy, portfolioCopy } from "../../content/pages";
-import { getArticles } from "../../content/articles";
+import { getListedArticles } from "../../content/articles";
+import { getLiveMarketPages } from "../../content/markets";
 import { getServices } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { coverForService, getProjects } from "../../lib/projects";
@@ -46,7 +48,7 @@ export function HomePage({ locale }: { locale: Locale }) {
   const headline = COPY.hero.headline.split(" ").map((w) => ({ w, em: em.has(w) }));
 
   // The newest guides, so the home page links into the guide library.
-  const guides = [...getArticles(locale)]
+  const guides = getListedArticles(locale)
     .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date))
     .slice(0, 4);
 
@@ -147,6 +149,7 @@ export function HomePage({ locale }: { locale: Locale }) {
               </div>
             ))}
           </div>
+          <MarketLinks locale={locale} pages={getLiveMarketPages()} className="mt-16 border-t border-line pt-8" />
         </div>
       </section>
 
@@ -165,12 +168,6 @@ export function HomePage({ locale }: { locale: Locale }) {
           />
           <p className="mx-auto mt-8 max-w-[52ch] text-base leading-relaxed text-white/75 md:text-lg">
             {ui.statement.sub}
-          </p>
-          <p className="mx-auto mt-12 max-w-[60ch] border-t border-white/10 pt-8 text-sm leading-relaxed text-white/70 md:text-base">
-            <span className="font-medium text-brand-light">{COPY.erpNote.lead}</span> {COPY.erpNote.body}{" "}
-            <ArrowLink href={href("/services/erp-implementation")} className="text-white">
-              {COPY.erpNote.link}
-            </ArrowLink>
           </p>
         </div>
       </section>

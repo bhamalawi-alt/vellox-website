@@ -1,42 +1,32 @@
 # Vellox Studio
 
-> Vellox Studio is a design and engineering studio for companies in Oman and Libya, and across the rest of the Gulf, including Saudi Arabia and the United Arab Emirates. One team covers brand strategy, brand identity and logo design, website design and development, eCommerce stores, mobile and web apps, UI/UX design, product photography, and ERP consulting and implementation, delivered on ERPNext. The site is bilingual: English at the root and Arabic under /ar.
+> Vellox Studio is a brand and web studio for companies in Libya and the Gulf, including Saudi Arabia, the United Arab Emirates and Oman. One team covers brand strategy, brand identity and logo design, website design and development, and Shopify and custom online stores, together with UI/UX design, mobile and web apps, and product photography. The site is bilingual: English at the root and Arabic under /ar.
 
 Contact: info@velloxstudio.com · WhatsApp +20 105 521 2405 · https://www.velloxstudio.com/contact
 
-Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, Tone of voice, Brand audit, Brand identity design, Logo design, Visual identity, Rebranding, Packaging design, Brand guidelines, UI/UX design, User experience design, Mobile app design, UX research, Wireframing and prototyping, Design systems, Website design, Website development, Bilingual Arabic-English websites, Web applications, SaaS platforms, Website maintenance, eCommerce website development, Shopify stores, Custom online stores, Conversion rate optimization, B2B portals, Multi-vendor marketplaces, Mobile app development, iOS and Android apps, Web app development, Internal business tools, Booking systems, Learning platforms (LMS), ERP consulting, ERP implementation, ERP system selection, ERPNext implementation, ERPNext customization, ERP system, ERPNext in Arabic, ZATCA e-invoicing, Data migration, Frappe Cloud hosting, ERPNext training and support, Product photography, Brand photography, Lifestyle photography, eCommerce photography.
+Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, Tone of voice, Brand audit, Brand identity design, Logo design, Visual identity, Rebranding, Packaging design, Brand guidelines, UI/UX design, User experience design, Mobile app design, UX research, Wireframing and prototyping, Design systems, Website design, Website development, Bilingual Arabic-English websites, Web applications, SaaS platforms, Website maintenance, eCommerce website development, Shopify stores, Custom online stores, Conversion rate optimization, B2B portals, Multi-vendor marketplaces, Mobile app development, iOS and Android apps, Web app development, Internal business tools, Booking systems, Learning platforms (LMS), Product photography, Brand photography, Lifestyle photography, eCommerce photography.
 
 ## Services
 
-- [Brand Strategy & Positioning](https://www.velloxstudio.com/services/brand-strategy): positioning, naming, messaging and tone of voice, typically 4–6 weeks.
-- [Brand Identity & Logo Design](https://www.velloxstudio.com/services/brand-identity): logo, colour, typography, packaging and a brand book, typically 6–10 weeks.
-- [UI/UX Design](https://www.velloxstudio.com/services/user-experience-design): research, wireframes, prototypes and interface design in Arabic and English, 4–12 weeks.
+- [Brand Strategy & Positioning](https://www.velloxstudio.com/services/brand-strategy): positioning, naming, messaging and tone of voice.
+- [Brand Identity & Logo Design](https://www.velloxstudio.com/services/brand-identity): logo, colour, typography, packaging and a brand book.
+- [UI/UX Design](https://www.velloxstudio.com/services/user-experience-design): research, wireframes, prototypes and interface design in Arabic and English.
 - [Website Design & Development](https://www.velloxstudio.com/services/web-development): fast bilingual websites built for search, with a CMS the client's team can edit.
 - [eCommerce Website Development](https://www.velloxstudio.com/services/ecommerce): Shopify or custom online stores, with regional payment providers.
 - [Mobile & Web App Development](https://www.velloxstudio.com/services/web-mobile-applications): iOS, Android and web apps, from UX to App Store and Google Play launch.
-- [ERP Consulting & Implementation](https://www.velloxstudio.com/services/erp-implementation): we map how a company works, recommend the system that fits and implement ERPNext, in Arabic, English or both, typically 6–16 weeks.
 - [Product & Brand Photography](https://www.velloxstudio.com/services/visual-content): product, lifestyle and eCommerce photography.
 
 ## Guides
 
-- [What is an ERP system?](https://www.velloxstudio.com/insights/what-is-an-erp-system)
 - [How much does a website cost?](https://www.velloxstudio.com/insights/how-much-does-a-website-cost)
-- [ERPNext in Arabic](https://www.velloxstudio.com/insights/erpnext-in-arabic)
 - [How to choose a web design company](https://www.velloxstudio.com/insights/how-to-choose-a-web-design-company)
-- [ERPNext and ZATCA e-invoicing in Saudi Arabia](https://www.velloxstudio.com/insights/erpnext-zatca-e-invoicing)
-- [How much does ERPNext cost?](https://www.velloxstudio.com/insights/erpnext-cost)
-- [ERPNext vs Odoo: which ERP fits Saudi and Gulf companies?](https://www.velloxstudio.com/insights/erpnext-vs-odoo)
-- [ERPNext & UAE E-Invoicing: Compliance Guide](https://www.velloxstudio.com/insights/erpnext-uae-e-invoicing)
-- [ERPNext & Oman Fawtara E-Invoicing: Compliance Guide](https://www.velloxstudio.com/insights/erpnext-oman-e-invoicing)
 - [Starting an Online Store in Oman & Libya: What You Need](https://www.velloxstudio.com/insights/online-store-oman-libya)
-- [ERPNext in Oman: Implementation, Customisation & Support](https://www.velloxstudio.com/insights/erpnext-oman)
-- [ERPNext in Saudi Arabia: Implementation, Cost & Support](https://www.velloxstudio.com/insights/erpnext-saudi-arabia)
 - [How much does a brand identity cost in Oman and Libya?](https://www.velloxstudio.com/insights/brand-identity-cost-oman-libya)
 - [How much does a mobile app cost in Oman and Libya?](https://www.velloxstudio.com/insights/app-development-cost-oman-libya)
 
 ## Work
 
-- [Portfolio](https://www.velloxstudio.com/portfolio): selected brand, web and product projects, including AMANK, a brand identity for a medical services and logistics company, ORYX, a brand identity for an ERP software platform, and CROWD RACING, a brand identity for a motorsport brand.
+- [Portfolio](https://www.velloxstudio.com/portfolio): selected brand, web and product projects, including AMANK, a brand identity for a medical services and logistics company, ORYX, a brand identity for a software platform, and CROWD RACING, a brand identity for a motorsport brand.
 
 ## Arabic
 
@@ -45,7 +35,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [مقالات](https://www.velloxstudio.com/ar/insights)
 - [الأعمال](https://www.velloxstudio.com/ar/portfolio)
 
-التخصصات: استراتيجية العلامة التجارية، تحديد موقع العلامة، تسمية العلامة التجارية، رسائل العلامة، نبرة الصوت، تدقيق العلامة التجارية، تصميم الهوية البصرية، تصميم الشعار، الهوية البصرية، إعادة بناء الهوية، تصميم التغليف، دليل الهوية البصرية، تصميم واجهات وتجربة المستخدم، تصميم تجربة المستخدم، تصميم تطبيقات الجوال، بحث تجربة المستخدم، النماذج الأولية، أنظمة التصميم، تصميم المواقع الإلكترونية، تطوير المواقع الإلكترونية، مواقع ثنائية اللغة عربي وإنجليزي، تطبيقات الويب، منصات SaaS، صيانة المواقع، تصميم المتاجر الإلكترونية، متاجر Shopify، متاجر إلكترونية مخصصة، تحسين معدل التحويل، بوابات الشركات، منصات متعددة البائعين، برمجة تطبيقات الجوال، تطبيقات iOS وAndroid، تطوير تطبيقات الويب، الأدوات الداخلية للشركات، أنظمة الحجز، منصات التعليم الإلكتروني، استشارات ERP، تنفيذ أنظمة ERP، اختيار نظام ERP، تنفيذ نظام ERPNext، تخصيص ERPNext، نظام ERP، ERPNext بالعربي، الفوترة الإلكترونية (فاتورة)، نقل البيانات، استضافة Frappe Cloud، تدريب ودعم ERPNext، تصوير المنتجات، تصوير العلامات التجارية، تصوير أسلوب الحياة، تصوير المتاجر الإلكترونية.
+التخصصات: استراتيجية العلامة التجارية، تحديد موقع العلامة، تسمية العلامة التجارية، رسائل العلامة، نبرة الصوت، تدقيق العلامة التجارية، تصميم الهوية البصرية، تصميم الشعار، الهوية البصرية، إعادة بناء الهوية، تصميم التغليف، دليل الهوية البصرية، تصميم واجهات وتجربة المستخدم، تصميم تجربة المستخدم، تصميم تطبيقات الجوال، بحث تجربة المستخدم، النماذج الأولية، أنظمة التصميم، تصميم المواقع الإلكترونية، تطوير المواقع الإلكترونية، مواقع ثنائية اللغة عربي وإنجليزي، تطبيقات الويب، منصات SaaS، صيانة المواقع، تصميم المتاجر الإلكترونية، متاجر Shopify، متاجر إلكترونية مخصصة، تحسين معدل التحويل، بوابات الشركات، منصات متعددة البائعين، برمجة تطبيقات الجوال، تطبيقات iOS وAndroid، تطوير تطبيقات الويب، الأدوات الداخلية للشركات، أنظمة الحجز، منصات التعليم الإلكتروني، تصوير المنتجات، تصوير العلامات التجارية، تصوير أسلوب الحياة، تصوير المتاجر الإلكترونية.
 
 ### الخدمات بالعربية
 
@@ -55,22 +45,12 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [تطوير المواقع](https://www.velloxstudio.com/ar/services/web-development)
 - [المتاجر الإلكترونية](https://www.velloxstudio.com/ar/services/ecommerce)
 - [تطبيقات الويب والجوال](https://www.velloxstudio.com/ar/services/web-mobile-applications)
-- [استشارات وتنفيذ أنظمة ERP](https://www.velloxstudio.com/ar/services/erp-implementation)
 - [المحتوى البصري](https://www.velloxstudio.com/ar/services/visual-content)
 
 ### الأدلة بالعربية
 
-- [ما هو نظام ERP؟ دليل مبسّط للشركات النامية](https://www.velloxstudio.com/ar/insights/what-is-an-erp-system)
 - [كم تكلفة تصميم موقع إلكتروني؟](https://www.velloxstudio.com/ar/insights/how-much-does-a-website-cost)
-- [ERPNext بالعربي: هل يناسب الشركات في ليبيا والخليج؟](https://www.velloxstudio.com/ar/insights/erpnext-in-arabic)
 - [كيف تختار شركة تصميم مواقع](https://www.velloxstudio.com/ar/insights/how-to-choose-a-web-design-company)
-- [الفوترة الإلكترونية مع ERPNext: الربط مع هيئة الزكاة (فاتورة)](https://www.velloxstudio.com/ar/insights/erpnext-zatca-e-invoicing)
-- [كم تكلفة نظام ERPNext؟](https://www.velloxstudio.com/ar/insights/erpnext-cost)
-- [مقارنة ERPNext و Odoo: أيهما أنسب للسعودية والخليج؟](https://www.velloxstudio.com/ar/insights/erpnext-vs-odoo)
-- [ERPNext والفوترة الإلكترونية في الإمارات: ما يلزم تجهيزه؟](https://www.velloxstudio.com/ar/insights/erpnext-uae-e-invoicing)
-- [ERPNext في عُمان: التنفيذ والتخصيص والدعم](https://www.velloxstudio.com/ar/insights/erpnext-oman)
-- [ERPNext في السعودية: التنفيذ والتكلفة والدعم](https://www.velloxstudio.com/ar/insights/erpnext-saudi-arabia)
-- [ERPNext والفوترة الإلكترونية في عُمان «فوترة»: كيف تستعد؟](https://www.velloxstudio.com/ar/insights/erpnext-oman-e-invoicing)
 - [فتح متجر إلكتروني في عُمان وليبيا: الدفع والترخيص والتوصيل](https://www.velloxstudio.com/ar/insights/online-store-oman-libya)
 - [كم تكلفة تصميم هوية بصرية في عُمان وليبيا؟](https://www.velloxstudio.com/ar/insights/brand-identity-cost-oman-libya)
 - [كم تكلفة برمجة تطبيق جوال في عُمان وليبيا؟](https://www.velloxstudio.com/ar/insights/app-development-cost-oman-libya)

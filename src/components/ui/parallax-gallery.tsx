@@ -15,7 +15,7 @@ import {
 import { MotionFeatures } from "../MotionFeatures";
 
 import { BrandMark } from "../BrandLogo";
-import { imageSources } from "../../lib/project-images";
+import { imageSize, imageSources } from "../../lib/project-images";
 
 // An image without src renders as a branded placeholder tile.
 export type GalleryImage = { src?: string; alt: string };
@@ -50,6 +50,7 @@ function Column({
               alt={image.alt}
               loading="lazy"
               decoding="async"
+              {...imageSize(image.src, { width: 1200, height: 800 })}
               className="h-full w-full object-cover"
             />
           ) : (

@@ -8,8 +8,8 @@ import { ANALYTICS_ENABLED } from "../lib/analytics";
 import { BASE } from "../lib/seo";
 import type { Locale } from "../lib/i18n";
 import { EMAIL, getSite, WHATSAPP } from "../content/site";
-import { getServices } from "../content/services";
-import { getKeywords } from "../content/keywords";
+import { getListedServices } from "../content/services";
+import { getListedKeywords } from "../content/keywords";
 import { getUi } from "../content/ui";
 
 // Everything inside <html> that both root layouts share: the organisation
@@ -34,7 +34,7 @@ function orgJsonLd(locale: Locale) {
         // What the studio is expert in, for search engines and AI assistants.
         // The service names first, then the specialties behind each one.
         knowsAbout: [
-          ...new Set([...getServices(locale).map((s) => s.heading), ...getKeywords(locale), "ERPNext", "Frappe"]),
+          ...new Set([...getListedServices(locale).map((s) => s.heading), ...getListedKeywords(locale)]),
         ],
         // The markets the studio targets, as schema.org countries.
         areaServed: ["Libya", "Saudi Arabia", "United Arab Emirates", "Oman", "Qatar", "Kuwait", "Bahrain", "Europe"].map(

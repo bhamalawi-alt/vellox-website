@@ -67,6 +67,22 @@ collections:
         widget: string
         i18n: true
         required: [en]
+      - label: Search title
+        name: metaTitle
+        widget: string
+        i18n: true
+        required: false
+        hint: Optional. The title shown in Google results, 60 characters or fewer. Leave empty to build it from the first service and the industry.
+      - label: Last updated
+        name: updated
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        i18n: duplicate
+        required: false
+        default: ""
+        hint: Set this to today when you change the project's text or images. Search engines read it from the sitemap.
       - label: Published
         name: published
         widget: boolean

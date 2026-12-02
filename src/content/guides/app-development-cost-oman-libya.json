@@ -32,7 +32,7 @@
           "Features: every screen, user role and action has to be designed, built and tested",
           "The backend: the server, database and admin panel your team uses to manage content, orders and users",
           "Payments: connecting a gateway, handling failed payments and refunds, and passing the gateway's review",
-          "Integrations: links to your accounting, stock or [ERP system](/services/erp-implementation), maps, SMS or WhatsApp",
+          "Integrations: links to your accounting, stock or ERP system, maps, SMS or WhatsApp",
           "Arabic and English: right-to-left layouts have to be designed and tested, not just translated",
           "Design: a custom design costs more than a ready-made kit, and usually performs better"
         ]
@@ -131,7 +131,7 @@
           "الميزات: كل شاشة وكل نوع مستخدم وكل إجراء يحتاج تصميمًا وبرمجة واختبارًا",
           "الخادم: الخادم وقاعدة البيانات ولوحة التحكم التي يدير بها فريقك المحتوى والطلبات والمستخدمين",
           "المدفوعات: ربط بوابة الدفع، والتعامل مع العمليات الفاشلة والمبالغ المستردة، واجتياز مراجعة البوابة",
-          "الربط مع الأنظمة: المحاسبة أو المخزون أو [نظام ERP](/services/erp-implementation)، والخرائط، والرسائل النصية أو واتساب",
+          "الربط مع الأنظمة: المحاسبة أو المخزون أو نظام ERP، والخرائط، والرسائل النصية أو واتساب",
           "العربية والإنجليزية: الواجهات من اليمين إلى اليسار تحتاج تصميمًا واختبارًا، لا ترجمة فقط",
           "التصميم: التصميم الخاص أغلى من الواجهات الجاهزة، وأداؤه أفضل عادةً"
         ]

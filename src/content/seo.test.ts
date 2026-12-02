@@ -1,9 +1,12 @@
 import { describe, expect, it } from "bun:test";
-import { getServices } from "./services";
-import { aboutCopy, contactCopy, homeCopy, portfolioCopy, servicesIndexCopy } from "./pages";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { getListedServices, getServices, isListedService } from "./services";
+import { aboutCopy, contactCopy, homeCopy, insightsCopy, portfolioCopy, servicesIndexCopy } from "./pages";
+import { getSite } from "./site";
 import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
-import { articleLinks, getArticle, getArticles, getArticlesForService, getRelatedArticles } from "./articles";
+import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
 
 // Search-result limits: Google cuts titles after about 60 characters and
@@ -48,6 +51,59 @@ for (const locale of ["en", "ar"] as const) {
     }
   });
 }
+
+// The studio's own top-level pages, the footer and the home page name only the
+// services it promotes: brand, websites and stores.
+describe("studio pages name only the promoted services", () => {
+  const RETIRED = /ERP|Frappe|Odoo/;
+  for (const locale of ["en", "ar"] as const) {
+    it(`${locale}: titles and descriptions of home, services, about and insights`, () => {
+      const texts = [
+        homeCopy(locale).metaTitle,
+        homeCopy(locale).hero.metaDescription,
+        servicesIndexCopy(locale).metaTitle,
+        servicesIndexCopy(locale).metaDescription,
+        aboutCopy(locale).metaTitle,
+        aboutCopy(locale).metaDescription,
+        insightsCopy(locale).metaTitle,
+        insightsCopy(locale).lede,
+      ];
+      for (const text of texts) expect(text).not.toMatch(RETIRED);
+      for (const title of [texts[0], texts[2], texts[4], texts[6]]) expect(title.length).toBeLessThanOrEqual(TITLE_MAX);
+    });
+    it(`${locale}: home page copy and footer`, () => {
+      expect(JSON.stringify(homeCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
+      expect(JSON.stringify(getSite(locale).FOOTER_COLUMNS)).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
+    });
+  }
+});
+
+// public/llms.txt is the summary AI assistants read. It lists only pages that
+// are indexable, and none of the services the studio no longer promotes.
+describe("llms.txt", () => {
+  const text = readFileSync(join(process.cwd(), "public", "llms.txt"), "utf8");
+  const paths = [...text.matchAll(/\]\(https:\/\/www\.velloxstudio\.com(\/[^)\s]*)?\)/g)].map((m) => m[1] ?? "/");
+  const strip = (p: string) => p.replace(/^\/ar(?=\/|$)/, "") || "/";
+  it("opens with brand, websites and stores, and names no retired service", () => {
+    expect(text).not.toMatch(/ERP|Frappe|Odoo|ZATCA/);
+    expect(text.split("\n")[2]).toMatch(/^> Vellox Studio is a brand and web studio/);
+    expect(text.split("\n")[2]).toMatch(/Shopify/);
+  });
+  it("links only to listed services and listed guides", () => {
+    const services = new Set(getListedServices("en").map((s) => `/services/${s.slug}`));
+    const guides = new Set(getListedArticles("en").map((a) => `/insights/${a.slug}`));
+    const linked = paths.map(strip);
+    for (const p of linked.filter((x) => x.startsWith("/services/"))) expect(services.has(p), p).toBe(true);
+    for (const p of linked.filter((x) => x.startsWith("/insights/"))) expect(guides.has(p), p).toBe(true);
+    // Every listed service and guide is there, in both languages.
+    for (const prefix of ["", "/ar"]) {
+      for (const p of [...services, ...guides]) expect(paths, `${prefix}${p}`).toContain(`${prefix}${p}`);
+    }
+  });
+  it("states no service duration in weeks", () => {
+    expect(text).not.toMatch(/\d\s*[–-]\s*\d+ weeks|أسابيع|أسبوع/);
+  });
+});
 
 describe("service FAQs", () => {
   for (const service of getServices("en")) {
@@ -211,6 +267,19 @@ describe("insights articles", () => {
     it("links to the same pages in both languages", () => {
       for (const article of getArticles("en")) {
         expect(articleLinks(getArticle("ar", article.slug)!).sort()).toEqual(articleLinks(article).sort());
+      }
+    });
+    it("never links from a listed guide to an unlisted guide or service", () => {
+      const unlisted = new Set([
+        ...getArticles("en").filter((a) => !isListedArticle(a)).map((a) => `/insights/${a.slug}`),
+        ...getServices("en").filter((s) => !isListedService(s.slug)).map((s) => `/services/${s.slug}`),
+      ]);
+      expect(unlisted.size).toBeGreaterThan(1);
+      for (const locale of ["en", "ar"] as const) {
+        for (const article of getListedArticles(locale)) {
+          for (const href of articleLinks(article)) expect(unlisted.has(href), `${locale} ${article.slug} → ${href}`).toBe(false);
+          for (const other of getRelatedArticles(locale, article.slug)) expect(isListedArticle(other)).toBe(true);
+        }
       }
     });
     it("leaves no link markup in the plain-text fields", () => {

@@ -11,6 +11,15 @@ export function isMeasurementId(id: string): boolean {
 
 export const ANALYTICS_ENABLED = isMeasurementId(GA_MEASUREMENT_ID);
 
+// The tag and its consent banner run only on the live site. A local build
+// (localhost), a preview deployment (*.workers.dev, *.pages.dev) or any copy
+// of the pages on another host loads nothing and sends nothing to GA4.
+export const ANALYTICS_HOSTS: readonly string[] = ["www.velloxstudio.com", "velloxstudio.com"];
+
+export function isAnalyticsHost(hostname: string): boolean {
+  return ANALYTICS_HOSTS.includes(hostname.toLowerCase());
+}
+
 export type Consent = "granted" | "denied";
 
 export const CONSENT_KEY = "vellox-analytics-consent";
@@ -34,12 +43,14 @@ export function gtagInitScript(id: string): string {
 }
 
 // Leads, reported to GA4 as events and marked as key events in GA4 Admin:
-// generate_lead (contact form sent), whatsapp_click, email_click.
+// generate_lead (contact form sent), whatsapp_click, email_click,
+// book_call_click (the booking page link).
 type EventParams = Record<string, string>;
 
 export function leadEventFor(href: string): { name: string; params: EventParams } | null {
   if (href.startsWith("https://wa.me/")) return { name: "whatsapp_click", params: { method: "whatsapp" } };
   if (href.startsWith("mailto:")) return { name: "email_click", params: { method: "email" } };
+  if (href.startsWith("https://cal.com/")) return { name: "book_call_click", params: { method: "booking_page" } };
   return null;
 }
 

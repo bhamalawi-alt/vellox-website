@@ -2,21 +2,31 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
-import { RichText } from "./ArticlePage";
+import { formatDate, RichText } from "./ArticlePage";
 import { Accordion } from "../ui/accordion";
 import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
 import { getFaq } from "../../content/faq";
+import { getMarketPagesFor } from "../../content/markets";
 import { serviceCopy } from "../../content/pages";
-import { getFrappeBadge, getServices, SERVICES } from "../../content/services";
+import { getFrappeBadge, getServices, isListedService, SERVICES } from "../../content/services";
 import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { BASE, pageMeta } from "../../lib/seo";
+import { BookCallLink } from "../BookCallLink";
+import { MarketLinks } from "../MarketLinks";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
 const RELATED_COUNT = 3;
+
+// The four markets, in the order the studio names them. The Organization
+// markup lists more places; a service is offered in these.
+const AREA_SERVED = ["Libya", "Saudi Arabia", "United Arab Emirates", "Oman"].map((name) => ({
+  "@type": "Country",
+  name,
+}));
 
 export function serviceParams() {
   return SERVICES.map((service) => ({ slug: service.slug }));
@@ -30,6 +40,7 @@ export function serviceMetadata(locale: Locale, slug: string): Metadata {
     description: service.metaDescription,
     path: `/services/${service.slug}`,
     locale,
+    noindex: !isListedService(service.slug),
   });
 }
 
@@ -44,11 +55,10 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
   const glyph = arrow(locale);
   const copy = serviceCopy(locale, slug);
   const isErp = slug === "erp-implementation";
+  // The next services in order, wrapping round; unlisted ones are skipped.
   const at = services.indexOf(service);
-  const related = Array.from(
-    { length: RELATED_COUNT },
-    (_, i) => services[(at + 1 + i) % services.length],
-  );
+  const others = [...services.slice(at + 1), ...services.slice(0, at)].filter((s) => isListedService(s.slug));
+  const related = others.slice(0, RELATED_COUNT);
   const url = BASE + href(`/services/${service.slug}`);
   const faq = getFaq(locale, slug);
   const guides = getArticlesForService(locale, slug);
@@ -63,6 +73,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
         inLanguage: locale,
         serviceType: service.title,
         provider: { "@id": `${BASE}/#organization` },
+        areaServed: AREA_SERVED,
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: service.title,
@@ -72,6 +83,20 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
           })),
         },
       },
+      // The page itself, with the date shown under the intro.
+      ...(service.updated
+        ? [
+            {
+              "@type": "WebPage",
+              "@id": `${url}#webpage`,
+              url,
+              name: service.heading,
+              inLanguage: locale,
+              isPartOf: { "@id": `${BASE}${locale === "ar" ? "/ar" : "/"}#website` },
+              dateModified: service.updated,
+            },
+          ]
+        : []),
       ...(faq.length
         ? [
             {
@@ -139,6 +164,13 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
                 <RichText text={paragraph} locale={locale} />
               </p>
             ))}
+            <MarketLinks locale={locale} pages={getMarketPagesFor({ service: slug })} className="border-t border-line pt-6" />
+            {/* The same day as dateModified in the structured data above. */}
+            {service.updated ? (
+              <p className="font-mono text-xs uppercase tracking-[0.14em] text-muted">
+                <time dateTime={service.updated}>{ui.lastUpdated(formatDate(locale, service.updated))}</time>
+              </p>
+            ) : null}
           </div>
           {service.timeline ? (
             <aside className="md:col-span-4">
@@ -274,6 +306,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
             <Link href={href("/contact")} className={primaryCtaSoft}>
               {site.CTA_ITEM.label} <span aria-hidden="true">{glyph}</span>
             </Link>
+            <BookCallLink locale={locale} />
             <ArrowLink href={href("/services")} className={quietLink}>
               {ui.allServices}
             </ArrowLink>

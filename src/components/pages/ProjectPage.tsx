@@ -4,10 +4,11 @@ import { notFound } from "next/navigation";
 import { BrandMark } from "../BrandLogo";
 import { PageHero } from "../PageHero";
 import { ArrowLink } from "../ui/arrow-link";
+import { getServices, isListedService } from "../../content/services";
 import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
-import { englishAttrs, getProject, getProjects, paragraphs } from "../../lib/projects";
+import { englishAttrs, getProject, getProjects, paragraphs, projectShareImage, serviceForProject, SHARE_IMAGE } from "../../lib/projects";
 import { imageSize, imageSources } from "../../lib/project-images";
 import { BASE, fitDescription, pageMeta, projectTitle } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
@@ -36,11 +37,15 @@ export function projectMetadata(locale: Locale, slug: string): Metadata {
     path: `/portfolio/${project.slug}`,
     locale,
   });
-  if (project.cover) {
+  // A JPEG at the size share previews expect, never the WebP cover. Without
+  // one the page keeps the site's default share image from pageMeta.
+  const share = projectShareImage(project.slug);
+  if (share) {
     meta.openGraph = {
       ...meta.openGraph,
-      images: [{ url: project.cover, alt: project.coverAlt || project.title }],
+      images: [{ url: share, ...SHARE_IMAGE, alt: project.coverAlt || project.title }],
     };
+    meta.twitter = { ...meta.twitter, images: [share] };
   }
   return meta;
 }
@@ -59,6 +64,9 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
     { term: ui.details.location, value: project.location, attrs: englishAttrs(project, "location") },
     { term: ui.details.year, value: project.year, attrs: {} },
   ].filter((d) => d.value);
+  // The service this project is a sample of, linked from the details.
+  const serviceSlug = serviceForProject(project, isListedService);
+  const service = getServices(locale).find((s) => s.slug === serviceSlug);
   const url = BASE + href(`/portfolio/${project.slug}`);
   const graph = {
     "@context": "https://schema.org",
@@ -139,6 +147,16 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
                   <dd {...d.attrs} className="mt-1 text-sm">{d.value}</dd>
                 </div>
               ))}
+              {service ? (
+                <div>
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/60">{ui.servicesDelivered}</dt>
+                  <dd className="mt-1 text-sm">
+                    <ArrowLink href={href(`/services/${service.slug}`)} className="text-white">
+                      {service.title}
+                    </ArrowLink>
+                  </dd>
+                </div>
+              ) : null}
               {project.liveUrl ? (
                 <div>
                   <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/60">{ui.live}</dt>

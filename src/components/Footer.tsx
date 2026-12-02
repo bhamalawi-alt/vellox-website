@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { getLiveMarketPages } from "../content/markets";
 import { getSite } from "../content/site";
 import { getUi } from "../content/ui";
 import { localePath, type Locale } from "../lib/i18n";
 import { BrandLockup, BrandMark } from "./BrandLogo";
 import { LanguageSwitch } from "./LanguageSwitch";
+import { MarketLinks } from "./MarketLinks";
 import { ArrowLink } from "./ui/arrow-link";
 import { CookieSettingsButton } from "./AnalyticsConsent";
 import { ANALYTICS_ENABLED } from "../lib/analytics";
@@ -68,6 +70,8 @@ export default function Footer({ locale }: { locale: Locale }) {
             </ul>
           </nav>
         </div>
+
+        <MarketLinks locale={locale} pages={getLiveMarketPages()} dark className="border-b border-white/10 py-6" />
 
         <div className="flex flex-col gap-4 py-8 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
           <p>{site.COPYRIGHT}</p>

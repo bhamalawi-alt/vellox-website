@@ -42,7 +42,6 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
       { label: "Web Development", href: "/services/web-development" },
       { label: "eCommerce", href: "/services/ecommerce" },
       { label: "Web and Mobile Apps", href: "/services/web-mobile-applications" },
-      { label: "ERP Consulting & Implementation", href: "/services/erp-implementation" },
     ],
   },
   {
@@ -77,6 +76,9 @@ export const WHATSAPP = {
 /** wa.me link that opens a chat with the studio, optionally with a drafted message. */
 export const whatsappHref = (message?: string) =>
   `https://wa.me/${WHATSAPP.number}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
+
+// The owner's booking page: a 20-minute intro call on Google Meet.
+export const BOOKING_URL = "https://cal.com/velloxstudio/intro-call";
 
 // Evaluated at build time, so the year stays current on every deploy.
 export const COPYRIGHT = `© ${new Date().getFullYear()} Vellox Studio. All rights reserved.`;

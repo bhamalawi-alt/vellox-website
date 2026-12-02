@@ -13,6 +13,9 @@ export function pageMeta(o: {
   description: string;
   path: string;
   locale: Locale;
+  /** Keep the page out of search results while leaving it reachable. Crawlers
+   *  must still be able to fetch it to read the tag: no robots.txt block. */
+  noindex?: boolean;
 }): Metadata {
   const url = BASE + localePath(o.locale, o.path);
   const en = BASE + o.path;
@@ -24,7 +27,11 @@ export function pageMeta(o: {
       canonical: url,
       ...(ARABIC_LIVE ? { languages: { en, ar, "x-default": en } } : {}),
     },
-    ...(o.locale === "ar" && !ARABIC_LIVE ? { robots: { index: false, follow: false } } : {}),
+    ...(o.locale === "ar" && !ARABIC_LIVE
+      ? { robots: { index: false, follow: false } }
+      : o.noindex
+        ? { robots: { index: false, follow: true } }
+        : {}),
     openGraph: {
       title: o.title,
       description: o.description,
@@ -56,13 +63,15 @@ const TITLE_MAX = 60;
  * A project page title that says what the work was and for which sector, e.g.
  * "CROWD RACING: Brand Identity, Motorsport — Vellox Studio". The sector is
  * dropped when the title would be cut off, and a project with no tags keeps
- * the plain portfolio title.
+ * the plain portfolio title. A project with its own search title (set in the
+ * CMS) uses that instead.
  */
 export function projectTitle(
   locale: Locale,
-  project: { title: string; tags: string[]; industry: string },
+  project: { title: string; tags: string[]; industry: string; metaTitle?: string },
   fallbackSuffix: string,
 ): string {
+  if (project.metaTitle) return project.metaTitle;
   const [tag] = project.tags;
   if (!tag) return `${project.title} — ${fallbackSuffix}`;
   const comma = locale === "ar" ? "، " : ", ";

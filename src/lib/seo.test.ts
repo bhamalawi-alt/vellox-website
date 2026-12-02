@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import { fitDescription, hubGraph, projectTitle } from "./seo";
+import { fitDescription, hubGraph, pageMeta, projectTitle } from "./seo";
 
 describe("fitDescription", () => {
   it("keeps the full text when it fits the search snippet", () => {
@@ -20,6 +20,19 @@ describe("fitDescription", () => {
   });
 });
 
+describe("pageMeta", () => {
+  const base = { title: "T", description: "D", path: "/services/x", locale: "en" as const };
+  it("leaves pages indexable by default", () => {
+    expect(pageMeta(base).robots).toBeUndefined();
+  });
+  it("marks a page noindex, follow when asked, and keeps its canonical and hreflang", () => {
+    const meta = pageMeta({ ...base, noindex: true });
+    expect(meta.robots).toEqual({ index: false, follow: true });
+    expect(meta.alternates?.canonical).toBe("https://www.velloxstudio.com/services/x");
+    expect(Object.keys(meta.alternates?.languages ?? {})).toEqual(["en", "ar", "x-default"]);
+  });
+});
+
 describe("projectTitle", () => {
   it("names the service and the sector when they fit a search result", () => {
     expect(projectTitle("en", { title: "CROWD RACING", tags: ["Brand Identity", "Logo Design"], industry: "Motorsport" }, "Vellox Studio Portfolio")).toBe(
@@ -32,6 +45,15 @@ describe("projectTitle", () => {
   });
   it("falls back to the plain portfolio title when there is no tag", () => {
     expect(projectTitle("en", { title: "X", tags: [], industry: "" }, "Vellox Studio Portfolio")).toBe("X — Vellox Studio Portfolio");
+  });
+  it("uses the project's own search title when it has one", () => {
+    const title = projectTitle(
+      "en",
+      { title: "ORYX", tags: ["Brand Identity"], industry: "Software", metaTitle: "ORYX: Brand Identity for a Software Platform — Vellox Studio" },
+      "Vellox Studio Portfolio",
+    );
+    expect(title).toBe("ORYX: Brand Identity for a Software Platform — Vellox Studio");
+    expect(title.length).toBeLessThanOrEqual(60);
   });
   it("uses the Arabic comma in Arabic", () => {
     expect(projectTitle("ar", { title: "أوريكس", tags: ["الهوية البصرية"], industry: "برمجيات" }, "أعمال Vellox Studio")).toBe(

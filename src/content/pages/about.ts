@@ -1,6 +1,6 @@
 export const COPY = {
-  "metaTitle": "About Vellox Studio — Brand, Web & ERPNext Studio",
-  "metaDescription": "Vellox Studio pairs strategy, design and engineering to help companies in Libya, the Gulf and Oman build brands, websites, apps and ERPNext systems.",
+  "metaTitle": "About Vellox Studio — Brand & Web Studio, Libya & the Gulf",
+  "metaDescription": "Vellox Studio pairs strategy, design and engineering to help companies in Libya, the Gulf and Oman build brands, websites and apps.",
   "eyebrow": "About Vellox Studio",
   "headline": "We pair the discipline of a strategy consultancy with the craft of a design studio.",
   "lede": "Working with companies across Libya, the Gulf and Oman, Vellox helps founders and growing companies build brands, products, and the systems that scale them.",

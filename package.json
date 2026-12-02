@@ -11,7 +11,8 @@
     "verify": "bun scripts/verify.mjs",
     "deploy": "bun x wrangler deploy",
     "indexnow": "bun scripts/indexnow.mjs",
-    "icons": "bun scripts/generate-og.mjs"
+    "icons": "bun scripts/generate-og.mjs",
+    "share-images": "bun scripts/project-share-images.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "../PageHero";
-import { getArticles } from "../../content/articles";
+import { getListedArticles } from "../../content/articles";
 import { insightsCopy } from "../../content/pages";
 import { getUi } from "../../content/ui";
 import Link from "next/link";
@@ -16,7 +16,7 @@ export function insightsMetadata(locale: Locale): Metadata {
 export function InsightsPage({ locale }: { locale: Locale }) {
   const COPY = insightsCopy(locale);
   const ui = getUi(locale);
-  const articles = getArticles(locale);
+  const articles = getListedArticles(locale);
   return (
     <>
       <HubSchema locale={locale} path="/insights" type="CollectionPage" />

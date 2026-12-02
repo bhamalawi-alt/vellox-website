@@ -22,6 +22,11 @@ export type Project = {
    *  mark those spans lang="en" dir="ltr" and show the English-only note. */
   fallbackFields: FallbackField[];
   title: string;
+  /** Search result title for the project page. Empty = built from the first
+   *  service and the industry (see projectTitle in seo.ts). */
+  metaTitle: string;
+  /** ISO date (YYYY-MM-DD) of the last real edit, for the sitemap; "" if unset. */
+  updated: string;
   order: number;
   published: boolean;
   featured: boolean;
@@ -72,6 +77,8 @@ function merge(en: Raw, loc: Raw | undefined): { data: Raw; fallback: FallbackFi
   const data: Raw = {
     ...en,
     title: text("title", en.title, loc?.title),
+    // Never borrowed from English: an Arabic page falls back to the built title.
+    metaTitle: filled(loc?.metaTitle) ? loc.metaTitle : "",
     industry: text("industry", en.industry, loc?.industry),
     location: text("location", en.location, loc?.location),
     tags,
@@ -102,6 +109,8 @@ function build(slug: string, locale: Locale, en: Raw, loc: Raw | undefined): Pro
     translated: fallback.length === 0,
     fallbackFields: fallback,
     title: data.title ?? "Untitled project",
+    metaTitle: data.metaTitle?.trim() ?? "",
+    updated: /^\d{4}-\d{2}-\d{2}/.test(en.updated ?? "") ? en.updated!.slice(0, 10) : "",
     order: data.order ?? 999,
     published: en.published ?? true,
     featured: en.featured ?? false,
@@ -147,6 +156,16 @@ export function getProject(slug: string, locale: Locale = "en"): Project | undef
   return getProjects(locale).find((p) => p.slug === slug);
 }
 
+/** The project's share image (og:image): a 1200×630 JPEG written by
+ *  scripts/project-share-images.mjs. Undefined until that script has run for
+ *  the project, and the page then uses the site's default share image. */
+export const SHARE_IMAGE = { width: 1200, height: 630, type: "image/jpeg" } as const;
+
+export function projectShareImage(slug: string, publicDir = join(process.cwd(), "public")): string | undefined {
+  const path = `/og/portfolio/${slug}.jpg`;
+  return existsSync(join(publicDir, path)) ? path : undefined;
+}
+
 /** Every project's gallery images, one from each project in turn, so the
  *  portfolio gallery shows all projects even when one has many images. */
 export function interleaveGalleries(
@@ -178,6 +197,17 @@ const SERVICE_TAGS: Record<string, string[]> = {
   "web-mobile-applications": ["mobile", "app", "ios", "android", "web app"],
   "erp-implementation": ["erp", "erpnext", "frappe"],
 };
+
+/** The first service the project is a sample of, by its English tags, among
+ *  the services `listed` allows. The project page links to it. */
+export function serviceForProject(
+  project: Pick<Project, "serviceTags">,
+  listed: (slug: string) => boolean = () => true,
+): string | undefined {
+  return Object.keys(SERVICE_TAGS).find(
+    (slug) => listed(slug) && project.serviceTags.some((t) => SERVICE_TAGS[slug].some((w) => t.toLowerCase().includes(w))),
+  );
+}
 
 /** The cover of the first published project tagged with the service, if any. */
 export function coverForService(slug: string, projects: Project[]): string | undefined {

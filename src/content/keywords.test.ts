@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import { getKeywords, SERVICE_KEYWORDS } from "./keywords";
+import { getKeywords, getListedKeywords, SERVICE_KEYWORDS } from "./keywords";
 import { getServices } from "./services";
 
 describe("service keywords", () => {
@@ -20,6 +20,14 @@ describe("service keywords", () => {
       for (const term of all) expect(term.trim()).toBe(term);
     });
   }
+  it("gives the Organization markup only the promoted services' terms", () => {
+    for (const locale of ["en", "ar"] as const) {
+      const listed = getListedKeywords(locale);
+      expect(listed.length).toBe(40);
+      for (const term of listed) expect(term).not.toMatch(/ERP|Frappe|ZATCA|Odoo/);
+      for (const term of listed) expect(getKeywords(locale)).toContain(term);
+    }
+  });
   it("writes the Arabic list in Arabic", () => {
     for (const term of getKeywords("ar")) expect(term).toMatch(/[؀-ۿ]/);
   });

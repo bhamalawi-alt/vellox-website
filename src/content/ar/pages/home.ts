@@ -1,7 +1,7 @@
 import type { PageCopy } from "../../pages/home";
 
 export const COPY: PageCopy = {
-  metaTitle: "استوديو هوية ومواقع وERP في ليبيا والخليج — Vellox Studio",
+  metaTitle: "استوديو هوية ومواقع ومتاجر في ليبيا والخليج — Vellox Studio",
   hero: {
     metaLeft: "عمل عن بُعد",
     metaRight: "ليبيا والخليج",
@@ -10,7 +10,7 @@ export const COPY: PageCopy = {
       "نصمّم العلامات التجارية ونبني المواقع والمتاجر للشركات في ليبيا والخليج.",
     support:
       "فريق واحد من أول شعار إلى المتجر الذي يبيعه، وعندما تكون مستعدًا، النظام الذي يدير العمل.",
-    metaDescription: "شركة تصميم مواقع إلكترونية ومتاجر وهوية بصرية ونظام ERPNext للشركات في ليبيا والسعودية والإمارات وعُمان. استراتيجية وتصميم وتطوير مع فريق واحد.",
+    metaDescription: "شركة تصميم مواقع إلكترونية ومتاجر وهوية بصرية للشركات في ليبيا والسعودية والإمارات وعُمان. استراتيجية وتصميم وتطوير مع فريق واحد.",
     primaryCta: "ابدأ مشروعك",
     emphasis: ["ليبيا", "والخليج."],
     secondaryCta: "تصفّح الأعمال",
@@ -23,7 +23,6 @@ export const COPY: PageCopy = {
     "المتاجر الإلكترونية",
     "تطبيقات الويب والجوال",
     "المحتوى البصري",
-    "استشارات وتنفيذ أنظمة ERP",
   ],
   whatWeDo: {
     heading: "ابدأ بالعلامة التجارية أو الموقع. وأضف الباقي عندما تكون مستعدًا.",
@@ -31,13 +30,8 @@ export const COPY: PageCopy = {
     stages: [
       { heading: "العلامة التجارية", slugs: ["brand-strategy", "brand-identity", "visual-content"] },
       { heading: "الموقع والمتجر", slugs: ["web-development", "ecommerce", "user-experience-design"] },
-      { heading: "التطبيقات والعمليات", slugs: ["web-mobile-applications", "erp-implementation"] },
+      { heading: "التطبيقات والعمليات", slugs: ["web-mobile-applications"] },
     ],
-  },
-  erpNote: {
-    lead: "استشارات وتنفيذ أنظمة ERP.",
-    body: "عندما تعجز جداول البيانات عن المواكبة، نساعدك على اختيار النظام المناسب ونُعدّه وفق الطريقة التي تعمل بها فعلًا، وهو في الغالب ERPNext، نظام ERP مفتوح المصدر للمحاسبة والمخزون والمبيعات.",
-    link: "كيف ننفّذ مشروع ERP",
   },
   proof: {
     heading: "أحدث الأعمال",
