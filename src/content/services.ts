@@ -262,6 +262,14 @@ export const SERVICES: ServiceEntry[] = [
   },
 ];
 
+// Services the studio no longer promotes. Their pages stay reachable by URL,
+// but the home page and the guide lists leave them and their guides out.
+export const UNLISTED_SERVICES: ReadonlySet<string> = new Set(["erp-implementation"]);
+
+export function isListedService(slug: string): boolean {
+  return !UNLISTED_SERVICES.has(slug);
+}
+
 // Shown on the ERPNext page hero. Change back to "Frappe Partner" only once
 // the studio is listed in Frappe's partner directory.
 export const FRAPPE_BADGE = "ERPNext specialists";

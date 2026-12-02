@@ -67,6 +67,12 @@ collections:
         widget: string
         i18n: true
         required: [en]
+      - label: Search title
+        name: metaTitle
+        widget: string
+        i18n: true
+        required: false
+        hint: Optional. The title shown in Google results, 60 characters or fewer. Leave empty to build it from the first service and the industry.
       - label: Published
         name: published
         widget: boolean

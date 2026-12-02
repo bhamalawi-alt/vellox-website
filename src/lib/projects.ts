@@ -22,6 +22,9 @@ export type Project = {
    *  mark those spans lang="en" dir="ltr" and show the English-only note. */
   fallbackFields: FallbackField[];
   title: string;
+  /** Search result title for the project page. Empty = built from the first
+   *  service and the industry (see projectTitle in seo.ts). */
+  metaTitle: string;
   order: number;
   published: boolean;
   featured: boolean;
@@ -72,6 +75,8 @@ function merge(en: Raw, loc: Raw | undefined): { data: Raw; fallback: FallbackFi
   const data: Raw = {
     ...en,
     title: text("title", en.title, loc?.title),
+    // Never borrowed from English: an Arabic page falls back to the built title.
+    metaTitle: filled(loc?.metaTitle) ? loc.metaTitle : "",
     industry: text("industry", en.industry, loc?.industry),
     location: text("location", en.location, loc?.location),
     tags,
@@ -102,6 +107,7 @@ function build(slug: string, locale: Locale, en: Raw, loc: Raw | undefined): Pro
     translated: fallback.length === 0,
     fallbackFields: fallback,
     title: data.title ?? "Untitled project",
+    metaTitle: data.metaTitle?.trim() ?? "",
     order: data.order ?? 999,
     published: en.published ?? true,
     featured: en.featured ?? false,

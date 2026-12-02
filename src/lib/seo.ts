@@ -56,13 +56,15 @@ const TITLE_MAX = 60;
  * A project page title that says what the work was and for which sector, e.g.
  * "CROWD RACING: Brand Identity, Motorsport — Vellox Studio". The sector is
  * dropped when the title would be cut off, and a project with no tags keeps
- * the plain portfolio title.
+ * the plain portfolio title. A project with its own search title (set in the
+ * CMS) uses that instead.
  */
 export function projectTitle(
   locale: Locale,
-  project: { title: string; tags: string[]; industry: string },
+  project: { title: string; tags: string[]; industry: string; metaTitle?: string },
   fallbackSuffix: string,
 ): string {
+  if (project.metaTitle) return project.metaTitle;
   const [tag] = project.tags;
   if (!tag) return `${project.title} — ${fallbackSuffix}`;
   const comma = locale === "ar" ? "، " : ", ";

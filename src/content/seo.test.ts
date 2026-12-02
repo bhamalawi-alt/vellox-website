@@ -1,6 +1,7 @@
 import { describe, expect, it } from "bun:test";
 import { getServices } from "./services";
-import { aboutCopy, contactCopy, homeCopy, portfolioCopy, servicesIndexCopy } from "./pages";
+import { aboutCopy, contactCopy, homeCopy, insightsCopy, portfolioCopy, servicesIndexCopy } from "./pages";
+import { getSite } from "./site";
 import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
 import { articleLinks, getArticle, getArticles, getArticlesForService, getRelatedArticles } from "./articles";
@@ -48,6 +49,32 @@ for (const locale of ["en", "ar"] as const) {
     }
   });
 }
+
+// The studio's own top-level pages, the footer and the home page name only the
+// services it promotes: brand, websites and stores.
+describe("studio pages name only the promoted services", () => {
+  const RETIRED = /ERP|Frappe|Odoo/;
+  for (const locale of ["en", "ar"] as const) {
+    it(`${locale}: titles and descriptions of home, services, about and insights`, () => {
+      const texts = [
+        homeCopy(locale).metaTitle,
+        homeCopy(locale).hero.metaDescription,
+        servicesIndexCopy(locale).metaTitle,
+        servicesIndexCopy(locale).metaDescription,
+        aboutCopy(locale).metaTitle,
+        aboutCopy(locale).metaDescription,
+        insightsCopy(locale).metaTitle,
+        insightsCopy(locale).lede,
+      ];
+      for (const text of texts) expect(text).not.toMatch(RETIRED);
+      for (const title of [texts[0], texts[2], texts[4], texts[6]]) expect(title.length).toBeLessThanOrEqual(TITLE_MAX);
+    });
+    it(`${locale}: home page copy and footer`, () => {
+      expect(JSON.stringify(homeCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
+      expect(JSON.stringify(getSite(locale).FOOTER_COLUMNS)).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
+    });
+  }
+});
 
 describe("service FAQs", () => {
   for (const service of getServices("en")) {

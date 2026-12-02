@@ -1,7 +1,7 @@
 import type { PageCopy } from "../../pages/about";
 
 export const COPY: PageCopy = {
-  metaTitle: "عن Vellox Studio — استوديو تصميم وتطوير وERPNext",
+  metaTitle: "عن Vellox Studio — استوديو هوية بصرية ومواقع إلكترونية",
   metaDescription: "استوديو Vellox Studio يجمع الاستراتيجية والتصميم والتطوير، ويساعد الشركات في ليبيا والخليج وعُمان على بناء علاماتها التجارية ومواقعها وأنظمتها.",
   eyebrow: "عن Vellox Studio",
   headline: "نجمع بين انضباط شركات الاستشارات الاستراتيجية وحرفية استوديوهات التصميم.",

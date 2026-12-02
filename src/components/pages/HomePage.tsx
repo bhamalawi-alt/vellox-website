@@ -17,7 +17,7 @@ import { StaggerText } from "../ui/stagger-text";
 import { StatsCounter } from "../ui/stats-counter";
 import { homeCopy, portfolioCopy } from "../../content/pages";
 import { getArticles } from "../../content/articles";
-import { getServices } from "../../content/services";
+import { getServices, isListedService } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { coverForService, getProjects } from "../../lib/projects";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
@@ -46,7 +46,8 @@ export function HomePage({ locale }: { locale: Locale }) {
   const headline = COPY.hero.headline.split(" ").map((w) => ({ w, em: em.has(w) }));
 
   // The newest guides, so the home page links into the guide library.
-  const guides = [...getArticles(locale)]
+  const guides = getArticles(locale)
+    .filter((a) => isListedService(a.service))
     .sort((a, b) => (b.updated ?? b.date).localeCompare(a.updated ?? a.date))
     .slice(0, 4);
 
@@ -165,12 +166,6 @@ export function HomePage({ locale }: { locale: Locale }) {
           />
           <p className="mx-auto mt-8 max-w-[52ch] text-base leading-relaxed text-white/75 md:text-lg">
             {ui.statement.sub}
-          </p>
-          <p className="mx-auto mt-12 max-w-[60ch] border-t border-white/10 pt-8 text-sm leading-relaxed text-white/70 md:text-base">
-            <span className="font-medium text-brand-light">{COPY.erpNote.lead}</span> {COPY.erpNote.body}{" "}
-            <ArrowLink href={href("/services/erp-implementation")} className="text-white">
-              {COPY.erpNote.link}
-            </ArrowLink>
           </p>
         </div>
       </section>

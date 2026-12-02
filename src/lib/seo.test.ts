@@ -33,6 +33,15 @@ describe("projectTitle", () => {
   it("falls back to the plain portfolio title when there is no tag", () => {
     expect(projectTitle("en", { title: "X", tags: [], industry: "" }, "Vellox Studio Portfolio")).toBe("X — Vellox Studio Portfolio");
   });
+  it("uses the project's own search title when it has one", () => {
+    const title = projectTitle(
+      "en",
+      { title: "ORYX", tags: ["Brand Identity"], industry: "Software", metaTitle: "ORYX: Brand Identity for a Software Platform — Vellox Studio" },
+      "Vellox Studio Portfolio",
+    );
+    expect(title).toBe("ORYX: Brand Identity for a Software Platform — Vellox Studio");
+    expect(title.length).toBeLessThanOrEqual(60);
+  });
   it("uses the Arabic comma in Arabic", () => {
     expect(projectTitle("ar", { title: "أوريكس", tags: ["الهوية البصرية"], industry: "برمجيات" }, "أعمال Vellox Studio")).toBe(
       "أوريكس: الهوية البصرية، برمجيات — Vellox Studio",
