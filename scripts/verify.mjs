@@ -3,7 +3,7 @@
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { getArticles, isListedArticle } from "../src/content/articles.ts";
-import { UNLISTED_SERVICES } from "../src/content/services.ts";
+import { SERVICES, UNLISTED_SERVICES } from "../src/content/services.ts";
 
 const OUT = "out";
 const BASE = "https://www.velloxstudio.com";
@@ -87,6 +87,20 @@ for (const route of AR_ROUTES) {
     check(NOINDEX.test(html) === isUnlisted(route), `${route}: ${isUnlisted(route) ? "should be noindex" : "noindex while ARABIC_LIVE is on"}`);
   } else {
     check(/<meta name="robots" content="noindex/.test(html), `${route}: should be noindex while ARABIC_LIVE is off`);
+  }
+}
+
+// Service pages show the date they were last updated, and say the same day
+// and the four markets in their structured data.
+for (const service of SERVICES) {
+  for (const route of [`/services/${service.slug}`, arPath(`/services/${service.slug}`)]) {
+    const html = htmlFor(route);
+    if (html === null || !service.updated) continue;
+    check(html.includes(`<time dateTime="${service.updated}"`) || html.includes(`<time datetime="${service.updated}"`), `${route}: no visible last-updated date`);
+    check(html.includes(`"dateModified":"${service.updated}"`), `${route}: dateModified missing or different from the visible date`);
+    for (const country of ["Libya", "Saudi Arabia", "United Arab Emirates", "Oman"]) {
+      check(html.includes(`"areaServed":[`) && html.includes(`{"@type":"Country","name":"${country}"}`), `${route}: areaServed lacks ${country}`);
+    }
   }
 }
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
-import { RichText } from "./ArticlePage";
+import { formatDate, RichText } from "./ArticlePage";
 import { Accordion } from "../ui/accordion";
 import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
@@ -17,6 +17,13 @@ import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
 const RELATED_COUNT = 3;
+
+// The four markets, in the order the studio names them. The Organization
+// markup lists more places; a service is offered in these.
+const AREA_SERVED = ["Libya", "Saudi Arabia", "United Arab Emirates", "Oman"].map((name) => ({
+  "@type": "Country",
+  name,
+}));
 
 export function serviceParams() {
   return SERVICES.map((service) => ({ slug: service.slug }));
@@ -63,6 +70,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
         inLanguage: locale,
         serviceType: service.title,
         provider: { "@id": `${BASE}/#organization` },
+        areaServed: AREA_SERVED,
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: service.title,
@@ -72,6 +80,20 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
           })),
         },
       },
+      // The page itself, with the date shown under the intro.
+      ...(service.updated
+        ? [
+            {
+              "@type": "WebPage",
+              "@id": `${url}#webpage`,
+              url,
+              name: service.heading,
+              inLanguage: locale,
+              isPartOf: { "@id": `${BASE}${locale === "ar" ? "/ar" : "/"}#website` },
+              dateModified: service.updated,
+            },
+          ]
+        : []),
       ...(faq.length
         ? [
             {
@@ -139,6 +161,12 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
                 <RichText text={paragraph} locale={locale} />
               </p>
             ))}
+            {/* The same day as dateModified in the structured data above. */}
+            {service.updated ? (
+              <p className="font-mono text-xs uppercase tracking-[0.14em] text-muted">
+                <time dateTime={service.updated}>{ui.lastUpdated(formatDate(locale, service.updated))}</time>
+              </p>
+            ) : null}
           </div>
           {service.timeline ? (
             <aside className="md:col-span-4">

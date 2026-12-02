@@ -48,7 +48,7 @@ export function articleMetadata(locale: Locale, slug: string): Metadata {
   };
 }
 
-function formatDate(locale: Locale, iso: string) {
+export function formatDate(locale: Locale, iso: string) {
   return new Intl.DateTimeFormat(locale === "ar" ? "ar" : "en-GB", {
     day: "numeric",
     month: "long",
