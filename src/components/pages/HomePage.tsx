@@ -9,6 +9,7 @@ import { HeroArt } from "../HeroArt";
 import { CtaArt } from "../CtaArt";
 import { CaseStudyCard } from "../CaseStudyCard";
 import { HomeProof } from "../HomeProof";
+import { MarketLinks } from "../MarketLinks";
 import { ArrowLink } from "../ui/arrow-link";
 import { ImageRevealList } from "../ui/image-reveal-list";
 import { ProgressiveBlur } from "../ui/progressive-blur";
@@ -17,6 +18,7 @@ import { StaggerText } from "../ui/stagger-text";
 import { StatsCounter } from "../ui/stats-counter";
 import { homeCopy, portfolioCopy } from "../../content/pages";
 import { getListedArticles } from "../../content/articles";
+import { getLiveMarketPages } from "../../content/markets";
 import { getServices } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { coverForService, getProjects } from "../../lib/projects";
@@ -147,6 +149,7 @@ export function HomePage({ locale }: { locale: Locale }) {
               </div>
             ))}
           </div>
+          <MarketLinks locale={locale} pages={getLiveMarketPages()} className="mt-16 border-t border-line pt-8" />
         </div>
       </section>
 

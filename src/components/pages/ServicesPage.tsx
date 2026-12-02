@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { PageHero } from "../PageHero";
+import { MarketLinks } from "../MarketLinks";
 import { ImageRevealList } from "../ui/image-reveal-list";
+import { getLiveMarketPages } from "../../content/markets";
 import { servicesIndexCopy } from "../../content/pages";
 import { getListedServices } from "../../content/services";
 import { getUi } from "../../content/ui";
@@ -42,6 +44,7 @@ export function ServicesPage({ locale }: { locale: Locale }) {
             {ui.allPracticeAreas}
           </h2>
           <ImageRevealList items={rows} arrow={arrow(locale)} />
+          <MarketLinks locale={locale} pages={getLiveMarketPages()} className="mt-16 border-t border-line pt-8" />
         </div>
       </section>
     </>

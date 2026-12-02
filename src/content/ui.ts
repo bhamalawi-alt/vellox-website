@@ -16,6 +16,7 @@ export const UI = {
   switchLanguageAria: "التبديل إلى العربية",
   currentLanguage: "English",
   follow: "Follow",
+  markets: "Markets",
   privacy: "Privacy",
   terms: "Terms",
   backToTop: "Back to top",

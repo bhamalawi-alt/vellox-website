@@ -4,6 +4,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { getArticles, isListedArticle } from "../src/content/articles.ts";
 import { SERVICES, UNLISTED_SERVICES } from "../src/content/services.ts";
+import { MARKET_PAGES } from "../src/content/markets.ts";
 
 const OUT = "out";
 const BASE = "https://www.velloxstudio.com";
@@ -128,6 +129,44 @@ for (const route of ["/portfolio", "/ar/portfolio"]) {
   if (html === null) continue;
   const bare = (html.match(/<img[^>]*>/g) ?? []).filter((tag) => !/ width="\d+"/.test(tag) || !/ height="\d+"/.test(tag));
   check(bare.length === 0, `${route}: ${bare.length} image(s) without width and height`);
+}
+
+// Market pages. Live: both languages are built, each its own canonical, each
+// naming the other in hreflang, both in the sitemap, and linked from the
+// footer of every page. Not live: no page anywhere links to the path.
+{
+  const everyPage = [];
+  (function walk(dir) { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = join(dir, e.name); if (e.isDirectory()) walk(p); else if (p.endsWith(".html")) everyPage.push(p); } })(OUT);
+  const sitemapXml = existsSync(join(OUT, "sitemap.xml")) ? readFileSync(join(OUT, "sitemap.xml"), "utf8") : "";
+  for (const page of MARKET_PAGES) {
+    const en = `/${page.slug}`;
+    const ar = arPath(en);
+    if (!page.live) {
+      for (const file of everyPage) {
+        const html = readFileSync(file, "utf8");
+        check(!html.includes(`href="${en}"`) && !html.includes(`href="${ar}"`), `${file}: links to ${en}, which is not live`);
+      }
+      check(!sitemapXml.includes(`${BASE}${en}<`) && !sitemapXml.includes(`${BASE}${ar}<`), `sitemap: ${en} listed before it is live`);
+      continue;
+    }
+    for (const [route, twin, lang] of [[en, ar, "ar"], [ar, en, "en"]]) {
+      const html = htmlFor(route);
+      check(html !== null, `market page not built: ${route}`);
+      if (html === null) continue;
+      check(html.includes(`rel="canonical" href="${BASE}${route}"`), `${route}: canonical should be itself`);
+      check(hreflang(html, lang) === norm(BASE + twin), `${route}: hreflang ${lang} should point at ${twin}`);
+      check(hreflang(html, "x-default") === norm(BASE + en), `${route}: hreflang x-default should point at ${en}`);
+      check(!NOINDEX.test(html), `${route}: must not be noindex`);
+      check(sitemapXml.includes(`<loc>${BASE}${route}</loc>`), `sitemap: ${route} missing`);
+    }
+    // The footer carries the link on every page of that language.
+    for (const file of everyPage) {
+      const html = readFileSync(file, "utf8");
+      if (!html.includes("<footer")) continue;
+      const route = /<html[^>]*lang="ar"/.test(html) ? ar : en;
+      check(html.includes(`href="${route}"`), `${file}: no link to ${route}`);
+    }
+  }
 }
 
 // Guides: every one is built in both languages; only the unlisted are noindex.

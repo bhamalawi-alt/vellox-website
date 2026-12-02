@@ -6,11 +6,13 @@ import { notFound } from "next/navigation";
 import { PageHero } from "../PageHero";
 import { ArrowLink } from "../ui/arrow-link";
 import { ARTICLE_LINK, ARTICLE_SLUGS, getArticle, getRelatedArticles, isListedArticle } from "../../content/articles";
+import { getMarketPagesFor } from "../../content/markets";
 import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { BASE, pageMeta } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
+import { MarketLinks } from "../MarketLinks";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
 /** The guide's own share image, one per language; see scripts/generate-og.mjs. */
@@ -258,6 +260,7 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
             <ArrowLink href={href(`/services/${article.service}`)} className="text-sm uppercase tracking-[0.12em] text-ink">
               {article.cta.label}
             </ArrowLink>
+            <MarketLinks locale={locale} pages={getMarketPagesFor({ guide: article.slug })} className="mt-10 border-t border-line pt-6" />
 
             {related.length ? (
               <nav aria-label={ui.moreGuides} className="mt-16">

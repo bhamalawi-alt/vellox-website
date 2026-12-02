@@ -5,6 +5,7 @@ import { isListedService, SERVICES } from "../content/services";
 import { getListedArticles } from "../content/articles";
 import { getProjects } from "../lib/projects";
 import { PAGE_UPDATED } from "../content/page-dates";
+import { getLiveMarketPages } from "../content/markets";
 
 export const dynamic = "force-static";
 
@@ -30,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       lastModified: service.updated,
     })),
+    ...getLiveMarketPages().map((page) => ({ path: `/${page.slug}`, priority: 0.9, lastModified: page.updated })),
     ...getProjects("en").map((project) => ({
       path: `/portfolio/${project.slug}`,
       priority: 0.8,

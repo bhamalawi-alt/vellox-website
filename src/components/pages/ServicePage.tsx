@@ -7,6 +7,7 @@ import { Accordion } from "../ui/accordion";
 import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
 import { getFaq } from "../../content/faq";
+import { getMarketPagesFor } from "../../content/markets";
 import { serviceCopy } from "../../content/pages";
 import { getFrappeBadge, getServices, isListedService, SERVICES } from "../../content/services";
 import { getSite } from "../../content/site";
@@ -14,6 +15,7 @@ import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { BASE, pageMeta } from "../../lib/seo";
 import { BookCallLink } from "../BookCallLink";
+import { MarketLinks } from "../MarketLinks";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
@@ -162,6 +164,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
                 <RichText text={paragraph} locale={locale} />
               </p>
             ))}
+            <MarketLinks locale={locale} pages={getMarketPagesFor({ service: slug })} className="border-t border-line pt-6" />
             {/* The same day as dateModified in the structured data above. */}
             {service.updated ? (
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-muted">

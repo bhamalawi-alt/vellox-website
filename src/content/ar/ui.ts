@@ -13,6 +13,7 @@ export const UI: UiStrings = {
   switchLanguageAria: "Switch to English",
   currentLanguage: "عربي",
   follow: "تابعنا",
+  markets: "الأسواق",
   privacy: "الخصوصية",
   terms: "الشروط",
   backToTop: "العودة إلى الأعلى",
