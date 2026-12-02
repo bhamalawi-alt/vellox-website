@@ -6,6 +6,7 @@
 // those go in page titles and guides.
 
 import type { Locale } from "../lib/i18n";
+import { isListedService } from "./services";
 
 export const SERVICE_KEYWORDS: Record<string, Record<Locale, string[]>> = {
   "brand-strategy": {
@@ -41,6 +42,14 @@ export const SERVICE_KEYWORDS: Record<string, Record<Locale, string[]>> = {
     ar: ["تصوير المنتجات", "تصوير العلامات التجارية", "تصوير أسلوب الحياة", "تصوير المتاجر الإلكترونية"],
   },
 };
+
+/** The keywords of the services the studio promotes: the Organization
+ *  "knowsAbout" list uses these, so an unlisted service adds nothing to it. */
+export function getListedKeywords(locale: Locale): string[] {
+  return Object.entries(SERVICE_KEYWORDS)
+    .filter(([slug]) => isListedService(slug))
+    .flatMap(([, terms]) => terms[locale]);
+}
 
 /** Every service keyword in one language, in service order. */
 export function getKeywords(locale: Locale): string[] {

@@ -1,5 +1,7 @@
 import { describe, expect, it } from "bun:test";
-import { getServices, isListedService } from "./services";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { getListedServices, getServices, isListedService } from "./services";
 import { aboutCopy, contactCopy, homeCopy, insightsCopy, portfolioCopy, servicesIndexCopy } from "./pages";
 import { getSite } from "./site";
 import type { Locale } from "../lib/i18n";
@@ -74,6 +76,33 @@ describe("studio pages name only the promoted services", () => {
       expect(JSON.stringify(getSite(locale).FOOTER_COLUMNS)).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
     });
   }
+});
+
+// public/llms.txt is the summary AI assistants read. It lists only pages that
+// are indexable, and none of the services the studio no longer promotes.
+describe("llms.txt", () => {
+  const text = readFileSync(join(process.cwd(), "public", "llms.txt"), "utf8");
+  const paths = [...text.matchAll(/\]\(https:\/\/www\.velloxstudio\.com(\/[^)\s]*)?\)/g)].map((m) => m[1] ?? "/");
+  const strip = (p: string) => p.replace(/^\/ar(?=\/|$)/, "") || "/";
+  it("opens with brand, websites and stores, and names no retired service", () => {
+    expect(text).not.toMatch(/ERP|Frappe|Odoo|ZATCA/);
+    expect(text.split("\n")[2]).toMatch(/^> Vellox Studio is a brand and web studio/);
+    expect(text.split("\n")[2]).toMatch(/Shopify/);
+  });
+  it("links only to listed services and listed guides", () => {
+    const services = new Set(getListedServices("en").map((s) => `/services/${s.slug}`));
+    const guides = new Set(getListedArticles("en").map((a) => `/insights/${a.slug}`));
+    const linked = paths.map(strip);
+    for (const p of linked.filter((x) => x.startsWith("/services/"))) expect(services.has(p), p).toBe(true);
+    for (const p of linked.filter((x) => x.startsWith("/insights/"))) expect(guides.has(p), p).toBe(true);
+    // Every listed service and guide is there, in both languages.
+    for (const prefix of ["", "/ar"]) {
+      for (const p of [...services, ...guides]) expect(paths, `${prefix}${p}`).toContain(`${prefix}${p}`);
+    }
+  });
+  it("states no service duration in weeks", () => {
+    expect(text).not.toMatch(/\d\s*[–-]\s*\d+ weeks|أسابيع|أسبوع/);
+  });
 });
 
 describe("service FAQs", () => {
