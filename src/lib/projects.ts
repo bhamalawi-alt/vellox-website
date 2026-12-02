@@ -156,6 +156,16 @@ export function getProject(slug: string, locale: Locale = "en"): Project | undef
   return getProjects(locale).find((p) => p.slug === slug);
 }
 
+/** The project's share image (og:image): a 1200×630 JPEG written by
+ *  scripts/project-share-images.mjs. Undefined until that script has run for
+ *  the project, and the page then uses the site's default share image. */
+export const SHARE_IMAGE = { width: 1200, height: 630, type: "image/jpeg" } as const;
+
+export function projectShareImage(slug: string, publicDir = join(process.cwd(), "public")): string | undefined {
+  const path = `/og/portfolio/${slug}.jpg`;
+  return existsSync(join(publicDir, path)) ? path : undefined;
+}
+
 /** Every project's gallery images, one from each project in turn, so the
  *  portfolio gallery shows all projects even when one has many images. */
 export function interleaveGalleries(
@@ -187,6 +197,17 @@ const SERVICE_TAGS: Record<string, string[]> = {
   "web-mobile-applications": ["mobile", "app", "ios", "android", "web app"],
   "erp-implementation": ["erp", "erpnext", "frappe"],
 };
+
+/** The first service the project is a sample of, by its English tags, among
+ *  the services `listed` allows. The project page links to it. */
+export function serviceForProject(
+  project: Pick<Project, "serviceTags">,
+  listed: (slug: string) => boolean = () => true,
+): string | undefined {
+  return Object.keys(SERVICE_TAGS).find(
+    (slug) => listed(slug) && project.serviceTags.some((t) => SERVICE_TAGS[slug].some((w) => t.toLowerCase().includes(w))),
+  );
+}
 
 /** The cover of the first published project tagged with the service, if any. */
 export function coverForService(slug: string, projects: Project[]): string | undefined {

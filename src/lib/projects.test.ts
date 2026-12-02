@@ -1,8 +1,32 @@
 import { describe, expect, it } from "bun:test";
 import { join } from "node:path";
-import { interleaveGalleries, readProjects } from "./projects";
+import { getProjects, interleaveGalleries, projectShareImage, readProjects, serviceForProject } from "./projects";
 
 const DIR = join(import.meta.dir, "__fixtures__", "projects");
+
+describe("project share images and service links", () => {
+  it("has a 1200×630 JPEG for every published project with a cover", async () => {
+    const { default: sharp } = await import("sharp");
+    const projects = getProjects("en").filter((p) => p.cover);
+    expect(projects.length).toBeGreaterThan(0);
+    for (const project of projects) {
+      const share = projectShareImage(project.slug);
+      expect(share, project.slug).toBe(`/og/portfolio/${project.slug}.jpg`);
+      const meta = await sharp(`public${share}`).metadata();
+      expect([meta.format, meta.width, meta.height]).toEqual(["jpeg", 1200, 630]);
+    }
+  });
+  it("has no share image for a project that has not been through the script", () => {
+    expect(projectShareImage("no-such-project")).toBeUndefined();
+  });
+  it("links each project to the first listed service its tags match", () => {
+    expect(serviceForProject({ serviceTags: ["Brand Identity", "Logo Design"] })).toBe("brand-identity");
+    expect(serviceForProject({ serviceTags: ["Web Design"] })).toBe("web-development");
+    expect(serviceForProject({ serviceTags: ["Sports Branding"] })).toBeUndefined();
+    expect(serviceForProject({ serviceTags: ["Brand Identity"] }, (slug) => slug !== "brand-identity")).toBeUndefined();
+    for (const project of getProjects("en")) expect(serviceForProject(project), project.slug).toBe("brand-identity");
+  });
+});
 
 describe("readProjects per locale", () => {
   it("lists every English project once, all translated", () => {

@@ -112,6 +112,24 @@ for (const route of ["/contact", ...SERVICES.map((s) => `/services/${s.slug}`)].
   if (html !== null) check(html.split(BOOKING).length === 2, `${route}: expected one booking link, found ${html.split(BOOKING).length - 1}`);
 }
 
+// Project pages: the share image is a JPEG or PNG (never WebP) with its size
+// declared, and the page links to a service page.
+for (const route of PROJECTS.flatMap((r) => [r, arPath(r)])) {
+  const html = htmlFor(route);
+  if (html === null) continue;
+  const image = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1] ?? "";
+  check(/\.(jpe?g|png)$/.test(image), `${route}: og:image should be a JPEG or PNG, found ${image}`);
+  check(html.includes('property="og:image:width" content="1200"') && html.includes('property="og:image:height" content="630"'), `${route}: og:image size not declared as 1200x630`);
+  check(new RegExp(`href="${route.startsWith("/ar/") ? "/ar" : ""}/services/[a-z-]+"`).test(html.split("<footer")[0].split("</header>").pop()), `${route}: no link to a service page in the page body`);
+}
+// The portfolio index: every image declares its width and height.
+for (const route of ["/portfolio", "/ar/portfolio"]) {
+  const html = htmlFor(route);
+  if (html === null) continue;
+  const bare = (html.match(/<img[^>]*>/g) ?? []).filter((tag) => !/ width="\d+"/.test(tag) || !/ height="\d+"/.test(tag));
+  check(bare.length === 0, `${route}: ${bare.length} image(s) without width and height`);
+}
+
 // Guides: every one is built in both languages; only the unlisted are noindex.
 for (const route of [...GUIDES, ...GUIDES.map(arPath)]) {
   const html = htmlFor(route);
