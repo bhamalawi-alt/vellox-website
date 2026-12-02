@@ -1,6 +1,6 @@
 # Vellox Studio website
 
-Marketing site for Vellox Studio: Next.js 16 (App Router) + Tailwind CSS 4, exported as a static site and hosted on Cloudflare Pages.
+Marketing site for Vellox Studio: Next.js 16 (App Router) + Tailwind CSS 4, exported as a static site and served by a Cloudflare Worker (`round-math-59b4`, see `wrangler.jsonc`).
 
 ## Develop
 
@@ -16,18 +16,19 @@ bun --bun next dev        # http://localhost:3000
 ```bash
 bun run build             # static export to out/
 bun run verify            # routes, OG tags, canonicals, sitemap, form endpoint
-bun run start             # serve out/ locally like Cloudflare Pages
+bun run start             # serve out/ locally
 bun run lint
 bun run typecheck
 ```
 
-## Deploy (Cloudflare Pages)
+## Deploy (GitHub Actions → Cloudflare Worker)
 
-- Build command: `bun run build`
-- Build output directory: `out`
-- Environment variable: `NEXT_PUBLIC_FORMSPREE_ID` (see `.env.example`); without it the contact form is disabled.
-- `public/_headers` sets security and cache headers; `public/_redirects` holds path redirects.
-- In the Cloudflare dashboard, turn on **SSL/TLS → Always Use HTTPS** and add a **Redirect Rule** from `velloxstudio.com` to `www.velloxstudio.com` (the canonical host in `src/lib/seo.ts`).
+Every push to `main`, including a merged pull request, deploys the site: `.github/workflows/deploy.yml` typechecks, tests, builds, verifies `out/`, then runs `wrangler deploy` to the Worker `round-math-59b4`, which serves velloxstudio.com. Watch it in the repository's **Actions** tab; to redeploy without a new commit, open **Deploy to Cloudflare** there and press **Run workflow**.
+
+- Repository secrets (Settings → Secrets and variables → Actions): `CLOUDFLARE_API_TOKEN` (Cloudflare token from the "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`.
+- Optional repository variable: `NEXT_PUBLIC_FORMSPREE_ID` (see `.env.example`); without it the contact form uses the studio's default form.
+- Don't rename the Worker in `wrangler.jsonc`: the velloxstudio.com routes point at it.
+- `public/_headers` sets security and cache headers; `public/_redirects` holds path redirects. `worker/index.ts` sends the bare domain and plain http to `https://www`.
 
 ## Where things live
 
