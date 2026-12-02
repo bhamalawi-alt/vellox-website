@@ -1,6 +1,7 @@
 import { describe, expect, it } from "bun:test";
 import { gtagInitScript, isAnalyticsHost, isMeasurementId, leadEventFor, parseConsent, trackEvent } from "./analytics";
 import { privacySections } from "./privacy";
+import { BOOKING_URL } from "../content/site";
 import { COPY as PRIVACY_EN } from "../content/pages/privacy";
 import { COPY as PRIVACY_AR } from "../content/ar/pages/privacy";
 
@@ -12,6 +13,19 @@ describe("measurement id", () => {
     expect(isMeasurementId("")).toBe(false);
     expect(isMeasurementId("UA-12345-1")).toBe(false);
     expect(isMeasurementId("G-ab12'); alert(1);//")).toBe(false);
+  });
+});
+
+describe("booking link", () => {
+  it("counts a click on the booking page link as book_call_click", () => {
+    expect(leadEventFor(BOOKING_URL)).toEqual({ name: "book_call_click", params: { method: "booking_page" } });
+    expect(BOOKING_URL).toBe("https://cal.com/velloxstudio/intro-call");
+  });
+  it("still counts WhatsApp and email clicks, and nothing else", () => {
+    expect(leadEventFor("https://wa.me/201055212405")!.name).toBe("whatsapp_click");
+    expect(leadEventFor("mailto:info@velloxstudio.com")!.name).toBe("email_click");
+    expect(leadEventFor("/contact")).toBe(null);
+    expect(leadEventFor("https://example.com/cal.com/")).toBe(null);
   });
 });
 

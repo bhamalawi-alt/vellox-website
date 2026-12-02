@@ -29,6 +29,7 @@ export const UI = {
   whatsapp: "WhatsApp",
   whatsappAria: "Chat with Vellox Studio on WhatsApp",
   whatsappMessage: "Hi Vellox Studio, I'd like to talk about a project.",
+  bookCall: "Book a 20-minute call",
   pause: "Pause",
   play: "Play",
   marqueeAria: " scrolling practice names",

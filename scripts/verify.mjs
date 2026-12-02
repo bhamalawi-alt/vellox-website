@@ -104,6 +104,14 @@ for (const service of SERVICES) {
   }
 }
 
+// The booking link is on the contact page and in every service page's CTA
+// block, in both languages, and opens in a new tab.
+const BOOKING = 'href="https://cal.com/velloxstudio/intro-call" target="_blank"';
+for (const route of ["/contact", ...SERVICES.map((s) => `/services/${s.slug}`)].flatMap((r) => [r, arPath(r)])) {
+  const html = htmlFor(route);
+  if (html !== null) check(html.split(BOOKING).length === 2, `${route}: expected one booking link, found ${html.split(BOOKING).length - 1}`);
+}
+
 // Guides: every one is built in both languages; only the unlisted are noindex.
 for (const route of [...GUIDES, ...GUIDES.map(arPath)]) {
   const html = htmlFor(route);

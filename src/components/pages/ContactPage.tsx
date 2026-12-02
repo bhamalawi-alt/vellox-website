@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BookCallLink } from "../BookCallLink";
 import ContactForm from "../ContactForm";
 import { PageHero } from "../PageHero";
 import { contactCopy } from "../../content/pages";
@@ -30,7 +31,17 @@ export function ContactPage({ locale }: { locale: Locale }) {
   return (
     <>
       <HubSchema locale={locale} path="/contact" type="ContactPage" />
-      <PageHero art="contact" eyebrow={COPY.eyebrow} title={COPY.headline} lede={COPY.lede} />
+      <PageHero
+        art="contact"
+        eyebrow={COPY.eyebrow}
+        title={COPY.headline}
+        lede={COPY.lede}
+        after={
+          <div className="mt-10">
+            <BookCallLink locale={locale} />
+          </div>
+        }
+      />
 
       <section className="bg-[#0a0a0a] pb-24 pt-4 text-white md:pb-32">
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-12 px-6 md:grid-cols-12 md:gap-16">

@@ -27,6 +27,7 @@ export const UI: UiStrings = {
   whatsapp: "واتساب",
   whatsappAria: "تحدّث مع Vellox Studio عبر واتساب",
   whatsappMessage: "مرحبًا Vellox Studio، أودّ التحدث عن مشروع.",
+  bookCall: "احجز مكالمة 20 دقيقة",
   pause: "إيقاف",
   play: "تشغيل",
   marqueeAria: " شريط أسماء الخدمات المتحرك",

@@ -13,6 +13,7 @@ import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { BASE, pageMeta } from "../../lib/seo";
+import { BookCallLink } from "../BookCallLink";
 import { CtaArt } from "../CtaArt";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, quietLink } from "./shared";
 
@@ -302,6 +303,7 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
             <Link href={href("/contact")} className={primaryCtaSoft}>
               {site.CTA_ITEM.label} <span aria-hidden="true">{glyph}</span>
             </Link>
+            <BookCallLink locale={locale} />
             <ArrowLink href={href("/services")} className={quietLink}>
               {ui.allServices}
             </ArrowLink>

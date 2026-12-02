@@ -77,6 +77,9 @@ export const WHATSAPP = {
 export const whatsappHref = (message?: string) =>
   `https://wa.me/${WHATSAPP.number}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
 
+// The owner's booking page: a 20-minute intro call on Google Meet.
+export const BOOKING_URL = "https://cal.com/velloxstudio/intro-call";
+
 // Evaluated at build time, so the year stays current on every deploy.
 export const COPYRIGHT = `© ${new Date().getFullYear()} Vellox Studio. All rights reserved.`;
 
