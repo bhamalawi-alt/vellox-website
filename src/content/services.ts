@@ -142,7 +142,7 @@ export const SERVICES: ServiceEntry[] = [
     slug: "web-development",
     outcome: "A fast site your team can edit",
     index: 5,
-    updated: "2026-11-29",
+    updated: "2026-12-03",
     title: "Web Development",
     heading: "Website Design & Development",
     summaryHeading: "What is included in website design and development?",
@@ -150,9 +150,9 @@ export const SERVICES: ServiceEntry[] = [
       "Website design and development is the work of planning, designing and building a website that loads fast, ranks in search and turns visitors into enquiries. At Vellox Studio, we build websites in Next.js and TypeScript by default, from marketing sites to web applications and content platforms. Every website ships with a responsive mobile-first design, accessibility, search basics such as titles, descriptions and a sitemap, analytics, and a content management system your team can use to update pages without calling us. For companies in Oman, Libya and the wider Gulf, we build bilingual sites with proper right-to-left Arabic layouts and separate pages for each language, so both versions can rank on Google. After launch, an optional maintenance plan covers security updates, fixes, performance monitoring and small improvements.",
     tagline:
       "Websites that load fast, rank well, and your team can edit without calling us.",
-    metaTitle: "Web Design Company in Oman & Libya — Vellox Studio",
+    metaTitle: "Web Design & Development, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "Website design and development for companies in Oman, Libya and the wider Gulf: fast Arabic and English sites built for search, with an easy-to-edit CMS.",
+      "Website design and development for companies in Libya, Saudi Arabia, the UAE and Oman: fast Arabic and English sites built for search and easy to edit.",
     intro: [
       "Web development at Vellox covers everything from marketing sites to multi-tenant SaaS platforms. We build in Next.js, TypeScript, and Prisma by default — a stack that's fast, SEO-friendly, and easy to hire for. Every engagement ships with responsive design, accessibility, Core Web Vitals in the green, analytics, and a CMS your team can use without us. We don't disappear at launch: a maintenance retainer covers ongoing improvements.",
     ],
