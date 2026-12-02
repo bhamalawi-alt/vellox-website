@@ -25,6 +25,8 @@ export type Project = {
   /** Search result title for the project page. Empty = built from the first
    *  service and the industry (see projectTitle in seo.ts). */
   metaTitle: string;
+  /** ISO date (YYYY-MM-DD) of the last real edit, for the sitemap; "" if unset. */
+  updated: string;
   order: number;
   published: boolean;
   featured: boolean;
@@ -108,6 +110,7 @@ function build(slug: string, locale: Locale, en: Raw, loc: Raw | undefined): Pro
     fallbackFields: fallback,
     title: data.title ?? "Untitled project",
     metaTitle: data.metaTitle?.trim() ?? "",
+    updated: /^\d{4}-\d{2}-\d{2}/.test(en.updated ?? "") ? en.updated!.slice(0, 10) : "",
     order: data.order ?? 999,
     published: en.published ?? true,
     featured: en.featured ?? false,
