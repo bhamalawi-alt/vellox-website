@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "../PageHero";
 import { ImageRevealList } from "../ui/image-reveal-list";
 import { servicesIndexCopy } from "../../content/pages";
-import { getServices } from "../../content/services";
+import { getListedServices } from "../../content/services";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { pageMeta } from "../../lib/seo";
@@ -18,7 +18,7 @@ export function servicesMetadata(locale: Locale): Metadata {
 export function ServicesPage({ locale }: { locale: Locale }) {
   const COPY = servicesIndexCopy(locale);
   const ui = getUi(locale);
-  const rows = getServices(locale).map((service) => {
+  const rows = getListedServices(locale).map((service) => {
     const preview = service.included
       .slice(0, SUB_SERVICE_PREVIEW)
       .map((item) => item.split(" — ")[0].split(": ")[0])

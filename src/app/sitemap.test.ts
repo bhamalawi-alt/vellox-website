@@ -1,7 +1,7 @@
 import { describe, expect, it } from "bun:test";
 import sitemap from "./sitemap";
 import { getArticles } from "../content/articles";
-import { SERVICES } from "../content/services";
+import { isListedService, SERVICES, UNLISTED_SERVICES } from "../content/services";
 import { BASE } from "../lib/seo";
 
 describe("sitemap", () => {
@@ -22,11 +22,19 @@ describe("sitemap", () => {
     }
   });
   it("dates every service page with its last content edit, in both languages", () => {
-    for (const service of SERVICES) {
+    for (const service of SERVICES.filter((s) => isListedService(s.slug))) {
       for (const prefix of ["", "/ar"]) {
         const entry = entries.find((e) => e.url === `${BASE}${prefix}/services/${service.slug}`)!;
         expect(entry.lastModified).toBeDefined();
         expect(entry.lastModified).toBe(service.updated);
+      }
+    }
+  });
+  it("leaves out the services the studio no longer promotes, in both languages", () => {
+    expect(UNLISTED_SERVICES.size).toBeGreaterThan(0);
+    for (const slug of UNLISTED_SERVICES) {
+      for (const prefix of ["", "/ar"]) {
+        expect(entries.find((e) => e.url === `${BASE}${prefix}/services/${slug}`)).toBeUndefined();
       }
     }
   });

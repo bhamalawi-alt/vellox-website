@@ -19,6 +19,11 @@ const ROUTES = [
 ];
 // Mirrors ARABIC_LIVE in src/lib/i18n.ts without importing TypeScript.
 const ARABIC_LIVE = /export const ARABIC_LIVE = true/.test(readFileSync("src/lib/i18n.ts", "utf8"));
+// Pages kept reachable but out of search: noindex, not in the sitemap, and
+// not linked from any other page. Mirrors UNLISTED_SERVICES in services.ts.
+const UNLISTED = ["/services/erp-implementation"];
+const isUnlisted = (route) => UNLISTED.includes(route.replace(/^\/ar(?=\/)/, ""));
+const NOINDEX = /<meta name="robots" content="noindex/;
 const arPath = (r) => (r === "/" ? "/ar" : `/ar${r}`);
 const AR_ROUTES = ROUTES.map(arPath);
 
@@ -43,6 +48,7 @@ for (const route of ROUTES) {
   if (html === null) continue;
   check(html.includes('property="og:image"'), `${route}: missing og:image`);
   check(html.includes('rel="canonical"'), `${route}: missing canonical`);
+  check(NOINDEX.test(html) === isUnlisted(route), `${route}: ${isUnlisted(route) ? "should be noindex" : "must not be noindex"}`);
   check(/<title>[^<]{10,}<\/title>/.test(html), `${route}: bad title`);
   check(/<html[^>]*lang="en"/.test(html), `${route}: html lang is not en`);
   // Optika, Geist and Geist Mono only; the Arabic family must not be preloaded here.
@@ -71,7 +77,7 @@ for (const route of AR_ROUTES) {
   check(html.includes('lang="en" hrefLang="en"') === ARABIC_LIVE, `${route}: language switch ${ARABIC_LIVE ? "missing" : "present while ARABIC_LIVE is off"}`);
   if (ARABIC_LIVE) {
     check(hreflang(html, "en") === norm(BASE + en), `${route}: hreflang en should point at ${en}`);
-    check(!/<meta name="robots" content="noindex/.test(html), `${route}: noindex while ARABIC_LIVE is on`);
+    check(NOINDEX.test(html) === isUnlisted(route), `${route}: ${isUnlisted(route) ? "should be noindex" : "noindex while ARABIC_LIVE is on"}`);
   } else {
     check(/<meta name="robots" content="noindex/.test(html), `${route}: should be noindex while ARABIC_LIVE is off`);
   }
@@ -87,7 +93,11 @@ if (existsSync(join(OUT, "sitemap.xml"))) {
   const sitemap = readFileSync(join(OUT, "sitemap.xml"), "utf8");
   for (const route of AR_ROUTES) {
     const listed = sitemap.includes(`<loc>${BASE}${route}</loc>`);
-    check(listed === ARABIC_LIVE, `sitemap: ${route} ${ARABIC_LIVE ? "missing" : "listed while ARABIC_LIVE is off"}`);
+    const wanted = ARABIC_LIVE && !isUnlisted(route);
+    check(listed === wanted, `sitemap: ${route} ${wanted ? "missing" : "listed but should not be"}`);
+  }
+  for (const route of UNLISTED) {
+    check(!sitemap.includes(`<loc>${BASE}${route}</loc>`), `sitemap: ${route} is unlisted but still in the sitemap`);
   }
 }
 

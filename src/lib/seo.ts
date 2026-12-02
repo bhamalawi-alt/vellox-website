@@ -13,6 +13,9 @@ export function pageMeta(o: {
   description: string;
   path: string;
   locale: Locale;
+  /** Keep the page out of search results while leaving it reachable. Crawlers
+   *  must still be able to fetch it to read the tag: no robots.txt block. */
+  noindex?: boolean;
 }): Metadata {
   const url = BASE + localePath(o.locale, o.path);
   const en = BASE + o.path;
@@ -24,7 +27,11 @@ export function pageMeta(o: {
       canonical: url,
       ...(ARABIC_LIVE ? { languages: { en, ar, "x-default": en } } : {}),
     },
-    ...(o.locale === "ar" && !ARABIC_LIVE ? { robots: { index: false, follow: false } } : {}),
+    ...(o.locale === "ar" && !ARABIC_LIVE
+      ? { robots: { index: false, follow: false } }
+      : o.noindex
+        ? { robots: { index: false, follow: true } }
+        : {}),
     openGraph: {
       title: o.title,
       description: o.description,

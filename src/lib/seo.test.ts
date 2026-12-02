@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import { fitDescription, hubGraph, projectTitle } from "./seo";
+import { fitDescription, hubGraph, pageMeta, projectTitle } from "./seo";
 
 describe("fitDescription", () => {
   it("keeps the full text when it fits the search snippet", () => {
@@ -17,6 +17,19 @@ describe("fitDescription", () => {
     expect(out.length).toBeLessThanOrEqual(160);
     expect(out.endsWith("…")).toBe(true);
     expect(out).not.toContain("wor…");
+  });
+});
+
+describe("pageMeta", () => {
+  const base = { title: "T", description: "D", path: "/services/x", locale: "en" as const };
+  it("leaves pages indexable by default", () => {
+    expect(pageMeta(base).robots).toBeUndefined();
+  });
+  it("marks a page noindex, follow when asked, and keeps its canonical and hreflang", () => {
+    const meta = pageMeta({ ...base, noindex: true });
+    expect(meta.robots).toEqual({ index: false, follow: true });
+    expect(meta.alternates?.canonical).toBe("https://www.velloxstudio.com/services/x");
+    expect(Object.keys(meta.alternates?.languages ?? {})).toEqual(["en", "ar", "x-default"]);
   });
 });
 

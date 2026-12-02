@@ -8,7 +8,7 @@ import { ArrowLink } from "../ui/arrow-link";
 import { getArticlesForService } from "../../content/articles";
 import { getFaq } from "../../content/faq";
 import { serviceCopy } from "../../content/pages";
-import { getFrappeBadge, getServices, SERVICES } from "../../content/services";
+import { getFrappeBadge, getServices, isListedService, SERVICES } from "../../content/services";
 import { getSite } from "../../content/site";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
@@ -30,6 +30,7 @@ export function serviceMetadata(locale: Locale, slug: string): Metadata {
     description: service.metaDescription,
     path: `/services/${service.slug}`,
     locale,
+    noindex: !isListedService(service.slug),
   });
 }
 
@@ -44,11 +45,10 @@ export function ServicePage({ locale, slug }: { locale: Locale; slug: string }) 
   const glyph = arrow(locale);
   const copy = serviceCopy(locale, slug);
   const isErp = slug === "erp-implementation";
+  // The next services in order, wrapping round; unlisted ones are skipped.
   const at = services.indexOf(service);
-  const related = Array.from(
-    { length: RELATED_COUNT },
-    (_, i) => services[(at + 1 + i) % services.length],
-  );
+  const others = [...services.slice(at + 1), ...services.slice(0, at)].filter((s) => isListedService(s.slug));
+  const related = others.slice(0, RELATED_COUNT);
   const url = BASE + href(`/services/${service.slug}`);
   const faq = getFaq(locale, slug);
   const guides = getArticlesForService(locale, slug);
