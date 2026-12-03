@@ -39,9 +39,9 @@ export const SERVICES: ServiceEntry[] = [
       "Brand strategy is the work of deciding who a company is, who it serves and why it is different, before any money goes into a logo, a website or marketing. At Vellox Studio, a brand strategy engagement typically runs 4 to 6 weeks and combines stakeholder interviews, competitor and market research, and positioning workshops. The result is a written strategy your team can use for years: a clear market position, a map of competitors, a brand architecture, a name and tagline when one is needed, and a messaging playbook that sets your tone of voice. We work remotely with founders in Oman, Libya and the wider Gulf, in Arabic or English. Strategy comes first because it turns every later decision about identity, content and campaigns from a matter of taste into a clear choice that follows from the position you chose.",
     tagline:
       "Define who you are, who you serve, and why you're different — before you spend a cent on identity or marketing.",
-    metaTitle: "Brand Strategy Agency in Oman & Libya — Vellox Studio",
+    metaTitle: "Brand Strategy Agency, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "Brand strategy, positioning, naming and messaging for founders in Oman, Libya and the Gulf. Define who you serve and why you're different before you advertise.",
+      "Brand strategy, positioning, naming and messaging for founders in Libya, Saudi Arabia, the UAE and Oman. Define who you serve and why you're different.",
     intro: [
       "Brand strategy is the foundational work that decides whether everything downstream lands or flops. We help you articulate a single defensible position in the market, map the competitive landscape, name the brand, and write the messaging playbook your team will use for years. Without sharp strategy, every identity, marketing, and product decision becomes a subjective debate. With it, those decisions become obvious. Engagements typically run 4–6 weeks and combine stakeholder interviews, market research, positioning workshops, and a final strategy document your team can operationalize.",
     ],
@@ -68,9 +68,9 @@ export const SERVICES: ServiceEntry[] = [
       "Brand identity design is the visual system that makes a company recognisable everywhere it appears: the logo, colours, typography, imagery, packaging and the rules that hold them together. At Vellox Studio, an identity project typically runs 6 to 10 weeks, moving from exploration and refinement to a complete design system and a brand book your team can use without us. We design identities that work in both Arabic and English, including bilingual logo lockups and type pairings that hold up in both scripts, from a small app icon to a large sign. For companies in Oman, Libya and the wider Gulf, that means one consistent brand across social media, the website, printed material and packaging. Identity work is strongest when it follows a brand strategy, so the visuals express a clear position rather than a passing trend.",
     tagline:
       "Logo, color, typography, imagery, and the design system that holds it all together.",
-    metaTitle: "Brand Identity & Logo Design in Oman & Libya — Vellox Studio",
+    metaTitle: "Brand Identity Design, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "Brand identity and logo design for companies in Oman, Libya and the wider Gulf: logo, colors, typography, packaging and a brand book your team can use.",
+      "Brand identity and logo design for companies in Libya, Saudi Arabia, the UAE and Oman: logo, colors, typography, packaging and a brand book for your team.",
     intro: [
       "Brand identity is the visual translation of strategy — the logo, colors, typography, imagery, and design system that make your brand recognizable in any context. We design identities that work on a 16-pixel favicon and a 16-meter billboard, in print and on screen, today and in five years. Identity engagements typically run 6–10 weeks and include exploration, refinement, system design, and a comprehensive brand book. The deliverable is a system your team can use and extend without us in the room.",
     ],
@@ -96,9 +96,9 @@ export const SERVICES: ServiceEntry[] = [
       "UI/UX design is the process of shaping how a website or app works and looks, so people can find what they need and complete tasks without friction. UX covers research, structure and flows; UI covers the screens, components and visual detail. At Vellox Studio, a UX engagement runs 4 to 12 weeks depending on scope and covers user research, information architecture, wireframes, interactive prototypes, interface design and a design system or UI kit. We design right-to-left Arabic and left-to-right English layouts and test the screens with real users before development starts. Engineers receive everything they need to build without guessing, whether they are our own developers or your team. For companies in Libya and the Gulf, designing both languages from the start avoids the common problem of an Arabic version that feels like an afterthought.",
     tagline:
       "Products people choose to use, not products they have to use — researched, prototyped, and tested before anyone builds.",
-    metaTitle: "UI/UX Design Agency in Oman & Libya — Vellox Studio",
+    metaTitle: "UI/UX Design Agency, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "UI/UX design for apps and websites: user research, wireframes, prototypes and interface design in Arabic and English, tested with real users before development.",
+      "UI/UX design for apps and websites in Libya, Saudi Arabia, the UAE and Oman: user research, wireframes, prototypes and interfaces in Arabic and English.",
     intro: [
       "UX design is where strategy meets the user. We design digital products — websites, web apps, mobile apps, internal tools — that balance business outcomes with user needs. Our work spans research, information architecture, interaction design, visual design, and prototyping. We're not pixel-pushers; we're product partners who happen to be very good at design. Engagements run 4–12 weeks depending on scope, and ship with everything engineering needs to build without guessing.",
     ],
@@ -208,9 +208,9 @@ export const SERVICES: ServiceEntry[] = [
       "Mobile and web app development is the design and build of applications people use on their phones and in the browser, together with the backend that powers them. At Vellox Studio, we build native iOS apps in Swift and SwiftUI and native Android apps in Kotlin, or a single cross-platform app with React Native when speed matters more. Typical projects include booking and scheduling systems, learning platforms, internal business tools, APIs and payment flows. Each project covers UX design, development, the backend, submission to the App Store and Google Play, a staged rollout, crash monitoring and a 30-day support window after launch. For companies in Oman, Libya and the wider Gulf, apps can be built in Arabic and English from the start. After launch, monthly releases add features and fixes, measured by retention, crash-free sessions and store ratings.",
     tagline:
       "iPhone, Android, and web apps built for people who come back, not just downloads.",
-    metaTitle: "Mobile App Development in Oman & Libya — Vellox Studio",
+    metaTitle: "Mobile App Development, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "iPhone, Android and web app development for companies in Oman, Libya and the wider Gulf, from UX design and prototyping to App Store launch and updates.",
+      "iPhone, Android and web app development for companies in Libya, Saudi Arabia, the UAE and Oman, from UX design and prototyping to App Store launch.",
     intro: [
       "We build native mobile apps (Swift/Kotlin), cross-platform apps (React Native), and the backend APIs that power them. We build booking systems, learning platforms, internal business tools, and payment flows. Mobile engagements include design, development, App Store/Play Store submission, and post-launch monitoring.",
     ],
