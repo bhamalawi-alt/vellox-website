@@ -151,28 +151,24 @@ describe("pages that used to compete for the same search", () => {
   });
 });
 
-// Oman and Libya are the markets the studio wants to win first. Every service
-// that can be delivered remotely names both in its search title. Product
-// photography needs a shoot on location, so it makes no country claim.
-describe("Oman and Libya focus", () => {
-  // The web-development hub title and ecommerce titles drop the country (owner-approved
-  // SF-02, SF-06), so they are not held to this rule.
-  const REMOTE = (slug: string) => !["visual-content", "web-development", "ecommerce"].includes(slug);
-  // Owner-approved descriptions list the four markets in brain/offers.md order.
-  const LISTS_MARKETS = (slug: string) => ["web-development", "ecommerce"].includes(slug);
-  const NAMES = { en: [/Oman/, /Libya/], ar: [/عُمان/, /ليبيا/] };
-  it("names Oman and Libya in every remote service's search title", () => {
+// Owner-approved SF-02, SF-06, SF-15: remote services name where the studio
+// works ("Libya & the Gulf") or no place at all, never "in Oman & Libya", and
+// describe the four markets in brain/offers.md order. Product photography needs
+// a shoot on location, so it makes no country claim.
+describe("market wording", () => {
+  const SF15 = ["brand-strategy", "brand-identity", "user-experience-design", "web-mobile-applications", "web-development", "ecommerce"];
+  const FOUR = { en: /Libya, Saudi Arabia, the UAE and Oman/, ar: /ليبيا والسعودية والإمارات وسلطنة عُمان/ };
+  it("the four SF-15 service titles and the two earlier ones do not say \"in Oman & Libya\"", () => {
     for (const locale of ["en", "ar"] as const) {
-      for (const service of getServices(locale).filter((s) => REMOTE(s.slug))) {
-        for (const name of NAMES[locale]) expect(service.metaTitle, `${locale} ${service.slug}`).toMatch(name);
+      for (const service of getServices(locale).filter((s) => SF15.includes(s.slug))) {
+        expect(service.metaTitle, `${locale} ${service.slug}`).not.toMatch(/in Oman (&|and) Libya|في عُمان وليبيا/);
       }
     }
   });
-  it("no longer lists Libya first and Oman last", () => {
+  it("every remote service description names the four markets", () => {
     for (const locale of ["en", "ar"] as const) {
-      for (const service of getServices(locale)) {
-        const text = [service.summary, LISTS_MARKETS(service.slug) ? "" : service.metaDescription].join(" ");
-        expect(text).not.toMatch(/Libya, Saudi Arabia, the UAE and Oman|ليبيا والسعودية والإمارات وعُمان/);
+      for (const service of getServices(locale).filter((s) => SF15.includes(s.slug))) {
+        expect(service.metaDescription, `${locale} ${service.slug}`).toMatch(FOUR[locale]);
       }
     }
   });
