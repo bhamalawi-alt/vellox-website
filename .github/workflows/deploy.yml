@@ -39,8 +39,10 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
+      # Next generates the route types (LayoutProps, PageProps) into .next/;
+      # a fresh checkout has none, so generate them before tsc.
       - name: Typecheck
-        run: bun run typecheck
+        run: bun x next typegen && bun run typecheck
 
       - name: Test
         run: bun test
