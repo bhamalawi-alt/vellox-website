@@ -44,6 +44,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "web-development",
     guides: ["how-much-does-a-website-cost", "online-store-oman-libya"],
   },
+  {
+    slug: "shopify-store-saudi-arabia",
+    live: true,
+    updated: "2026-12-03",
+    anchor: { en: "Shopify store design in Saudi Arabia", ar: "تصميم متجر Shopify في السعودية" },
+    service: "ecommerce",
+    guides: [],
+  },
 ];
 
 /** The market pages that exist and may be linked. */

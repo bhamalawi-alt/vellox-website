@@ -13,6 +13,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [UI/UX Design](https://www.velloxstudio.com/services/user-experience-design): research, wireframes, prototypes and interface design in Arabic and English.
 - [Website Design & Development](https://www.velloxstudio.com/services/web-development): fast bilingual websites built for search, with a CMS the client's team can edit.
 - [Shopify & eCommerce Store Development](https://www.velloxstudio.com/services/ecommerce): Shopify or custom online stores, with regional payment providers.
+- [Shopify Store Design in Saudi Arabia](https://www.velloxstudio.com/shopify-store-saudi-arabia): Shopify store design and setup for brands in Saudi Arabia, with Arabic and English product pages and a free store audit.
 - [Mobile & Web App Development](https://www.velloxstudio.com/services/web-mobile-applications): iOS, Android and web apps, from UX to App Store and Google Play launch.
 - [Website Design in Saudi Arabia](https://www.velloxstudio.com/website-design-saudi-arabia): Arabic and English website design and development for companies in Saudi Arabia, with a free website audit.
 - [Website Design in Libya](https://www.velloxstudio.com/website-design-libya): Arabic and English website design and development for businesses in Libya, with a free website audit.
@@ -48,6 +49,7 @@ Specialties: Brand strategy, Brand positioning, Brand naming, Brand messaging, T
 - [تصميم المواقع في السعودية](https://www.velloxstudio.com/ar/website-design-saudi-arabia): تصميم وتطوير مواقع بالعربية والإنجليزية للشركات في السعودية، مع تدقيق مجاني للموقع.
 - [تصميم المواقع في ليبيا](https://www.velloxstudio.com/ar/website-design-libya): تصميم وتطوير مواقع بالعربية والإنجليزية للأنشطة التجارية في ليبيا، مع تدقيق مجاني للموقع.
 - [المتاجر الإلكترونية](https://www.velloxstudio.com/ar/services/ecommerce)
+- [تصميم متجر Shopify في السعودية](https://www.velloxstudio.com/ar/shopify-store-saudi-arabia): تصميم وإعداد متجر Shopify لعلامات تجارية في السعودية، بصفحات منتجات بالعربية والإنجليزية وتدقيق مجاني للمتجر.
 - [تطبيقات الويب والجوال](https://www.velloxstudio.com/ar/services/web-mobile-applications)
 - [المحتوى البصري](https://www.velloxstudio.com/ar/services/visual-content)
 
