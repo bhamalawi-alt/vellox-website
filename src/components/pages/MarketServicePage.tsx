@@ -5,16 +5,22 @@ import { PageHero } from "../PageHero";
 import { BookCallLink } from "../BookCallLink";
 import { CtaArt } from "../CtaArt";
 import { loadMarketCopy, plainText, type Block, type Inline } from "../../content/market-copy";
-import { WEBSITE_DESIGN_SAUDI_ARABIA as PAGE } from "../../content/market-pages/website-design-saudi-arabia";
 import { MARKET_PAGES } from "../../content/markets";
 import { getUi } from "../../content/ui";
 import { arrow, localePath, type Locale } from "../../lib/i18n";
 import { BASE, pageMeta } from "../../lib/seo";
 import { breadcrumbLink, jsonLd, primaryCtaSoft, secondaryCta } from "./shared";
 
-// The market service page "Website design in Saudi Arabia". Its text is the
+// A market service page ("Website design in <country>"). Its text is the
 // approved Markdown (src/content/market-pages/<slug>/<locale>.md), shown as
 // written; this file only lays it out and adds the markup.
+
+export type MarketPageContent = {
+  slug: string;
+  title: Record<Locale, string>;
+  description: Record<Locale, string>;
+  country: string;
+};
 
 type LinkItem = Extract<Inline, { kind: "link" }>;
 
@@ -23,7 +29,7 @@ const linkClass =
 const buttonClass =
   "inline-flex h-12 items-center gap-3 rounded-full bg-ink px-7 text-sm uppercase tracking-[0.12em] text-white transition-colors hover:bg-brand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink";
 
-export function marketServiceMetadata(locale: Locale): Metadata {
+export function marketServiceMetadata(locale: Locale, PAGE: MarketPageContent): Metadata {
   return pageMeta({
     title: PAGE.title[locale],
     description: PAGE.description[locale],
@@ -74,7 +80,7 @@ function buttonLinks(block: Block): LinkItem[] | null {
   return links.length ? links : null;
 }
 
-export function MarketServicePage({ locale }: { locale: Locale }) {
+export function MarketServicePage({ locale, page: PAGE }: { locale: Locale; page: MarketPageContent }) {
   const copy = loadMarketCopy(PAGE.slug, locale);
   const ui = getUi(locale);
   const href = (path: string) => localePath(locale, path);
