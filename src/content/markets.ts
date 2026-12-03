@@ -36,6 +36,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "web-development",
     guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company"],
   },
+  {
+    slug: "website-design-libya",
+    live: true,
+    updated: "2026-12-03",
+    anchor: { en: "Website design in Libya", ar: "تصميم المواقع في ليبيا" },
+    service: "web-development",
+    guides: ["how-much-does-a-website-cost", "online-store-oman-libya"],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
