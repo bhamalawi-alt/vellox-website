@@ -30,8 +30,8 @@ export type MarketPage = {
 export const MARKET_PAGES: MarketPage[] = [
   {
     slug: "website-design-saudi-arabia",
-    live: false,
-    updated: "",
+    live: true,
+    updated: "2026-12-06",
     anchor: { en: "Website design in Saudi Arabia", ar: "تصميم المواقع في السعودية" },
     service: "web-development",
     guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company"],
