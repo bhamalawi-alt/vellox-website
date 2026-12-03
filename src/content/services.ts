@@ -60,12 +60,12 @@ export const SERVICES: ServiceEntry[] = [
     slug: "brand-identity",
     outcome: "A logo, identity, and brand book",
     index: 2,
-    updated: "2026-11-29",
+    updated: "2026-12-04",
     title: "Brand Identity",
     heading: "Brand Identity & Logo Design",
     summaryHeading: "What does brand identity design include?",
     summary:
-      "Brand identity design is the visual system that makes a company recognisable everywhere it appears: the logo, colours, typography, imagery, packaging and the rules that hold them together. At Vellox Studio, an identity project typically runs 6 to 10 weeks, moving from exploration and refinement to a complete design system and a brand book your team can use without us. We design identities that work in both Arabic and English, including bilingual logo lockups and type pairings that hold up in both scripts, from a small app icon to a large sign. For companies in Oman, Libya and the wider Gulf, that means one consistent brand across social media, the website, printed material and packaging. Identity work is strongest when it follows a brand strategy, so the visuals express a clear position rather than a passing trend.",
+      "Brand identity design is the visual system that makes a company recognisable everywhere it appears: the logo, colours, typography, imagery, packaging and the rules that hold them together. At Vellox Studio, an identity project typically runs 6 to 10 weeks, moving from exploration and refinement to a complete design system and a brand book your team can use without us. We design identities that work in both Arabic and English, including bilingual logo lockups and type pairings that hold up in both scripts, from a small app icon to a large sign. For companies in Libya, Saudi Arabia, the UAE and Oman, that means one consistent brand across social media, the website, printed material and packaging. Identity work is strongest when it follows a brand strategy, so the visuals express a clear position rather than a passing trend.",
     tagline:
       "Logo, color, typography, imagery, and the design system that holds it all together.",
     metaTitle: "Brand Identity Design, Libya & the Gulf — Vellox Studio",
@@ -73,6 +73,7 @@ export const SERVICES: ServiceEntry[] = [
       "Brand identity and logo design for companies in Libya, Saudi Arabia, the UAE and Oman: logo, colors, typography, packaging and a brand book for your team.",
     intro: [
       "Brand identity is the visual translation of strategy — the logo, colors, typography, imagery, and design system that make your brand recognizable in any context. We design identities that work on a 16-pixel favicon and a 16-meter billboard, in print and on screen, today and in five years. Identity engagements typically run 6–10 weeks and include exploration, refinement, system design, and a comprehensive brand book. The deliverable is a system your team can use and extend without us in the room.",
+      "We work remotely with companies in Libya, Saudi Arabia, the UAE and Oman, and the same studio can build the website that carries the new identity.",
     ],
     included: [
       "Brand Identity Design",
@@ -142,12 +143,12 @@ export const SERVICES: ServiceEntry[] = [
     slug: "web-development",
     outcome: "A fast site your team can edit",
     index: 5,
-    updated: "2026-12-03",
+    updated: "2026-12-04",
     title: "Web Development",
     heading: "Website Design & Development",
     summaryHeading: "What is included in website design and development?",
     summary:
-      "Website design and development is the work of planning, designing and building a website that loads fast, ranks in search and turns visitors into enquiries. At Vellox Studio, we build websites in Next.js and TypeScript by default, from marketing sites to web applications and content platforms. Every website ships with a responsive mobile-first design, accessibility, search basics such as titles, descriptions and a sitemap, analytics, and a content management system your team can use to update pages without calling us. For companies in Oman, Libya and the wider Gulf, we build bilingual sites with proper right-to-left Arabic layouts and separate pages for each language, so both versions can rank on Google. After launch, an optional maintenance plan covers security updates, fixes, performance monitoring and small improvements.",
+      "Website design and development is the work of planning, designing and building a website that loads fast, ranks in search and turns visitors into enquiries. At Vellox Studio, we build websites in Next.js and TypeScript by default, from marketing sites to web applications and content platforms. Every website ships with a responsive mobile-first design, accessibility, search basics such as titles, descriptions and a sitemap, analytics, and a content management system your team can use to update pages without calling us. For companies in Libya, Saudi Arabia, the UAE and Oman, we build bilingual sites with proper right-to-left Arabic layouts and separate pages for each language, so both versions can rank on Google. After launch, an optional maintenance plan covers security updates, fixes, performance monitoring and small improvements.",
     tagline:
       "Websites that load fast, rank well, and your team can edit without calling us.",
     metaTitle: "Web Design & Development, Libya & the Gulf — Vellox Studio",
@@ -155,6 +156,7 @@ export const SERVICES: ServiceEntry[] = [
       "Website design and development for companies in Libya, Saudi Arabia, the UAE and Oman: fast Arabic and English sites built for search and easy to edit.",
     intro: [
       "Web development at Vellox covers everything from marketing sites to multi-tenant SaaS platforms. We build in Next.js, TypeScript, and Prisma by default — a stack that's fast, SEO-friendly, and easy to hire for. Every engagement ships with responsive design, accessibility, Core Web Vitals in the green, analytics, and a CMS your team can use without us. We don't disappear at launch: a maintenance retainer covers ongoing improvements.",
+      "Vellox Studio is a remote studio: we work with companies in Libya, Saudi Arabia, the UAE and Oman online and on WhatsApp, in Arabic or English.",
     ],
     included: [
       "Website Development",
@@ -171,12 +173,12 @@ export const SERVICES: ServiceEntry[] = [
     slug: "ecommerce",
     outcome: "A store that takes orders from day one",
     index: 6,
-    updated: "2026-12-03",
+    updated: "2026-12-04",
     title: "eCommerce",
     heading: "Shopify & eCommerce Store Development",
     summaryHeading: "What does eCommerce website development include?",
     summary:
-      "eCommerce website development is the design and build of an online store that takes orders, accepts payments and is easy for your team to run day to day. At Vellox Studio, we build stores on Shopify, which suits most businesses and launches quickly, or custom-built when a business needs subscriptions, marketplaces, B2B pricing or other models Shopify does not support. Work includes product data and collections, search, checkout, migration from platforms such as WooCommerce or Magento, and payment integration with Stripe or regional providers such as Checkout.com, PayTabs, Tap and mada. For brands in Oman, Libya and the wider Gulf, stores can run in Arabic and English. After launch, an optional conversion programme tests product pages, checkout and mobile experience to grow revenue from the visitors you already have.",
+      "eCommerce website development is the design and build of an online store that takes orders, accepts payments and is easy for your team to run day to day. At Vellox Studio, we build stores on Shopify, which suits most businesses and launches quickly, or custom-built when a business needs subscriptions, marketplaces, B2B pricing or other models Shopify does not support. Work includes product data and collections, search, checkout, migration from platforms such as WooCommerce or Magento, and payment integration with Stripe or regional providers such as Checkout.com, PayTabs, Tap and mada. For brands in Libya, Saudi Arabia, the UAE and Oman, stores can run in Arabic and English. After launch, an optional conversion programme tests product pages, checkout and mobile experience to grow revenue from the visitors you already have.",
     tagline:
       "Online stores built to sell — on Shopify or custom-built — and tuned for revenue after launch.",
     metaTitle: "Shopify & eCommerce Store Development — Vellox Studio",
@@ -184,6 +186,7 @@ export const SERVICES: ServiceEntry[] = [
       "Online store design and development on Shopify or custom-built, for brands in Libya, Saudi Arabia, the UAE and Oman. Built to take orders from day one.",
     intro: [
       "eCommerce is where brand, UX, and engineering converge on a single metric: revenue. We build Shopify stores, custom headless storefronts, multi-vendor marketplaces, and B2B portals — each engineered for the specific business model it serves. We don't just build and leave: after launch, a CRO retainer keeps testing and improving conversion.",
+      "We work remotely with brands in Libya, Saudi Arabia, the UAE and Oman, and set up payments and shipping for the market each store sells in.",
     ],
     included: [
       "Shopify Stores",
