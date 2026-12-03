@@ -52,6 +52,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "ecommerce",
     guides: [],
   },
+  {
+    slug: "brand-identity-saudi-arabia",
+    live: true,
+    updated: "2026-12-03",
+    anchor: { en: "Brand identity in Saudi Arabia", ar: "الهوية البصرية في السعودية" },
+    service: "brand-identity",
+    guides: [],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
