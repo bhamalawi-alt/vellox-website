@@ -101,3 +101,18 @@ describe("interleaveGalleries", () => {
     expect(interleaveGalleries([project("A", ["a1"])])[0].alt).toBe("A");
   });
 });
+
+describe("search description and link sentence", () => {
+  it("reads them from the file of the page's own language and never borrows the English ones", () => {
+    const en = readProjects(DIR, "en").find((p) => p.slug === "a")!;
+    const ar = readProjects(DIR, "ar").find((p) => p.slug === "a")!;
+    expect(en.metaDescription).toBe("English search description.");
+    expect(en.linkSentence).toBe("See [our page](/services/brand-identity).");
+    expect(ar.metaDescription).toBe("");
+    expect(ar.linkSentence).toBe("");
+  });
+  it("defaults both to empty", () => {
+    const b = readProjects(DIR, "en").find((p) => p.slug === "b")!;
+    expect([b.metaDescription, b.linkSentence]).toEqual(["", ""]);
+  });
+});

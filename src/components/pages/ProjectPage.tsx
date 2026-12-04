@@ -12,6 +12,7 @@ import { englishAttrs, getProject, getProjects, paragraphs, projectShareImage, s
 import { imageSize, imageSources } from "../../lib/project-images";
 import { BASE, fitDescription, pageMeta, projectTitle } from "../../lib/seo";
 import { CtaArt } from "../CtaArt";
+import { RichText } from "./ArticlePage";
 import { breadcrumbLink, jsonLd, primaryCtaSoft } from "./shared";
 
 // A static export needs at least one generated route, so with no published
@@ -33,7 +34,9 @@ export function projectMetadata(locale: Locale, slug: string): Metadata {
     // CMS summaries are one sentence; the tail gives the snippet the studio
     // name and the services, which the summary alone leaves out. When the two
     // together would be cut off in search results, the summary goes alone.
-    description: fitDescription(ui.projectDescription(project.summary, project.tags, project.industry), project.summary),
+    description:
+      project.metaDescription ||
+      fitDescription(ui.projectDescription(project.summary, project.tags, project.industry), project.summary),
     path: `/portfolio/${project.slug}`,
     locale,
   });
@@ -172,7 +175,7 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
         </div>
       </section>
 
-      {project.body || project.results.length > 0 ? (
+      {project.body || project.linkSentence || project.results.length > 0 ? (
         <section className="bg-bg py-20 text-ink md:py-28">
           <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 md:grid-cols-12">
             <div className="space-y-6 md:col-span-8">
@@ -182,6 +185,11 @@ export function ProjectPage({ locale, slug }: { locale: Locale; slug: string }) 
                   {p}
                 </p>
               ))}
+              {project.linkSentence ? (
+                <p className="text-lg leading-relaxed md:text-xl">
+                  <RichText text={project.linkSentence} locale={locale} />
+                </p>
+              ) : null}
             </div>
             {project.results.length > 0 ? (
               <aside className="md:col-span-4">

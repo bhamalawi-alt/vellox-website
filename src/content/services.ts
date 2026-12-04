@@ -74,6 +74,7 @@ export const SERVICES: ServiceEntry[] = [
     intro: [
       "Brand identity is the visual translation of strategy — the logo, colors, typography, imagery, and design system that make your brand recognizable in any context. We design identities that work on a 16-pixel favicon and a 16-meter billboard, in print and on screen, today and in five years. Identity engagements typically run 6–10 weeks and include exploration, refinement, system design, and a comprehensive brand book. The deliverable is a system your team can use and extend without us in the room.",
       "We work remotely with companies in Libya, Saudi Arabia, the UAE and Oman, and the same studio can build the website that carries the new identity.",
+      "Identity projects you can look through: the [ORYX brand identity](/portfolio/oryx) for a software platform in Libya, the [AMANK brand identity](/portfolio/amank) for a medical services and logistics company, and the [CROWD RACING brand identity](/portfolio/crowd-racing) for a motorsport brand in Saudi Arabia.",
     ],
     included: [
       "Brand Identity Design",

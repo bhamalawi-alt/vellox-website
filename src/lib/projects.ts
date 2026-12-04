@@ -25,6 +25,12 @@ export type Project = {
   /** Search result title for the project page. Empty = built from the first
    *  service and the industry (see projectTitle in seo.ts). */
   metaTitle: string;
+  /** Search result description. Empty = built from the summary (see
+   *  projectMetadata). Like metaTitle, never borrowed from English. */
+  metaDescription: string;
+  /** One sentence under the project story, written with [words](/path) links.
+   *  Never borrowed from English. Empty = no sentence. */
+  linkSentence: string;
   /** ISO date (YYYY-MM-DD) of the last real edit, for the sitemap; "" if unset. */
   updated: string;
   order: number;
@@ -79,6 +85,8 @@ function merge(en: Raw, loc: Raw | undefined): { data: Raw; fallback: FallbackFi
     title: text("title", en.title, loc?.title),
     // Never borrowed from English: an Arabic page falls back to the built title.
     metaTitle: filled(loc?.metaTitle) ? loc.metaTitle : "",
+    metaDescription: filled(loc?.metaDescription) ? loc.metaDescription : "",
+    linkSentence: filled(loc?.linkSentence) ? loc.linkSentence : "",
     industry: text("industry", en.industry, loc?.industry),
     location: text("location", en.location, loc?.location),
     tags,
@@ -110,6 +118,8 @@ function build(slug: string, locale: Locale, en: Raw, loc: Raw | undefined): Pro
     fallbackFields: fallback,
     title: data.title ?? "Untitled project",
     metaTitle: data.metaTitle?.trim() ?? "",
+    metaDescription: data.metaDescription?.trim() ?? "",
+    linkSentence: data.linkSentence?.trim() ?? "",
     updated: /^\d{4}-\d{2}-\d{2}/.test(en.updated ?? "") ? en.updated!.slice(0, 10) : "",
     order: data.order ?? 999,
     published: en.published ?? true,
