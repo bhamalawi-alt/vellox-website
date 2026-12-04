@@ -31,7 +31,7 @@ export const COPY = {
     {
       "num": "05",
       "title": "B2B & Enterprise Portals",
-      "body": "Build commerce experiences for B2B. We handle account-based pricing, custom catalogs, quote workflows, POs, multi-tier approvals, ERP integration, and the complex permissioning B2B requires. B2B portals are usually headless builds with strict SLA requirements. The deliverable is a portal your sales team and your customers actually want to use.",
+      "body": "Build commerce experiences for B2B. We handle account-based pricing, custom catalogs, quote workflows, POs, multi-tier approvals, integration with your accounting and stock systems, and the complex permissioning B2B requires. B2B portals are usually headless builds with strict SLA requirements. The deliverable is a portal your sales team and your customers actually want to use.",
     },
     {
       "num": "06",

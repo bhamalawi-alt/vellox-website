@@ -31,7 +31,7 @@ export const COPY = {
     {
       "num": "05",
       "title": "API Integrations",
-      "body": "Connect your website or app to the systems it needs to talk to. We integrate with CRMs (HubSpot, Salesforce), ERPs, payment processors, shipping APIs, marketing tools, and internal systems. Integration work includes authentication, error handling, retry logic, monitoring, and documentation. Good integrations are invisible — they just work, even when the upstream API changes.",
+      "body": "Connect your website or app to the systems it needs to talk to. We integrate with CRMs (HubSpot, Salesforce), accounting and stock systems, payment processors, shipping APIs, marketing tools, and internal systems. Integration work includes authentication, error handling, retry logic, monitoring, and documentation. Good integrations are invisible — they just work, even when the upstream API changes.",
     },
     {
       "num": "06",

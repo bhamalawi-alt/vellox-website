@@ -8,6 +8,7 @@ import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
 import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
+import { getProjects } from "../lib/projects";
 
 // Search-result limits: Google cuts titles after about 60 characters and
 // descriptions after about 160. Below 110 a description wastes the space.
@@ -70,6 +71,13 @@ describe("studio pages name only the promoted services", () => {
       ];
       for (const text of texts) expect(text).not.toMatch(RETIRED);
       for (const title of [texts[0], texts[2], texts[4], texts[6]]) expect(title.length).toBeLessThanOrEqual(TITLE_MAX);
+    });
+    it(`${locale}: contact page, About facts and project cards`, () => {
+      expect(JSON.stringify(contactCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      expect(JSON.stringify(getUi(locale).facts)).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      for (const p of getProjects(locale)) {
+        expect(`${p.industry} ${p.summary}`, p.slug).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      }
     });
     it(`${locale}: home page copy and footer`, () => {
       expect(JSON.stringify(homeCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
