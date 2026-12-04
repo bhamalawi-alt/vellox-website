@@ -9,6 +9,7 @@ import { getFaq } from "./faq";
 import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
 import { getProjects } from "../lib/projects";
+import { getLiveMarketPages } from "./markets";
 
 // Search-result limits: Google cuts titles after about 60 characters and
 // descriptions after about 160. Below 110 a description wastes the space.
@@ -395,4 +396,46 @@ describe("service answer passages", () => {
       expect(words(service.summary)).toBeLessThanOrEqual(170);
     });
   }
+});
+
+// SF-16: the project pages carry their own search title and description, a
+// link sentence and cover alt text that names the project.
+describe("project pages", () => {
+  for (const locale of ["en", "ar"] as const) {
+    const projects = getProjects(locale);
+    it(`${locale}: every project has a description of 110 to 160 characters and no retired word`, () => {
+      expect(projects.length).toBeGreaterThan(0);
+      for (const p of projects) {
+        expect(p.metaDescription.length, p.slug).toBeGreaterThanOrEqual(DESC_MIN);
+        expect(p.metaDescription.length, p.slug).toBeLessThanOrEqual(DESC_MAX);
+        expect(`${p.metaTitle} ${p.metaDescription} ${p.linkSentence} ${p.coverAlt}`, p.slug).not.toMatch(
+          /\b(ERP|ERPNext|Odoo|Frappe)\b/i,
+        );
+        if (p.metaTitle) expect(p.metaTitle.length, p.slug).toBeLessThanOrEqual(TITLE_MAX);
+      }
+    });
+    it(`${locale}: the link sentence points at the brand identity page and only at pages that exist`, () => {
+      const live = getLiveMarketPages().map((m) => `/${m.slug}`);
+      for (const p of projects) {
+        const links = [...p.linkSentence.matchAll(/\]\((\/[^)\s]+)\)/g)].map((m) => m[1].replace(/^\/ar(?=\/)/, ""));
+        expect(links, p.slug).toContain("/services/brand-identity");
+        for (const link of links) {
+          expect(link === "/services/brand-identity" || live.includes(link), `${p.slug} ${link}`).toBe(true);
+          if (locale === "ar") expect(p.linkSentence).toContain(`](/ar${link})`);
+        }
+      }
+    });
+    it(`${locale}: the brand identity page links to ORYX, AMANK and CROWD RACING, not to Art House Kindergarten`, () => {
+      const intro = getServices(locale).find((s) => s.slug === "brand-identity")!.intro.join(" ");
+      const prefix = locale === "ar" ? "/ar" : "";
+      for (const slug of ["oryx", "amank", "crowd-racing"]) expect(intro).toContain(`](${prefix}/portfolio/${slug})`);
+      expect(intro).not.toContain("art-house");
+    });
+  }
+  it("names the project in each cover alt text, and the Arabic title is not the English one", () => {
+    for (const p of getProjects("en")) expect(p.coverAlt.toLowerCase(), p.slug).toContain(p.title.toLowerCase());
+    expect(getProjects("ar").find((p) => p.slug === "oryx")!.metaTitle).not.toBe(
+      getProjects("en").find((p) => p.slug === "oryx")!.metaTitle,
+    );
+  });
 });
