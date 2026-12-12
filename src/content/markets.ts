@@ -15,6 +15,9 @@ import type { Locale } from "../lib/i18n";
 
 export type MarketPage = {
   slug: string;
+  /** The URL path when it is not `/<slug>` (the social media add-on lives
+   *  under /services). Routes, sitemap and links all follow it. */
+  path?: string;
   live: boolean;
   /** ISO date of the last content edit, for the sitemap. Required once live. */
   updated: string;
@@ -92,7 +95,21 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "brand-identity",
     guides: ["brand-identity-cost-oman-libya"],
   },
+  {
+    slug: "social-media-video",
+    path: "/services/social-media-video",
+    live: true,
+    updated: "2027-01-31",
+    anchor: { en: "Social media content and video", ar: "محتوى وفيديو للتواصل الاجتماعي" },
+    service: "visual-content",
+    guides: [],
+  },
 ];
+
+/** The English URL path of a market page. */
+export function marketPath(page: Pick<MarketPage, "slug" | "path">): string {
+  return page.path ?? `/${page.slug}`;
+}
 
 /** The market pages that exist and may be linked. */
 export function getLiveMarketPages(pages: MarketPage[] = MARKET_PAGES): MarketPage[] {

@@ -17,9 +17,12 @@ import { breadcrumbLink, jsonLd, primaryCtaSoft, secondaryCta } from "./shared";
 
 export type MarketPageContent = {
   slug: string;
+  /** English URL path when it is not `/<slug>`. */
+  path?: string;
   title: Record<Locale, string>;
   description: Record<Locale, string>;
-  country: string;
+  /** One country, or several when the page serves more than one. */
+  country: string | string[];
   /** Named in the Service markup; defaults to website design. */
   serviceType?: string;
 };
@@ -35,7 +38,7 @@ export function marketServiceMetadata(locale: Locale, PAGE: MarketPageContent): 
   return pageMeta({
     title: PAGE.title[locale],
     description: PAGE.description[locale],
-    path: `/${PAGE.slug}`,
+    path: PAGE.path ?? `/${PAGE.slug}`,
     locale,
   });
 }
@@ -88,7 +91,7 @@ export function MarketServicePage({ locale, page: PAGE }: { locale: Locale; page
   const href = (path: string) => localePath(locale, path);
   const glyph = arrow(locale);
   const market = MARKET_PAGES.find((m) => m.slug === PAGE.slug);
-  const url = BASE + href(`/${PAGE.slug}`);
+  const url = BASE + href(PAGE.path ?? `/${PAGE.slug}`);
 
   const blocks = copy.blocks;
   const h1 = blocks.find((b) => b.kind === "h1");
@@ -131,7 +134,9 @@ export function MarketServicePage({ locale, page: PAGE }: { locale: Locale; page
         inLanguage: locale,
         serviceType: PAGE.serviceType ?? "Website design and development",
         provider: { "@id": `${BASE}/#organization` },
-        areaServed: { "@type": "Country", name: PAGE.country },
+        areaServed: (Array.isArray(PAGE.country) ? PAGE.country : [PAGE.country]).length === 1
+          ? { "@type": "Country", name: [PAGE.country].flat()[0] }
+          : [PAGE.country].flat().map((name) => ({ "@type": "Country", name })),
       },
       {
         "@type": "WebPage",

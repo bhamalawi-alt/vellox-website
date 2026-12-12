@@ -8,6 +8,7 @@ import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
 import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
+import { getLiveMarketPages, marketPath } from "./markets";
 
 // Search-result limits: Google cuts titles after about 60 characters and
 // descriptions after about 160. Below 110 a description wastes the space.
@@ -90,7 +91,11 @@ describe("llms.txt", () => {
     expect(text.split("\n")[2]).toMatch(/Shopify/);
   });
   it("links only to listed services and listed guides", () => {
-    const services = new Set(getListedServices("en").map((s) => `/services/${s.slug}`));
+    // A live market page may sit under /services (the social media add-on).
+    const services = new Set([
+      ...getListedServices("en").map((s) => `/services/${s.slug}`),
+      ...getLiveMarketPages().map(marketPath).filter((p) => p.startsWith("/services/")),
+    ]);
     const guides = new Set(getListedArticles("en").map((a) => `/insights/${a.slug}`));
     const linked = paths.map(strip);
     for (const p of linked.filter((x) => x.startsWith("/services/"))) expect(services.has(p), p).toBe(true);
