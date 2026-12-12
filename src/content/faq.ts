@@ -22,6 +22,7 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "How long does a brand identity take?", a: "Identity engagements typically run 6–10 weeks, from exploration and refinement to the full design system and brand book." },
       { q: "Do you design Arabic and English logos?", a: "Yes. We design identities that work in Arabic and English, including bilingual logo lockups and type choices that hold up in both scripts." },
       { q: "How much does a logo and brand identity cost?", a: "It depends on how much you need: a logo alone, or a full identity with colours, typography, stationery, packaging and a brand book. After a short call we send a written proposal with the price, the deliverables and the timeline." },
+      { q: "Do you design brand identities for companies in Saudi Arabia and the UAE?", a: "Yes. We design identities in Arabic and English for companies in Libya, Saudi Arabia, the UAE and Oman. We are a remote studio with no office to visit; the work and follow-up happen online and on WhatsApp." },
     ],
     "user-experience-design": [
       { q: "How long does UI/UX design take?", a: "UX engagements run 4–12 weeks depending on scope, and ship with everything engineering needs to build without guessing." },
@@ -37,11 +38,13 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "How much does a website cost?", a: "It depends mainly on the number of pages, whether the design is custom, the languages, and features such as payments or bookings. Our guide to website cost lists typical market ranges; your own price comes in a written proposal after a short call." },
       { q: "Can the website be in Arabic and English?", a: "Yes. We build bilingual sites with proper right-to-left Arabic layouts, separate pages for each language and search settings so both versions rank on Google." },
       { q: "Can we edit the website ourselves?", a: "Yes. Every site ships with a content management system your team can use to update text, images and projects without calling us." },
+      { q: "Do you build websites for companies in Saudi Arabia and the UAE?", a: "Yes. We build Arabic and English websites for companies in Libya, Saudi Arabia, the UAE and Oman. There is no office to visit: the work and follow-up happen online and on WhatsApp." },
     ],
     ecommerce: [
       { q: "Shopify or a custom store: which is right for us?", a: "Shopify suits most stores and is quick to launch. A custom build makes sense for subscriptions, marketplaces, B2B pricing or anything Shopify cannot do. We recommend one after looking at your business model." },
       { q: "Can you connect local payment methods?", a: "Yes. We integrate Stripe and regional processors such as Checkout.com, PayTabs, Tap and mada, depending on where you sell." },
       { q: "How much does an online store cost?", a: "It depends on the platform (Shopify or a custom build), the number of products, the payment and shipping integrations, and any data moved from an old store. After a short call we send a written proposal with the price, the deliverables and the timeline." },
+      { q: "Do you build online stores for brands in Saudi Arabia and the UAE?", a: "Yes. We build stores in Arabic and English for brands in Libya, Saudi Arabia, the UAE and Oman. We are a remote studio, so the work and follow-up happen online and on WhatsApp." },
     ],
     "web-mobile-applications": [
       { q: "Do you build iPhone and Android apps?", a: "Yes. We build native iOS and Android apps, or one cross-platform app with React Native when speed matters, plus the backend that powers them." },
@@ -67,6 +70,7 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "كم يستغرق تصميم الهوية البصرية؟", a: "يستغرق مشروع الهوية عادةً من 6 إلى 10 أسابيع، من الاستكشاف والتطوير إلى نظام التصميم الكامل ودليل الهوية." },
       { q: "هل تصممون شعارات بالعربية والإنجليزية؟", a: "نعم. نصمم هويات تعمل بالعربية والإنجليزية، بما في ذلك الشعارات ثنائية اللغة واختيار خطوط تناسب الكتابتين." },
       { q: "كم تكلفة تصميم الشعار والهوية البصرية؟", a: "يعتمد ذلك على ما تحتاجه: شعار فقط، أو هوية كاملة تشمل الألوان والخطوط والمطبوعات والتغليف ودليل الهوية. بعد مكالمة قصيرة نرسل عرضًا مكتوبًا يتضمن السعر والمخرجات والجدول الزمني." },
+      { q: "هل تصممون هويات بصرية لشركات في السعودية والإمارات؟", a: "نعم. نصمم هويات بالعربية والإنجليزية لشركات في ليبيا والسعودية والإمارات وسلطنة عُمان. نعمل عن بُعد وليس لنا مكتب تزوره، والعمل والمتابعة يجريان عبر الإنترنت وواتساب." },
     ],
     "user-experience-design": [
       { q: "كم يستغرق تصميم واجهات وتجربة المستخدم؟", a: "يستغرق المشروع من 4 إلى 12 أسبوعًا بحسب النطاق، ويُسلَّم مع كل ما يحتاجه المطورون للبناء من دون تخمين." },
@@ -82,11 +86,13 @@ export const FAQ: Record<Locale, Record<string, FaqItem[]>> = {
       { q: "كم تكلفة تصميم موقع إلكتروني؟", a: "يعتمد ذلك أساسًا على عدد الصفحات، وهل التصميم خاص أم بقالب جاهز، وعدد اللغات، والخصائص مثل الدفع الإلكتروني أو الحجوزات. يعرض دليلنا عن تكلفة المواقع نطاقات السوق المعتادة، أما سعرك فيأتي في عرض مكتوب بعد مكالمة قصيرة." },
       { q: "هل يمكن أن يكون الموقع بالعربية والإنجليزية؟", a: "نعم. نبني مواقع ثنائية اللغة بتصميم عربي صحيح من اليمين إلى اليسار، وصفحات مستقلة لكل لغة، وإعدادات بحث تجعل النسختين تظهران في Google." },
       { q: "هل نستطيع تعديل الموقع بأنفسنا؟", a: "نعم. يُسلَّم كل موقع مع نظام إدارة محتوى يستخدمه فريقك لتحديث النصوص والصور والمشاريع من دون الرجوع إلينا." },
+      { q: "هل تصممون مواقع لشركات في السعودية والإمارات؟", a: "نعم. نبني مواقع بالعربية والإنجليزية لشركات في ليبيا والسعودية والإمارات وسلطنة عُمان. ليس لنا مكتب تزوره، فالعمل والمتابعة يجريان عبر الإنترنت وواتساب." },
     ],
     ecommerce: [
       { q: "Shopify أم متجر مخصص: أيهما يناسبنا؟", a: "يناسب Shopify معظم المتاجر ويُطلق بسرعة. أما المتجر المخصص فمناسب للاشتراكات والأسواق متعددة البائعين وتسعير الشركات وكل ما لا يدعمه Shopify. نوصي بأحدهما بعد دراسة نموذج عملك." },
       { q: "هل تربطون وسائل الدفع المحلية؟", a: "نعم. نربط Stripe والمعالجات الإقليمية مثل Checkout.com وPayTabs وTap وmada بحسب البلد الذي تبيع فيه." },
       { q: "كم تكلفة تصميم متجر إلكتروني؟", a: "يعتمد ذلك على المنصة (Shopify أو متجر مخصص)، وعدد المنتجات، وربط وسائل الدفع والشحن، وأي بيانات تُنقل من متجر قديم. بعد مكالمة قصيرة نرسل عرضًا مكتوبًا يتضمن السعر والمخرجات والجدول الزمني." },
+      { q: "هل تصممون متاجر إلكترونية لعلامات تجارية في السعودية والإمارات؟", a: "نعم. نبني متاجر بالعربية والإنجليزية لعلامات تجارية في ليبيا والسعودية والإمارات وسلطنة عُمان. ولأننا نعمل عن بُعد، يجري العمل والمتابعة عبر الإنترنت وواتساب." },
     ],
     "web-mobile-applications": [
       { q: "هل تبرمجون تطبيقات iPhone وAndroid؟", a: "نعم. نبني تطبيقات iOS وAndroid أصلية، أو تطبيقًا واحدًا متعدد المنصات بـ React Native عندما تهم السرعة، مع البنية الخلفية التي تشغّلها." },

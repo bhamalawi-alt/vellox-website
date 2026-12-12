@@ -8,6 +8,8 @@ import type { Locale } from "../lib/i18n";
 import { getFaq } from "./faq";
 import { articleLinks, getArticle, getArticles, getArticlesForService, getListedArticles, getRelatedArticles, isListedArticle } from "./articles";
 import { getUi } from "./ui";
+import { getProjects } from "../lib/projects";
+import { getLiveMarketPages } from "./markets";
 
 // Search-result limits: Google cuts titles after about 60 characters and
 // descriptions after about 160. Below 110 a description wastes the space.
@@ -70,6 +72,13 @@ describe("studio pages name only the promoted services", () => {
       ];
       for (const text of texts) expect(text).not.toMatch(RETIRED);
       for (const title of [texts[0], texts[2], texts[4], texts[6]]) expect(title.length).toBeLessThanOrEqual(TITLE_MAX);
+    });
+    it(`${locale}: contact page, About facts and project cards`, () => {
+      expect(JSON.stringify(contactCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      expect(JSON.stringify(getUi(locale).facts)).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      for (const p of getProjects(locale)) {
+        expect(`${p.industry} ${p.summary}`, p.slug).not.toMatch(/ERP|Frappe|Odoo|ERPNext/);
+      }
     });
     it(`${locale}: home page copy and footer`, () => {
       expect(JSON.stringify(homeCopy(locale))).not.toMatch(/ERP|Frappe|Odoo|erp-implementation/);
@@ -151,28 +160,24 @@ describe("pages that used to compete for the same search", () => {
   });
 });
 
-// Oman and Libya are the markets the studio wants to win first. Every service
-// that can be delivered remotely names both in its search title. Product
-// photography needs a shoot on location, so it makes no country claim.
-describe("Oman and Libya focus", () => {
-  // The web-development hub title and ecommerce titles drop the country (owner-approved
-  // SF-02, SF-06), so they are not held to this rule.
-  const REMOTE = (slug: string) => !["visual-content", "web-development", "ecommerce"].includes(slug);
-  // Owner-approved descriptions list the four markets in brain/offers.md order.
-  const LISTS_MARKETS = (slug: string) => ["web-development", "ecommerce"].includes(slug);
-  const NAMES = { en: [/Oman/, /Libya/], ar: [/عُمان/, /ليبيا/] };
-  it("names Oman and Libya in every remote service's search title", () => {
+// Owner-approved SF-02, SF-06, SF-15: remote services name where the studio
+// works ("Libya & the Gulf") or no place at all, never "in Oman & Libya", and
+// describe the four markets in brain/offers.md order. Product photography needs
+// a shoot on location, so it makes no country claim.
+describe("market wording", () => {
+  const SF15 = ["brand-strategy", "brand-identity", "user-experience-design", "web-mobile-applications", "web-development", "ecommerce"];
+  const FOUR = { en: /Libya, Saudi Arabia, the UAE and Oman/, ar: /ليبيا والسعودية والإمارات وسلطنة عُمان/ };
+  it("the four SF-15 service titles and the two earlier ones do not say \"in Oman & Libya\"", () => {
     for (const locale of ["en", "ar"] as const) {
-      for (const service of getServices(locale).filter((s) => REMOTE(s.slug))) {
-        for (const name of NAMES[locale]) expect(service.metaTitle, `${locale} ${service.slug}`).toMatch(name);
+      for (const service of getServices(locale).filter((s) => SF15.includes(s.slug))) {
+        expect(service.metaTitle, `${locale} ${service.slug}`).not.toMatch(/in Oman (&|and) Libya|في عُمان وليبيا/);
       }
     }
   });
-  it("no longer lists Libya first and Oman last", () => {
+  it("every remote service description names the four markets", () => {
     for (const locale of ["en", "ar"] as const) {
-      for (const service of getServices(locale)) {
-        const text = [service.summary, LISTS_MARKETS(service.slug) ? "" : service.metaDescription].join(" ");
-        expect(text).not.toMatch(/Libya, Saudi Arabia, the UAE and Oman|ليبيا والسعودية والإمارات وعُمان/);
+      for (const service of getServices(locale).filter((s) => SF15.includes(s.slug))) {
+        expect(service.metaDescription, `${locale} ${service.slug}`).toMatch(FOUR[locale]);
       }
     }
   });
@@ -391,4 +396,46 @@ describe("service answer passages", () => {
       expect(words(service.summary)).toBeLessThanOrEqual(170);
     });
   }
+});
+
+// SF-16: the project pages carry their own search title and description, a
+// link sentence and cover alt text that names the project.
+describe("project pages", () => {
+  for (const locale of ["en", "ar"] as const) {
+    const projects = getProjects(locale);
+    it(`${locale}: every project has a description of 110 to 160 characters and no retired word`, () => {
+      expect(projects.length).toBeGreaterThan(0);
+      for (const p of projects) {
+        expect(p.metaDescription.length, p.slug).toBeGreaterThanOrEqual(DESC_MIN);
+        expect(p.metaDescription.length, p.slug).toBeLessThanOrEqual(DESC_MAX);
+        expect(`${p.metaTitle} ${p.metaDescription} ${p.linkSentence} ${p.coverAlt}`, p.slug).not.toMatch(
+          /\b(ERP|ERPNext|Odoo|Frappe)\b/i,
+        );
+        if (p.metaTitle) expect(p.metaTitle.length, p.slug).toBeLessThanOrEqual(TITLE_MAX);
+      }
+    });
+    it(`${locale}: the link sentence points at the brand identity page and only at pages that exist`, () => {
+      const live = getLiveMarketPages().map((m) => `/${m.slug}`);
+      for (const p of projects) {
+        const links = [...p.linkSentence.matchAll(/\]\((\/[^)\s]+)\)/g)].map((m) => m[1].replace(/^\/ar(?=\/)/, ""));
+        expect(links, p.slug).toContain("/services/brand-identity");
+        for (const link of links) {
+          expect(link === "/services/brand-identity" || live.includes(link), `${p.slug} ${link}`).toBe(true);
+          if (locale === "ar") expect(p.linkSentence).toContain(`](/ar${link})`);
+        }
+      }
+    });
+    it(`${locale}: the brand identity page links to ORYX, AMANK and CROWD RACING, not to Art House Kindergarten`, () => {
+      const intro = getServices(locale).find((s) => s.slug === "brand-identity")!.intro.join(" ");
+      const prefix = locale === "ar" ? "/ar" : "";
+      for (const slug of ["oryx", "amank", "crowd-racing"]) expect(intro).toContain(`](${prefix}/portfolio/${slug})`);
+      expect(intro).not.toContain("art-house");
+    });
+  }
+  it("names the project in each cover alt text, and the Arabic title is not the English one", () => {
+    for (const p of getProjects("en")) expect(p.coverAlt.toLowerCase(), p.slug).toContain(p.title.toLowerCase());
+    expect(getProjects("ar").find((p) => p.slug === "oryx")!.metaTitle).not.toBe(
+      getProjects("en").find((p) => p.slug === "oryx")!.metaTitle,
+    );
+  });
 });

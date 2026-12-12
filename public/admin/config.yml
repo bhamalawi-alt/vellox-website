@@ -73,6 +73,12 @@ collections:
         i18n: true
         required: false
         hint: Optional. The title shown in Google results, 60 characters or fewer. Leave empty to build it from the first service and the industry.
+      - label: Search description
+        name: metaDescription
+        widget: text
+        i18n: true
+        required: false
+        hint: Optional. The text shown under the title in Google results, 110 to 160 characters. Leave empty to build it from the short summary. An Arabic page never borrows the English one.
       - label: Last updated
         name: updated
         widget: datetime
@@ -139,6 +145,12 @@ collections:
         i18n: true
         required: false
         hint: The challenge, what you did, and the outcome. Leave a blank line between paragraphs.
+      - label: Link sentence
+        name: linkSentence
+        widget: text
+        i18n: true
+        required: false
+        hint: Optional. One sentence under the story. Write a link as [words](/path), for example [brand identity design](/services/brand-identity). An Arabic page never borrows the English one.
       - label: Results
         name: results
         widget: list
