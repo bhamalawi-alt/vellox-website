@@ -1,4 +1,4 @@
-import type { MarketPage } from "../content/markets";
+import { marketPath, type MarketPage } from "../content/markets";
 import { getUi } from "../content/ui";
 import { localePath, type Locale } from "../lib/i18n";
 import { ArrowLink } from "./ui/arrow-link";
@@ -28,7 +28,7 @@ export function MarketLinks({
         {pages.map((page) => (
           <li key={page.slug}>
             <ArrowLink
-              href={localePath(locale, `/${page.slug}`)}
+              href={localePath(locale, marketPath(page))}
               className={dark ? "text-sm text-white/85 hover:text-white" : "text-sm text-ink"}
             >
               {page.anchor[locale]}
