@@ -76,6 +76,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "web-development",
     guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company", "online-store-oman-libya"],
   },
+  {
+    slug: "brand-identity-uae",
+    live: true,
+    updated: "2027-01-17",
+    anchor: { en: "Brand identity in the UAE", ar: "الهوية البصرية في الإمارات" },
+    service: "brand-identity",
+    guides: [],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
