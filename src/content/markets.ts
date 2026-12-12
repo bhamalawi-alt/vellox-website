@@ -84,6 +84,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "brand-identity",
     guides: [],
   },
+  {
+    slug: "brand-identity-oman",
+    live: true,
+    updated: "2027-01-24",
+    anchor: { en: "Brand identity in Oman", ar: "الهوية البصرية في سلطنة عُمان" },
+    service: "brand-identity",
+    guides: ["brand-identity-cost-oman-libya"],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
