@@ -60,6 +60,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "brand-identity",
     guides: [],
   },
+  {
+    slug: "website-design-uae",
+    live: true,
+    updated: "2027-01-03",
+    anchor: { en: "Website design in the UAE", ar: "تصميم المواقع في الإمارات" },
+    service: "web-development",
+    guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company"],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
