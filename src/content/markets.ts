@@ -68,6 +68,14 @@ export const MARKET_PAGES: MarketPage[] = [
     service: "web-development",
     guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company"],
   },
+  {
+    slug: "website-design-oman",
+    live: true,
+    updated: "2027-01-10",
+    anchor: { en: "Website design in Oman", ar: "تصميم المواقع في سلطنة عُمان" },
+    service: "web-development",
+    guides: ["how-much-does-a-website-cost", "how-to-choose-a-web-design-company", "online-store-oman-libya"],
+  },
 ];
 
 /** The market pages that exist and may be linked. */
