@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { getArticles, isListedArticle } from "../src/content/articles.ts";
 import { SERVICES, UNLISTED_SERVICES } from "../src/content/services.ts";
-import { MARKET_PAGES } from "../src/content/markets.ts";
+import { MARKET_PAGES, marketPath } from "../src/content/markets.ts";
 
 const OUT = "out";
 const BASE = "https://www.velloxstudio.com";
@@ -139,7 +139,7 @@ for (const route of ["/portfolio", "/ar/portfolio"]) {
   (function walk(dir) { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = join(dir, e.name); if (e.isDirectory()) walk(p); else if (p.endsWith(".html")) everyPage.push(p); } })(OUT);
   const sitemapXml = existsSync(join(OUT, "sitemap.xml")) ? readFileSync(join(OUT, "sitemap.xml"), "utf8") : "";
   for (const page of MARKET_PAGES) {
-    const en = `/${page.slug}`;
+    const en = marketPath(page);
     const ar = arPath(en);
     if (!page.live) {
       for (const file of everyPage) {
