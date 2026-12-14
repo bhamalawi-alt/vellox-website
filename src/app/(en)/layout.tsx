@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { optika, geistSans, geistMono } from "../fonts";
+import { nebulica, geistMono } from "../fonts";
 import { SiteShell } from "../../components/SiteShell";
 import { BASE } from "../../lib/seo";
 import { TAGLINE } from "../../content/site";
@@ -32,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${optika.variable} ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${nebulica.variable} ${geistMono.variable} h-full antialiased`}
     >
       <SiteShell locale="en">{children}</SiteShell>
     </html>
