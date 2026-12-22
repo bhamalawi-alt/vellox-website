@@ -110,6 +110,6 @@ export const UI: UiStrings = {
     operating: "نطاق العمل",
     focus: "التخصص",
     operatingValue: "عن بُعد · ليبيا · الخليج",
-    focusValue: "العلامة التجارية · المواقع · ERPNext",
+    focusValue: "العلامة التجارية · المواقع · المتاجر",
   },
 };

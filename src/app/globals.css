@@ -32,6 +32,8 @@
 }
 
 html {
+  /* Nebulica (fonts.ts) is both the display and the body face on English pages */
+  --font-sans: var(--font-display);
   scroll-behavior: smooth;
   /* Keep anchor targets and focused elements clear of the fixed header */
   scroll-padding-top: 6rem;

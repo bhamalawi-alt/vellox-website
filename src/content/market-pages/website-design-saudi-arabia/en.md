@@ -1,8 +1,8 @@
 # Website design and development in Saudi Arabia
 
-Vellox Studio is a brand and web studio that designs and builds Arabic and English websites for companies in Saudi Arabia. If you are choosing a web design company in Saudi Arabia, this page tells you what we build, how we work and how to start. We are a remote studio, so it makes no difference whether your company is in Riyadh, Jeddah or elsewhere in the Kingdom.
+Vellox Studio is a brand and web studio that designs and builds Arabic and English websites for companies in Saudi Arabia. If you are choosing a web design company in Saudi Arabia, this page tells you what we build, how we work and how to start. It makes no difference whether your company is in Riyadh, Jeddah or elsewhere in the Kingdom.
 
-**[Get a free website audit][wa-audit]**
+**[Get a free website audit][wa-audit]** · [Book a 20-minute call][cal]
 
 ## When does your company need a new website?
 
@@ -25,7 +25,7 @@ Our [website design and development service](/services/web-development) covers f
 
 ## How we work with companies in Saudi Arabia
 
-Vellox Studio is a remote studio serving Libya and the Gulf. There is no office to visit: the work and follow-up happen online and on WhatsApp.
+The work and follow-up happen online: video calls, shared drafts and WhatsApp, in Arabic or English.
 
 Arabic comes first, with English for your partners and English-speaking customers.
 
@@ -35,11 +35,11 @@ How long a website takes depends on the number of pages, the languages and how r
 
 ## Your free website audit
 
-Before you choose a web design agency in Saudi Arabia, see what we would fix first. Send us your website link on WhatsApp. We record a personal video that shows 3 concrete problems on your current site and how to fix each one.
+Before you choose a web design agency in Saudi Arabia, see what we would fix first. Send us your website link on WhatsApp. We send you a short written report with 3 concrete problems on your current site and how to fix each one.
 
 The audit is free, and all we need is the link. No website yet? Message us anyway and we will tell you where to start.
 
-**[Get a free website audit][wa-audit]**
+**[Get a free website audit][wa-audit]** · [Book a 20-minute call][cal]
 
 ## Our work
 
@@ -54,10 +54,6 @@ Our guide on [how to choose a web design company](/insights/how-to-choose-a-web-
 ### How much does a website cost in Saudi Arabia?
 
 Website design cost in Saudi Arabia depends on the number of pages, the languages, whether you need a store, integrations with other systems, and who writes the content. Our guide explains [what drives the cost of a website](/insights/how-much-does-a-website-cost). For your own project, ask us through the free audit or the contact page.
-
-### Is Vellox Studio based in Saudi Arabia?
-
-No. We are a remote studio that works with companies across Libya and the Gulf, and we have no office in the Kingdom.
 
 ### Do you build the website in both Arabic and English?
 
@@ -78,3 +74,4 @@ Send us your website link and we will show you what to fix first.
 **[Get a free website audit][wa-audit]** · [Start a project](/contact)
 
 [wa-audit]: https://wa.me/201055212405?text=Hi%20Vellox%20Studio%2C%20I%27d%20like%20a%20free%20website%20audit%20for%20my%20business%20in%20Saudi%20Arabia.%20My%20website%3A%20
+[cal]: https://cal.com/velloxstudio/intro-call

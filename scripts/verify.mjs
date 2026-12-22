@@ -59,9 +59,9 @@ for (const route of ROUTES) {
   check(NOINDEX.test(html) === isUnlisted(route), `${route}: ${isUnlisted(route) ? "should be noindex" : "must not be noindex"}`);
   check(/<title>[^<]{10,}<\/title>/.test(html), `${route}: bad title`);
   check(/<html[^>]*lang="en"/.test(html), `${route}: html lang is not en`);
-  // Optika, Geist and Geist Mono only; the Arabic family must not be preloaded here.
+  // Nebulica and Geist Mono only; the Arabic family must not be preloaded here.
   const preloads = (html.match(/<link rel="preload" href="[^"]*\.woff2"/g) ?? []).length;
-  check(preloads === 3, `${route}: expected 3 font preloads (Optika, Geist, Geist Mono), found ${preloads}`);
+  check(preloads === 2, `${route}: expected 2 font preloads (Nebulica, Geist Mono), found ${preloads}`);
   if (ARABIC_LIVE) {
     check(hreflang(html, "ar") === norm(BASE + arPath(route)), `${route}: hreflang ar should point at ${arPath(route)}`);
     check(hreflang(html, "x-default") === norm(BASE + route), `${route}: hreflang x-default should point at itself`);

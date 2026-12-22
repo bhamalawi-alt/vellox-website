@@ -112,7 +112,7 @@ export const UI = {
     operating: "Operating",
     focus: "Focus",
     operatingValue: "Remote · Libya · Gulf",
-    focusValue: "Brand · Web · ERPNext",
+    focusValue: "Brand · Web · Stores",
   },
 };
 

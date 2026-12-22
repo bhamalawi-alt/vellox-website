@@ -45,7 +45,7 @@ Commercial priority right now: **brand and web** (brand identity, websites, eCom
 
 - Name: Vellox Studio. Descriptor: "Business Development Studio".
 - Logos are fixed and must not be recoloured or redrawn: lockups `public/logos/logo-06.png` (white), `logo-07.png` (black), `logo-08.png` (brand blue); marks `logo-12.png` (white), `logo-13.png` (black), `logo-14.png` (brand blue).
-- Brand accent: `#3730e8`. Display font in use: Optika (Regular only, `public/fonts/`); body Geist, labels Geist Mono.
+- Brand accent: `#3730e8`. Brand typeface: Nebulica by Zarma Type (variable, `public/fonts/Nebulica-VF.woff2`) for display and body; labels Geist Mono; Arabic IBM Plex Sans Arabic.
 - Voice confirmed good in the copy review and to be matched elsewhere: plain, concrete, owner-facing, honest about process and risk (the ERPNext page and the About principles are the reference).
 - Writing in US English.
 
