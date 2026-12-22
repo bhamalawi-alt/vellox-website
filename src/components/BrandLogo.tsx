@@ -1,9 +1,9 @@
-// Brand assets from the original Vellox site, in public/logos:
+// Vellox brand logos (December 2026 set, Nebulica wordmark), in public/logos:
 // logo-06 lockup (white), logo-07 lockup (black), logo-08 lockup (brand blue),
 // logo-12 mark (white), logo-13 mark (black), logo-14 mark (brand blue).
 
-const LOCKUP_RATIO = 1390 / 253;
-const MARK_RATIO = 587 / 507;
+const LOCKUP_RATIO = 1390 / 254;
+const MARK_RATIO = 586 / 507;
 
 export function BrandLockup({ height = 24, className = "" }: { height?: number; className?: string }) {
   return (

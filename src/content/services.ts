@@ -39,9 +39,9 @@ export const SERVICES: ServiceEntry[] = [
       "Brand strategy is the work of deciding who a company is, who it serves and why it is different, before any money goes into a logo, a website or marketing. At Vellox Studio, a brand strategy engagement typically runs 4 to 6 weeks and combines stakeholder interviews, competitor and market research, and positioning workshops. The result is a written strategy your team can use for years: a clear market position, a map of competitors, a brand architecture, a name and tagline when one is needed, and a messaging playbook that sets your tone of voice. We work remotely with founders in Oman, Libya and the wider Gulf, in Arabic or English. Strategy comes first because it turns every later decision about identity, content and campaigns from a matter of taste into a clear choice that follows from the position you chose.",
     tagline:
       "Define who you are, who you serve, and why you're different — before you spend a cent on identity or marketing.",
-    metaTitle: "Brand Strategy Agency in Oman & Libya — Vellox Studio",
+    metaTitle: "Brand Strategy Agency, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "Brand strategy, positioning, naming and messaging for founders in Oman, Libya and the Gulf. Define who you serve and why you're different before you advertise.",
+      "Brand strategy, positioning, naming and messaging for founders in Libya, Saudi Arabia, the UAE and Oman. Define who you serve and why you're different.",
     intro: [
       "Brand strategy is the foundational work that decides whether everything downstream lands or flops. We help you articulate a single defensible position in the market, map the competitive landscape, name the brand, and write the messaging playbook your team will use for years. Without sharp strategy, every identity, marketing, and product decision becomes a subjective debate. With it, those decisions become obvious. Engagements typically run 4–6 weeks and combine stakeholder interviews, market research, positioning workshops, and a final strategy document your team can operationalize.",
     ],
@@ -60,19 +60,21 @@ export const SERVICES: ServiceEntry[] = [
     slug: "brand-identity",
     outcome: "A logo, identity, and brand book",
     index: 2,
-    updated: "2026-11-29",
+    updated: "2026-12-04",
     title: "Brand Identity",
     heading: "Brand Identity & Logo Design",
     summaryHeading: "What does brand identity design include?",
     summary:
-      "Brand identity design is the visual system that makes a company recognisable everywhere it appears: the logo, colours, typography, imagery, packaging and the rules that hold them together. At Vellox Studio, an identity project typically runs 6 to 10 weeks, moving from exploration and refinement to a complete design system and a brand book your team can use without us. We design identities that work in both Arabic and English, including bilingual logo lockups and type pairings that hold up in both scripts, from a small app icon to a large sign. For companies in Oman, Libya and the wider Gulf, that means one consistent brand across social media, the website, printed material and packaging. Identity work is strongest when it follows a brand strategy, so the visuals express a clear position rather than a passing trend.",
+      "Brand identity design is the visual system that makes a company recognisable everywhere it appears: the logo, colours, typography, imagery, packaging and the rules that hold them together. At Vellox Studio, an identity project typically runs 6 to 10 weeks, moving from exploration and refinement to a complete design system and a brand book your team can use without us. We design identities that work in both Arabic and English, including bilingual logo lockups and type pairings that hold up in both scripts, from a small app icon to a large sign. For companies in Libya, Saudi Arabia, the UAE and Oman, that means one consistent brand across social media, the website, printed material and packaging. Identity work is strongest when it follows a brand strategy, so the visuals express a clear position rather than a passing trend.",
     tagline:
       "Logo, color, typography, imagery, and the design system that holds it all together.",
-    metaTitle: "Brand Identity & Logo Design in Oman & Libya — Vellox Studio",
+    metaTitle: "Brand Identity Design, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "Brand identity and logo design for companies in Oman, Libya and the wider Gulf: logo, colors, typography, packaging and a brand book your team can use.",
+      "Brand identity and logo design for companies in Libya, Saudi Arabia, the UAE and Oman: logo, colors, typography, packaging and a brand book for your team.",
     intro: [
       "Brand identity is the visual translation of strategy — the logo, colors, typography, imagery, and design system that make your brand recognizable in any context. We design identities that work on a 16-pixel favicon and a 16-meter billboard, in print and on screen, today and in five years. Identity engagements typically run 6–10 weeks and include exploration, refinement, system design, and a comprehensive brand book. The deliverable is a system your team can use and extend without us in the room.",
+      "We work remotely with companies in Libya, Saudi Arabia, the UAE and Oman, and the same studio can build the website that carries the new identity.",
+      "Identity projects you can look through: the [ORYX brand identity](/portfolio/oryx) for a software platform in Libya, the [AMANK brand identity](/portfolio/amank) for a medical services and logistics company, and the [CROWD RACING brand identity](/portfolio/crowd-racing) for a motorsport brand in Saudi Arabia.",
     ],
     included: [
       "Brand Identity Design",
@@ -96,9 +98,9 @@ export const SERVICES: ServiceEntry[] = [
       "UI/UX design is the process of shaping how a website or app works and looks, so people can find what they need and complete tasks without friction. UX covers research, structure and flows; UI covers the screens, components and visual detail. At Vellox Studio, a UX engagement runs 4 to 12 weeks depending on scope and covers user research, information architecture, wireframes, interactive prototypes, interface design and a design system or UI kit. We design right-to-left Arabic and left-to-right English layouts and test the screens with real users before development starts. Engineers receive everything they need to build without guessing, whether they are our own developers or your team. For companies in Libya and the Gulf, designing both languages from the start avoids the common problem of an Arabic version that feels like an afterthought.",
     tagline:
       "Products people choose to use, not products they have to use — researched, prototyped, and tested before anyone builds.",
-    metaTitle: "UI/UX Design Agency in Oman & Libya — Vellox Studio",
+    metaTitle: "UI/UX Design Agency, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "UI/UX design for apps and websites: user research, wireframes, prototypes and interface design in Arabic and English, tested with real users before development.",
+      "UI/UX design for apps and websites in Libya, Saudi Arabia, the UAE and Oman: user research, wireframes, prototypes and interfaces in Arabic and English.",
     intro: [
       "UX design is where strategy meets the user. We design digital products — websites, web apps, mobile apps, internal tools — that balance business outcomes with user needs. Our work spans research, information architecture, interaction design, visual design, and prototyping. We're not pixel-pushers; we're product partners who happen to be very good at design. Engagements run 4–12 weeks depending on scope, and ship with everything engineering needs to build without guessing.",
     ],
@@ -142,12 +144,12 @@ export const SERVICES: ServiceEntry[] = [
     slug: "web-development",
     outcome: "A fast site your team can edit",
     index: 5,
-    updated: "2026-12-03",
+    updated: "2026-12-04",
     title: "Web Development",
     heading: "Website Design & Development",
     summaryHeading: "What is included in website design and development?",
     summary:
-      "Website design and development is the work of planning, designing and building a website that loads fast, ranks in search and turns visitors into enquiries. At Vellox Studio, we build websites in Next.js and TypeScript by default, from marketing sites to web applications and content platforms. Every website ships with a responsive mobile-first design, accessibility, search basics such as titles, descriptions and a sitemap, analytics, and a content management system your team can use to update pages without calling us. For companies in Oman, Libya and the wider Gulf, we build bilingual sites with proper right-to-left Arabic layouts and separate pages for each language, so both versions can rank on Google. After launch, an optional maintenance plan covers security updates, fixes, performance monitoring and small improvements.",
+      "Website design and development is the work of planning, designing and building a website that loads fast, ranks in search and turns visitors into enquiries. At Vellox Studio, we build websites in Next.js and TypeScript by default, from marketing sites to web applications and content platforms. Every website ships with a responsive mobile-first design, accessibility, search basics such as titles, descriptions and a sitemap, analytics, and a content management system your team can use to update pages without calling us. For companies in Libya, Saudi Arabia, the UAE and Oman, we build bilingual sites with proper right-to-left Arabic layouts and separate pages for each language, so both versions can rank on Google. After launch, an optional maintenance plan covers security updates, fixes, performance monitoring and small improvements.",
     tagline:
       "Websites that load fast, rank well, and your team can edit without calling us.",
     metaTitle: "Web Design & Development, Libya & the Gulf — Vellox Studio",
@@ -155,6 +157,7 @@ export const SERVICES: ServiceEntry[] = [
       "Website design and development for companies in Libya, Saudi Arabia, the UAE and Oman: fast Arabic and English sites built for search and easy to edit.",
     intro: [
       "Web development at Vellox covers everything from marketing sites to multi-tenant SaaS platforms. We build in Next.js, TypeScript, and Prisma by default — a stack that's fast, SEO-friendly, and easy to hire for. Every engagement ships with responsive design, accessibility, Core Web Vitals in the green, analytics, and a CMS your team can use without us. We don't disappear at launch: a maintenance retainer covers ongoing improvements.",
+      "Vellox Studio is a remote studio: we work with companies in Libya, Saudi Arabia, the UAE and Oman online and on WhatsApp, in Arabic or English.",
     ],
     included: [
       "Website Development",
@@ -171,12 +174,12 @@ export const SERVICES: ServiceEntry[] = [
     slug: "ecommerce",
     outcome: "A store that takes orders from day one",
     index: 6,
-    updated: "2026-12-03",
+    updated: "2026-12-04",
     title: "eCommerce",
     heading: "Shopify & eCommerce Store Development",
     summaryHeading: "What does eCommerce website development include?",
     summary:
-      "eCommerce website development is the design and build of an online store that takes orders, accepts payments and is easy for your team to run day to day. At Vellox Studio, we build stores on Shopify, which suits most businesses and launches quickly, or custom-built when a business needs subscriptions, marketplaces, B2B pricing or other models Shopify does not support. Work includes product data and collections, search, checkout, migration from platforms such as WooCommerce or Magento, and payment integration with Stripe or regional providers such as Checkout.com, PayTabs, Tap and mada. For brands in Oman, Libya and the wider Gulf, stores can run in Arabic and English. After launch, an optional conversion programme tests product pages, checkout and mobile experience to grow revenue from the visitors you already have.",
+      "eCommerce website development is the design and build of an online store that takes orders, accepts payments and is easy for your team to run day to day. At Vellox Studio, we build stores on Shopify, which suits most businesses and launches quickly, or custom-built when a business needs subscriptions, marketplaces, B2B pricing or other models Shopify does not support. Work includes product data and collections, search, checkout, migration from platforms such as WooCommerce or Magento, and payment integration with Stripe or regional providers such as Checkout.com, PayTabs, Tap and mada. For brands in Libya, Saudi Arabia, the UAE and Oman, stores can run in Arabic and English. After launch, an optional conversion programme tests product pages, checkout and mobile experience to grow revenue from the visitors you already have.",
     tagline:
       "Online stores built to sell — on Shopify or custom-built — and tuned for revenue after launch.",
     metaTitle: "Shopify & eCommerce Store Development — Vellox Studio",
@@ -184,6 +187,7 @@ export const SERVICES: ServiceEntry[] = [
       "Online store design and development on Shopify or custom-built, for brands in Libya, Saudi Arabia, the UAE and Oman. Built to take orders from day one.",
     intro: [
       "eCommerce is where brand, UX, and engineering converge on a single metric: revenue. We build Shopify stores, custom headless storefronts, multi-vendor marketplaces, and B2B portals — each engineered for the specific business model it serves. We don't just build and leave: after launch, a CRO retainer keeps testing and improving conversion.",
+      "We work remotely with brands in Libya, Saudi Arabia, the UAE and Oman, and set up payments and shipping for the market each store sells in.",
     ],
     included: [
       "Shopify Stores",
@@ -208,9 +212,9 @@ export const SERVICES: ServiceEntry[] = [
       "Mobile and web app development is the design and build of applications people use on their phones and in the browser, together with the backend that powers them. At Vellox Studio, we build native iOS apps in Swift and SwiftUI and native Android apps in Kotlin, or a single cross-platform app with React Native when speed matters more. Typical projects include booking and scheduling systems, learning platforms, internal business tools, APIs and payment flows. Each project covers UX design, development, the backend, submission to the App Store and Google Play, a staged rollout, crash monitoring and a 30-day support window after launch. For companies in Oman, Libya and the wider Gulf, apps can be built in Arabic and English from the start. After launch, monthly releases add features and fixes, measured by retention, crash-free sessions and store ratings.",
     tagline:
       "iPhone, Android, and web apps built for people who come back, not just downloads.",
-    metaTitle: "Mobile App Development in Oman & Libya — Vellox Studio",
+    metaTitle: "Mobile App Development, Libya & the Gulf — Vellox Studio",
     metaDescription:
-      "iPhone, Android and web app development for companies in Oman, Libya and the wider Gulf, from UX design and prototyping to App Store launch and updates.",
+      "iPhone, Android and web app development for companies in Libya, Saudi Arabia, the UAE and Oman, from UX design and prototyping to App Store launch.",
     intro: [
       "We build native mobile apps (Swift/Kotlin), cross-platform apps (React Native), and the backend APIs that power them. We build booking systems, learning platforms, internal business tools, and payment flows. Mobile engagements include design, development, App Store/Play Store submission, and post-launch monitoring.",
     ],
