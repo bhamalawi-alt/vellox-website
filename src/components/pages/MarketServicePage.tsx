@@ -20,6 +20,8 @@ export type MarketPageContent = {
   title: Record<Locale, string>;
   description: Record<Locale, string>;
   country: string;
+  /** Named in the Service markup; defaults to website design. */
+  serviceType?: string;
 };
 
 type LinkItem = Extract<Inline, { kind: "link" }>;
@@ -127,7 +129,7 @@ export function MarketServicePage({ locale, page: PAGE }: { locale: Locale; page
         description: PAGE.description[locale],
         url,
         inLanguage: locale,
-        serviceType: "Website design and development",
+        serviceType: PAGE.serviceType ?? "Website design and development",
         provider: { "@id": `${BASE}/#organization` },
         areaServed: { "@type": "Country", name: PAGE.country },
       },
