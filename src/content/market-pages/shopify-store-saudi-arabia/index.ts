@@ -10,8 +10,8 @@ export const SHOPIFY_STORE_SAUDI_ARABIA = {
     ar: "تصميم متجر إلكتروني في السعودية على Shopify — Vellox Studio",
   },
   description: {
-    en: "Shopify store design and setup for brands in Saudi Arabia: Arabic and English product pages, payments and shipping set up. Get a free store audit.",
-    ar: "نصمّم ونجهّز متجركم على Shopify للسوق السعودي: صفحات منتجات بالعربية والإنجليزية وإعداد الدفع والشحن. اطلبوا تدقيقًا مجانيًا لمتجركم وصفحة الدفع.",
+    en: "Shopify store design, setup and development for brands in Saudi Arabia: Arabic and English product pages, payments and shipping. Get a free store audit.",
+    ar: "شركة تصميم متاجر شوبيفاي (Shopify) للسوق السعودي: صفحات منتجات بالعربية والإنجليزية وإعداد الدفع والشحن. اطلبوا تدقيقًا مجانيًا لمتجركم.",
   },
   /** The country named in the Service markup. */
   country: "Saudi Arabia",

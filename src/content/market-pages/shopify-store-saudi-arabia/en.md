@@ -1,6 +1,6 @@
 # Shopify store design in Saudi Arabia
 
-Looking for a Shopify agency in Saudi Arabia? Vellox Studio is a brand and web studio that designs and sets up Shopify stores, in Arabic and English, for brands selling in the Kingdom. This page answers the two questions owners ask first, whether Shopify works here and how customers pay, then shows what we build.
+Looking for a Shopify agency or a Shopify development company in Saudi Arabia? Vellox Studio is a brand and web studio that designs and sets up Shopify stores, in Arabic and English, for brands selling in the Kingdom. This page answers the two questions owners ask first, whether Shopify works here and how customers pay, then shows what we build. We work remotely, so it makes no difference whether your brand is in Riyadh, Jeddah or elsewhere in the Kingdom.
 
 **[Get a free store audit][wa-audit]**
 
@@ -18,11 +18,9 @@ So a Saudi store takes card payments through a third-party provider connected to
 
 [Shopify's payment gateways page](https://www.shopify.com/payment-gateways) shows the providers listed for Saudi Arabia. Shopify notes that what appears in your store's admin also depends on the store's payment setup. Which provider fits depends on your business documents and on how your customers prefer to pay.
 
-Shopify also lets a store offer manual payment methods, and gives cash on delivery as a common one.
-
 We go through these choices with you before the store is built, then set up payments and shipping for the Saudi market.
 
-## What we build for you
+## Shopify store design, setup and development: what we build
 
 This service is for brands that sell on Instagram or WhatsApp only, or on a store that is not selling. [Our online store service](/services/ecommerce) covers three things:
 
@@ -30,7 +28,7 @@ This service is for brands that sell on Instagram or WhatsApp only, or on a stor
 - **Product pages in Arabic and English.** Each product readable in either language, with the Arabic laid out right-to-left.
 - **Payments and shipping set up for the Saudi market.** Chosen with you, as described above.
 
-Vellox Studio is a remote studio serving Libya and the Gulf, so the work and follow-up happen online and on WhatsApp. Need [brand identity design in Saudi Arabia](/brand-identity-saudi-arabia) or [website design in Saudi Arabia](/website-design-saudi-arabia) too? The same studio does both.
+Need [brand identity design in Saudi Arabia](/brand-identity-saudi-arabia) or [website design in Saudi Arabia](/website-design-saudi-arabia) too? The same studio does both.
 
 ## Your free store and checkout audit
 
