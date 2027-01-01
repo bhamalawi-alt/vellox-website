@@ -563,6 +563,7 @@ const EN: Article[] = [
           "The brief is what you give the company; the contract is what you both sign. Problems in a project usually trace back to something neither document said.",
           "A useful brief is short. It states what the business does and who its customers are, what the website must achieve, the pages and features you expect, the languages, examples of sites you like and dislike, your deadline and your budget range. Giving a budget does not weaken your position. It lets the company propose what fits instead of guessing.",
           "If [brand identity](/services/brand-identity) work or an [online store](/services/ecommerce) is part of the project, each should appear in the contract as its own line, not be hidden inside the total.",
+          "In Libya? See our page for a [web design company in Libya](/website-design-libya).",
           "Beyond that, the contract or written proposal should cover:",
         ],
         list: [
@@ -1444,6 +1445,7 @@ const AR: Article[] = [
           "الوصف هو ما تقدّمه أنت للشركة، والعقد هو ما توقّعانه معًا. ومشكلات المشاريع تعود غالبًا إلى شيء لم يذكره أي منهما.",
           "الوصف المفيد قصير. يذكر ما يفعله نشاطك ومن عملاؤه، وما المطلوب من الموقع أن يحققه، والصفحات والخصائص التي تتوقعها، واللغات، وأمثلة لمواقع تعجبك وأخرى لا تعجبك، والموعد النهائي، ونطاق ميزانيتك. وذكر الميزانية لا يضعف موقفك، بل يتيح للشركة أن تقترح ما يناسبك بدل التخمين.",
           "وإن كان في المشروع عمل على [الهوية البصرية](/services/brand-identity) أو [متجر إلكتروني](/services/ecommerce)، فليظهر كل منهما في العقد بندًا مستقلًا لا مخفيًا داخل الإجمالي.",
+          "في ليبيا؟ راجع صفحة [شركة تصميم مواقع في ليبيا](/website-design-libya).",
           "وفوق ذلك، يجب أن يغطي العقد أو العرض المكتوب:",
         ],
         list: [

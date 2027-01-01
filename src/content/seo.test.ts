@@ -261,6 +261,7 @@ describe("insights articles", () => {
     const targets = new Set([
       ...getArticles("en").map((a) => `/insights/${a.slug}`),
       ...getServices("en").map((s) => `/services/${s.slug}`),
+      "/website-design-libya", // PO-06: market page linked from the web design company guide
     ]);
     for (const locale of ["en", "ar"] as const) {
       for (const article of getArticles(locale)) {
