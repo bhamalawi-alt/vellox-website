@@ -100,6 +100,24 @@
         ]
       }
     ],
+    "faq": [
+      {
+        "q": "Do I need a licence to sell online in Oman?",
+        "a": "Yes. Since February 2024, selling online in Oman needs an e-commerce licence under Ministerial Decision 499/2023 of the Ministry of Commerce, Industry and Investment Promotion. You apply through the Oman Business Platform (Invest Easy). Companies need a commercial registration; Omani individuals aged 18 or over can take out a freelancer registration and add the e-commerce activity. Fines for selling without a licence go up to OMR 500."
+      },
+      {
+        "q": "How do I get an online store licence in Libya?",
+        "a": "Online stores are covered by Decision No. 7 of 2023 of the Ministry of Economy and Trade, which sets how stores are classified, registered and licensed. Registration and licensing go through the Libya Trade Network. Commercial registers are now recognised only through the ministry's electronic system, so if your company was registered on paper, check that its record is in that system before you apply. The fees are not published in a form we could confirm, so ask the ministry or your accountant for the current amounts."
+      },
+      {
+        "q": "Does Shopify work in Oman and Libya?",
+        "a": "Shopify works in both countries, but Shopify Payments does not: Oman and Libya are not on Shopify's list of supported countries. In Oman that is easy to solve, because Amwal Pay, PayTabs and other gateways connect to Shopify. In Libya, local gateways have no ready-made Shopify connection, which is why many Libyan stores are built on WooCommerce or custom-built with a local gateway."
+      },
+      {
+        "q": "How much does an online store cost to build?",
+        "a": "From published prices in November 2026, a store on a platform starts at about OMR 600 in Oman, and stores built by Libyan agencies run from about LYD 1,700 to LYD 5,000 and up. These are market figures, not our price list. Platform and gateway fees are paid separately, every month or on every sale. Our [website cost guide](/insights/how-much-does-a-website-cost) has the full ranges and explains what moves the price."
+      }
+    ],
     "cta": {
       "heading": "Planning a store in Oman or Libya?",
       "body": "We design and build online stores in Arabic and English, connected to the payment gateways and delivery companies that work in your country.",
@@ -205,6 +223,24 @@
           "المنتجات: الأسماء والأسعار والخيارات والصور والأوصاف باللغتين",
           "طلبات تجريبية: ادفع واستلم واسترجع طلبًا حقيقيًا قبل الإعلان عن الإطلاق"
         ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "هل أحتاج إلى ترخيص للبيع عبر الإنترنت في عُمان؟",
+        "a": "نعم. منذ فبراير 2024 يحتاج البيع عبر الإنترنت في عُمان إلى ترخيص تجارة إلكترونية بموجب القرار الوزاري 499/2023 الصادر عن وزارة التجارة والصناعة وترويج الاستثمار، ويُقدَّم الطلب عبر منصة عُمان للأعمال (استثمر بسهولة). تحتاج الشركات إلى سجل تجاري، ويمكن للعُمانيين من سن 18 عامًا فأكثر استخراج سجل للعمل الحر وإضافة نشاط التجارة الإلكترونية إليه. وتصل غرامة البيع دون ترخيص إلى 500 ريال عُماني."
+      },
+      {
+        "q": "كيف أحصل على ترخيص متجر إلكتروني في ليبيا؟",
+        "a": "يحدد القرار رقم 7 لسنة 2023 الصادر عن وزارة الاقتصاد والتجارة تصنيف المتاجر الإلكترونية وتسجيلها وترخيصها، ويتم التسجيل والترخيص عبر «شبكة التجارة الليبية». ولم تعد السجلات التجارية معتمدة إلا عبر المنظومة الإلكترونية للوزارة، فإن كانت شركتك مسجلة ورقيًا فتأكد أن سجلها مُدرج فيها قبل أن تتقدم بطلب ترخيص المتجر. ولم نجد الرسوم منشورة بشكل يمكن التحقق منه، فاسأل الوزارة أو محاسبك عن المبالغ الحالية."
+      },
+      {
+        "q": "هل يعمل شوبيفاي (Shopify) في عُمان وليبيا؟",
+        "a": "يعمل شوبيفاي (Shopify) في البلدين، أما خدمة Shopify Payments فلا، لأن عُمان وليبيا ليستا في قائمة الدول المدعومة لدى شوبيفاي. وفي عُمان يسهل حل ذلك، لأن «أموال باي» وPayTabs وبوابات أخرى ترتبط بشوبيفاي. أما في ليبيا فلا يوجد للبوابات المحلية ربط جاهز مع شوبيفاي، ولهذا تُبنى متاجر ليبية كثيرة على WooCommerce أو بتطوير خاص مع بوابة محلية."
+      },
+      {
+        "q": "كم تكلفة بناء متجر إلكتروني؟",
+        "a": "بحسب الأسعار المنشورة في نوفمبر 2026، يبدأ المتجر على منصة من نحو 600 ريال عُماني في عُمان، وتتراوح المتاجر التي تبنيها الوكالات الليبية بين نحو 1,700 و5,000 دينار فأكثر. هذه أرقام السوق لا قائمة أسعارنا. ورسوم المنصة وبوابة الدفع تُدفع منفصلة، شهريًا أو على كل عملية بيع. وفي [دليل تكلفة تصميم الموقع](/insights/how-much-does-a-website-cost) النطاقات كاملة وما الذي يرفع السعر أو يخفضه."
       }
     ],
     "cta": {

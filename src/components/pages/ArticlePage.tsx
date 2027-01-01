@@ -131,6 +131,19 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
         publisher: { "@id": `${BASE}/#organization` },
         image: BASE + articleImage(locale, article.slug),
       },
+      ...(article.faq?.length
+        ? [
+            {
+              "@type": "FAQPage",
+              inLanguage: locale,
+              mainEntity: article.faq.map((item) => ({
+                "@type": "Question",
+                name: item.q,
+                acceptedAnswer: { "@type": "Answer", text: item.a.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1") },
+              })),
+            },
+          ]
+        : []),
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -257,6 +270,23 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
               </section>
               );
             })}
+            {article.faq?.length ? (
+              <section className="mb-12 border-t border-line pt-8">
+                <h2 id="faq" className="display mb-5 text-2xl md:text-3xl">
+                  {ui.faqHeading}
+                </h2>
+                <div className="space-y-6">
+                  {article.faq.map((item) => (
+                    <div key={item.q}>
+                      <h3 className="mb-2 text-lg font-medium md:text-xl">{item.q}</h3>
+                      <p className="text-base leading-relaxed text-muted md:text-lg">
+                        <RichText text={item.a} locale={locale} />
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ) : null}
             <ArrowLink href={href(`/services/${article.service}`)} className="text-sm uppercase tracking-[0.12em] text-ink">
               {article.cta.label}
             </ArrowLink>

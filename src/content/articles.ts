@@ -50,6 +50,8 @@ export type Article = {
   description: string;
   intro: string;
   sections: ArticleSection[];
+  /** Optional question-and-answer block after the sections. Answers may hold [words](/path) links. */
+  faq?: { q: string; a: string }[];
   cta: { heading: string; body: string; label: string };
 };
 
