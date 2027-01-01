@@ -4,6 +4,7 @@ import Footer from "./Footer";
 import { MotionProvider } from "./MotionProvider";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { AnalyticsConsent } from "./AnalyticsConsent";
+import { FirstPageRecorder } from "./FirstPageRecorder";
 import { ANALYTICS_ENABLED } from "../lib/analytics";
 import { BASE } from "../lib/seo";
 import type { Locale } from "../lib/i18n";
@@ -86,6 +87,7 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
         </main>
         <Footer locale={locale} />
         <WhatsAppButton locale={locale} />
+        <FirstPageRecorder />
         {ANALYTICS_ENABLED ? <AnalyticsConsent locale={locale} /> : null}
       </MotionProvider>
     </body>

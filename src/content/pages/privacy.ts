@@ -13,7 +13,7 @@ export const COPY = {
     {
       "heading": "What we collect",
       "paragraphs": [
-        "Contact form: your name, email address, and message, plus your phone number, company, and the services you select if you choose to give them.",
+        "Contact form: your name, email address, and message, plus your phone number, company, and the services you select if you choose to give them. The form also records the page you sent it from, the first page of your visit, the website that referred you (its name only), and any campaign tags in the link you used.",
         "Hosting logs: when you visit the site, our hosting provider processes technical data such as your IP address, browser type, and the pages requested, to deliver the site and protect it from abuse.",
       ],
     },

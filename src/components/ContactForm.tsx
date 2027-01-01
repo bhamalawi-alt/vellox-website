@@ -7,6 +7,7 @@ import { contactCopy } from "../content/pages";
 import { WHATSAPP, whatsappHref } from "../content/site";
 import { getUi } from "../content/ui";
 import { trackEvent } from "../lib/analytics";
+import { enquirySource } from "../lib/source";
 import { arrow, dir, localePath, type Locale } from "../lib/i18n";
 
 // The studio's Formspree form ("Vellox website contact", delivers to
@@ -63,6 +64,12 @@ export default function ContactForm({ locale }: { locale: Locale }) {
           interests: data.getAll("interests[]"),
           // Which language the enquiry came in, so replies can match it.
           _language: locale,
+          // Where the enquiry came from: page, first page, referrer host, utm tags.
+          ...enquirySource({
+            pathname: window.location.pathname,
+            referrer: document.referrer,
+            store: window.sessionStorage,
+          }),
         }),
       });
       if (!response.ok) throw new Error(`Formspree responded ${response.status}`);
