@@ -26,6 +26,8 @@ A logo is one part. The identity is the full set that makes every place a custom
 - **Brand guidelines.** The reference that shows anyone working on your brand how to use all of this.
 - **Visual content system.** One look for your posts, photos and graphics, so your social accounts match the rest.
 
+After the identity comes the website or the store: see [website design in Saudi Arabia](/website-design-saudi-arabia) and [Shopify store design in Saudi Arabia](/shopify-store-saudi-arabia).
+
 ## How we work with companies in Saudi Arabia
 
 Vellox Studio is a remote studio serving Libya and the Gulf. There is no office to visit: the work and follow-up happen online and on WhatsApp.

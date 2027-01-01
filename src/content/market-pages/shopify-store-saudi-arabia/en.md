@@ -30,7 +30,7 @@ This service is for brands that sell on Instagram or WhatsApp only, or on a stor
 - **Product pages in Arabic and English.** Each product readable in either language, with the Arabic laid out right-to-left.
 - **Payments and shipping set up for the Saudi market.** Chosen with you, as described above.
 
-Vellox Studio is a remote studio serving Libya and the Gulf, so the work and follow-up happen online and on WhatsApp. Need [brand identity design](/services/brand-identity) or [website design and development](/services/web-development) too? The same studio does both.
+Vellox Studio is a remote studio serving Libya and the Gulf, so the work and follow-up happen online and on WhatsApp. Need [brand identity design in Saudi Arabia](/brand-identity-saudi-arabia) or [website design in Saudi Arabia](/website-design-saudi-arabia) too? The same studio does both.
 
 ## Your free store and checkout audit
 

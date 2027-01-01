@@ -61,7 +61,7 @@ Yes. We build bilingual websites with right-to-left done properly, and each lang
 
 ### Can you build an online store as well?
 
-Yes. We design and set up Shopify stores with bilingual product pages, and we set up payments and shipping for the Saudi market. The [online store service](/services/ecommerce) page has the detail.
+Yes. We design and set up Shopify stores with bilingual product pages, and we set up payments and shipping for the Saudi market. The [online store service](/services/ecommerce) page has the detail. For stores, see [Shopify store design in Saudi Arabia](/shopify-store-saudi-arabia). Starting with the brand? See [brand identity design in Saudi Arabia](/brand-identity-saudi-arabia).
 
 ### Will my website appear on Google?
 
