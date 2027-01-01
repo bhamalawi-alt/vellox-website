@@ -418,7 +418,8 @@ describe("project pages", () => {
       const live = getLiveMarketPages().map((m) => `/${m.slug}`);
       for (const p of projects) {
         const links = [...p.linkSentence.matchAll(/\]\((\/[^)\s]+)\)/g)].map((m) => m[1].replace(/^\/ar(?=\/)/, ""));
-        expect(links, p.slug).toContain("/services/brand-identity");
+        // PO-02: a Saudi project may point at the Saudi brand identity page instead of the general service page.
+        expect(links.some((l) => l === "/services/brand-identity" || l === "/brand-identity-saudi-arabia"), p.slug).toBe(true);
         for (const link of links) {
           expect(link === "/services/brand-identity" || live.includes(link), `${p.slug} ${link}`).toBe(true);
           if (locale === "ar") expect(p.linkSentence).toContain(`](/ar${link})`);
